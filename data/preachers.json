@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "selection_note": "모든 인물은 사후 70년(한국 저작권 보호기간)이 지나 공개 도메인이 된 고전 설교자입니다. 아래 소개 문구는 이 사이트를 위해 새로 작성한 것이며, 원문 아카이브의 편집자 서문을 복사하지 않았습니다.",
   "preachers": [
     {
@@ -69,7 +69,7 @@
       "pd_basis": "저자 사망 1758년 · 18세기 설교 및 저작 · 저자 사후 70년 보호기간 만료",
       "source_url": "https://thesermonarchive.org/preachers/jonathan-edwards/",
       "source_label": "The Sermon Archive — Jonathan Edwards",
-      "featured_days": []
+      "featured_days": [4]
     },
     {
       "id": "baxter",

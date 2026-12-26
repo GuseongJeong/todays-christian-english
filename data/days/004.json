@@ -1,0 +1,319 @@
+{
+  "day": 4,
+  "id": "004",
+  "title": "머리로 아는 믿음, 마음으로 맛보는 신적 빛",
+  "subtitle": "A Divine and Supernatural Light",
+  "preacher": {
+    "id": "edwards",
+    "name": "Jonathan Edwards",
+    "name_ko": "조너선 에드워즈",
+    "dates": "1703–1758",
+    "death_year": 1758,
+    "tradition": "미국 회중교회 · 청교도 후예",
+    "tradition_short": "미국 회중교회",
+    "era": "18세기 대각성운동"
+  },
+  "sermon": {
+    "title": "A Divine and Supernatural Light",
+    "title_ko": "신적이고 초자연적인 빛",
+    "preached": "1734",
+    "preached_label": "1734년 간행 (노샘프턴에서 설교)",
+    "venue": "Five Sermons on Different Occasions, Sermon I",
+    "published": "Five Sermons on Different Occasions, William Ball, London (1834), ed. Edward Hickman",
+    "scripture": "Matthew 16:17",
+    "scripture_ko": "마태복음 16:17",
+    "scripture_translation": "WEB",
+    "source_url": "https://thesermonarchive.org/sermons/jonathan-edwards/a-divine-and-supernatural-light/",
+    "source_label": "The Sermon Archive — 1834년 Hickman 판 원문 전사",
+    "source_detail": "The Sermon Archive에 전사된 Five Sermons on Different Occasions (William Ball, London, 1834; Edward Hickman 편집) 수록 원문. 1734년 노샘프턴에서 설교하고 청중의 요청으로 간행된 설교이며 원문은 공개 도메인입니다. 이 페이지의 인용문은 원문 전사본과 기계 대조로 검증했고, 현대어 요약·한국어 번역·해설은 새로 작성했습니다."
+  },
+  "public_domain": {
+    "badge": "100% Public Domain",
+    "author_died": 1758,
+    "basis": "저자 사망 1758년 · 원문 1734년 간행 · 한국 사후 70년 보호기간 및 미국 pre-1931 기준 공개 도메인"
+  },
+  "difficulty": {
+    "level": 4,
+    "label": "고급",
+    "cefr": "C1",
+    "study_minutes": 40
+  },
+  "summary": "에드워즈는 마태복음 16:17을 열며, 하나님이 영혼에 직접 주시는 '신적이고 초자연적인 빛'이 있다고 선언합니다. 꿀의 단맛을 머리로 판단하는 것과 실제로 맛보는 것이 다르듯, 신앙에도 이성적 동의를 넘어 하나님의 거룩하심과 사랑스러움을 느끼는 마음의 감각이 필요합니다. 18세기 청교도의 긴 문장과 신학 어휘를 따라가며, 고난 가운데 마음에 평안과 밝음을 주는 이 빛을 배워 봅니다.",
+  "verse": {
+    "reference": "Matthew 16:17",
+    "reference_ko": "마태복음 16:17",
+    "translation": "WEB",
+    "english": "Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.”",
+    "korean": "예수께서 그에게 대답하셨습니다. “시몬 바 요나야, 너는 복이 있다. 이것을 너에게 드러내신 분은 사람이 아니라 하늘에 계신 내 아버지이시다.”",
+    "reflection": "오늘 하루, 하나님에 대해 '아는 것'에서 멈추지 말고 그분의 선하심과 거룩하심을 마음으로 맛보는 한 순간을 찾아보세요."
+  },
+  "key_sentences": [
+    {
+      "id": 1,
+      "english": "That there is such a thing as a spiritual and divine light, immediately imparted to the soul by God, of a different nature from any that is obtained by natural means.",
+      "paraphrase": "There really is a spiritual, divine light that God gives directly to the soul—a light completely different in kind from anything we gain by natural means.",
+      "pronunciation": "댓 데어 이즈 서치 어 씽 애즈 어 스피리추얼 앤드 디바인 라이트, 이미디엇리 임파티드 투 더 소울 바이 갓, 오브 어 디퍼런트 네이처 프럼 애니 댓 이즈 어브테인드 바이 내추럴 민즈. (강세: THAT · SUCH · SPIRitual · diVINE · LIGHT · imME:diate·ly · imPARTed · SOUL · GOD · DIFferent · NA:ture · obTAINED · NATural · MEANS)",
+      "korean": "하나님이 영혼에 직접 주시는 영적이고 신적인 빛이 있고, 그것은 자연적인 수단으로 얻는 어떤 빛과도 성질이 다릅니다.",
+      "structure": "That ...(교리 선언 명사절) there is such a thing as a spiritual and divine light(핵심 명제) / immediately imparted to the soul by God(과거분사구, light 수식) / of a different nature from any that is obtained by natural means(전치사구, light 수식) / that is obtained by natural means(관계절, any 수식)",
+      "grammar": "`That there is ...`는 설교에서 교리를 선언하는 명사절 형식입니다. `such a thing as X`는 'X라고 할 만한 것', `of a different nature from ...`은 '~와 본질이 다른', `that is obtained`은 `any`를 받는 수동태 관계절입니다. `imparted`는 '주어지는·나누어 주어지는'이라는 뜻입니다.",
+      "context": "설교의 교리(DOCTRINE) 선언 문장입니다. 에드워즈는 이어서 이 빛이 무엇인지, 어떻게 하나님이 직접 주시는지, 그리고 그것이 성경적이고 이성적인 근거가 있는지 차례로 풀어 갑니다.",
+      "application_en": "Faith is not only something I reason about; it begins with light that God himself gives.",
+      "application_ko": "신앙은 제가 이성으로 따져 보는 것만이 아닙니다. 하나님께서 친히 주시는 빛에서 시작됩니다.",
+      "focus": "such a thing as / imparted to / of a different nature from"
+    },
+    {
+      "id": 2,
+      "english": "There is a difference between having a rational judgment that honey is sweet, and having a sense of its sweetness.",
+      "paraphrase": "It is one thing to judge rationally that honey is sweet; it is another thing to actually taste its sweetness.",
+      "pronunciation": "데어 이즈 어 디퍼런스 비트윈 해빙 어 래셔널 저지먼트 댓 허니 이즈 스위트, 앤드 해빙 어 센스 오브 잇츠 스위트니스. (강세: DIFference · beTWEEN · RAtional · JUDGment · HONEY · SWEET · SENSE · SWEETness)",
+      "korean": "꿀이 달다는 것을 이성적으로 판단하는 것과, 그 단맛을 실제로 느끼는 것 사이에는 차이가 있습니다.",
+      "structure": "There is a difference(주절) between A and B(두 동명사구 비교) / having a rational judgment that honey is sweet(A: that절을 동반한 판단) / having a sense of its sweetness(B: sense of + 명사)",
+      "grammar": "`There is a difference between A and B`는 'A와 B에는 차이가 있다'입니다. `a judgment that ...`는 '~라는 판단', `a sense of its sweetness`는 '그 단맛을 느끼는 감각'입니다. 전치사 `between` 뒤에는 `having` 동명사구가 병렬로 이어집니다.",
+      "context": "에드워즈는 '신적인 것들에 대한 진정한 감각(sense)'을 설명하려고 꿀의 비유를 듭니다. 머리로 아는 지식과 마음으로 맛보는 앎은 다르다는 것입니다.",
+      "application_en": "I can know that God is good in my head, yet still ask: have I ever really tasted that goodness?",
+      "application_ko": "하나님이 선하시다는 것을 머리로는 알면서도, 그 선하심을 실제로 맛보아 본 적이 있는지 스스로 물어볼 수 있습니다.",
+      "focus": "between A and B / a sense of"
+    },
+    {
+      "id": 3,
+      "english": "There is not only a rational belief that God is holy, and that holiness is a good thing, but there is a sense of the loveliness of God’s holiness.",
+      "paraphrase": "We do not merely believe logically that God is holy and that holiness is good; we also have a heartfelt sense of how lovely God’s holiness is.",
+      "pronunciation": "데어 이즈 낫 온리 어 래셔널 빌리프 댓 갓 이즈 홀리, 앤드 댓 홀리니스 이즈 어 굿 씽, 벗 데어 이즈 어 센스 오브 더 러블리니스 오브 갓즈 홀리니스. (강세: NOT only · RAtional · beLIEF · HOly · GOOD · SENSE · LOVEli·ness · HOliness)",
+      "korean": "하나님이 거룩하시고 거룩함이 좋은 것이라는 이성적인 믿음만 있는 것이 아니라, 하나님의 거룩하심이 얼마나 사랑스러운지 느끼는 감각이 있습니다.",
+      "structure": "There is not only A ... but there is B(not only A but B 구문) / A: a rational belief that ... and that ...(두 개의 that절) / B: a sense of the loveliness of God’s holiness(of 전치사구 연결)",
+      "grammar": "`not only A, but B`는 'A뿐 아니라 B도'입니다. `a belief that ...`의 `that`은 명사절 접속사이고, `a sense of the loveliness`는 '~의 사랑스러움을 느끼는 감각'입니다. `loveliness`는 '사랑스러움, 아름다움'입니다.",
+      "context": "앞의 꿀 비유에 이어, 신앙에는 이성적 동의만이 아니라 하나님의 거룩하심의 아름다움을 느끼는 마음의 감각이 함께 있다고 말합니다.",
+      "application_en": "I want more than correct beliefs about God; I want a heart that finds his holiness lovely.",
+      "application_ko": "하나님에 대해 바른 믿음을 갖는 데서 그치지 않고, 그분의 거룩하심을 사랑스러워하는 마음을 원합니다.",
+      "focus": "not only A but B / a belief that / a sense of"
+    },
+    {
+      "id": 4,
+      "english": "There is a beauty in them so divine and God-like, that it greatly and evidently distinguishes them from things merely human, or that of which men are the inventors and authors; a glory so high and great, that when clearly seen, commands assent to their divine reality.",
+      "paraphrase": "The truths of God’s word have a beauty so divine that they stand out clearly from anything merely human or invented by people; their glory is so great that, once clearly seen, it compels us to accept them as truly from God.",
+      "pronunciation": "데어 이즈 어 뷰티 인 뎀 소 디바인 앤드 갓라이크, 댓 잇 그레잇리 앤드 에비던틀리 디스팅귀시즈 뎀 프럼 씽즈 미어리 휴먼, 오어 댓 오브 위치 멘 아 더 인벤터즈 앤드 어더즈; 어 글로리 소 하이 앤드 그레잇, 댓 웬 클리어리 씬, 커맨즈 어센트 투 데어 디바인 리얼리티. (강세: BEAUty · diVINE · GOD-like · GREATly · Evi·dent·ly · disTINguishes · MERely · HUman · inVENtors · AUthors · GLORY · HIGH · GREAT · CLEARly · comMANDS · asSENT · diVINE · reALity)",
+      "korean": "그 안에는 너무나 신적이고 하나님을 닮은 아름다움이 있어서, 단순히 인간적인 것이나 사람들이 지어낸 것과 크게 또 분명하게 구별됩니다. 그 영광은 너무나 높고 커서, 분명하게 보이기만 하면 그것이 하나님께 속한 진실임을 받아들이게 만듭니다.",
+      "structure": "There is a beauty in them(주절 1) so divine and God-like(형용사구) that it ... distinguishes them ...(so~that 결과절) / or that of which men are the inventors and authors(that = things) / a glory so high and great(병렬 명사구) that ... commands assent(결과절) / when clearly seen(분사구문)",
+      "grammar": "`so + 형용사 + that ...`는 '너무 ~해서 …하다'입니다. `that of which men are the inventors`에서 `that`은 앞의 `things`를 받는 지시대명사이고, `of which`는 '~을 지어내는'이라는 전치사+관계대명사입니다. `when clearly seen`은 `when it is clearly seen`에서 주어와 be동사가 생략된 분사구문이고, `command assent to`는 '~에 동의하게 하다'입니다.",
+      "context": "하나님의 말씀에 담긴 진리들이 성경적이고 이성적인 이유를 설명하는 대목입니다. 말씀 자체에 신적 아름다움이 있어서, 그것을 본 사람은 사람이 지어낸 것이라고 여길 수 없다고 말합니다.",
+      "application_en": "When I read Scripture, I can slow down and look not only at its arguments but at its beauty.",
+      "application_ko": "성경을 읽을 때, 논리만 살피지 않고 그 안에 담긴 아름다움을 천천히 바라볼 수 있습니다.",
+      "focus": "so ... that / that of which / when clearly seen"
+    },
+    {
+      "id": 5,
+      "english": "Such a conviction of the truths of religion as this, arising from a sense of their divine excellency, is included in saving faith.",
+      "paraphrase": "This kind of certainty about religious truth—born from sensing its divine excellence—is part of what saving faith is.",
+      "pronunciation": "서치 어 컨빅션 오브 더 트루스 오브 릴리전 애즈 디스, 어라이징 프럼 어 센스 오브 데어 디바인 엑설런시, 이즈 인클루디드 인 세이빙 페이스. (강세: SUCH · conVICtion · TRUTHS · reLIgion · aRISing · SENSE · diVINE · EXcel·lence · inCLUDED · SAving · FAITH)",
+      "korean": "진리의 신적 탁월함을 느끼는 데서 솟아나는 이런 확신이야말로, 구원에 이르는 믿음에 속한 것입니다.",
+      "structure": "Such a conviction of ... as this(주어) / arising from a sense of their divine excellency(과거분사구, 주어 수식) / is included in saving faith(동사+전치사구)",
+      "grammar": "`such ... as this`는 '이런 ~'이라는 뜻의 강조입니다. `arising from`은 '~에서 생겨나는' 분사구, `be included in`은 '~에 포함되다', `saving faith`는 '구원하는 믿음'입니다.",
+      "context": "앞에서 말한 '신적 아름다움에 대한 확신'이 어떤 믿음인지 정리하는 문장입니다. 단순한 동의를 넘어 구원에 이르는 믿음 안에 들어 있다고 말합니다.",
+      "application_en": "Faith is not just agreeing with facts; it is trusting Christ because his excellence has captured my heart.",
+      "application_ko": "믿음은 사실에 동의하는 데 그치지 않고, 그리스도의 탁월함에 마음이 사로잡혀 그분을 신뢰하는 것입니다.",
+      "focus": "such ... as this / arising from / be included in"
+    },
+    {
+      "id": 6,
+      "english": "But yet this light is not the less immediately from God for that; the faculties are made use of as the subject, and not as the cause.",
+      "paraphrase": "Even so, the fact that our faculties are used does not make this light any less God’s direct gift: our minds are the place where it arrives, not its source.",
+      "pronunciation": "벗 옛 디스 라이트 이즈 낫 더 레스 이미디엇리 프럼 갓 포 댓; 더 패컬티즈 아 메이드 유즈 오브 애즈 더 서브젝트, 앤드 낫 애즈 더 코즈. (강세: YET · LIGHT · not the LESS · imME:diate·ly · GOD · for THAT · FACul·ties · USED · SUBject · NOT · CAUSE)",
+      "korean": "그렇다고 해서 이 빛이 하나님께로부터 직접 오는 것이 덜한 것은 아닙니다. 우리의 능력은 그 빛이 임하는 자리로 쓰일 뿐, 그 빛의 원인이 아닙니다.",
+      "structure": "But yet(양보의 전환) this light is not the less immediately from God for that(주절) / the faculties are made use of(독립절, 수동태) as the subject, and not as the cause(as의 대조)",
+      "grammar": "`not the less ... for that`은 '그렇다고 해서 ~이 덜한 것은 아니다'라는 뜻입니다. `be made use of`는 '이용되다'라는 수동 표현이고, `as the subject, and not as the cause`는 '원인이 아니라 받는 자리로'라는 대조입니다.",
+      "context": "하나님이 직접 주시는 빛이라는 말이 '인간의 이성을 쓰지 않는다'는 뜻은 아니라고 설명하는 대목입니다. 우리의 이성은 빛이 들어오는 자리일 뿐 원인은 아니라고 말합니다.",
+      "application_en": "God can use my mind without depending on it; my study is a place where his light comes, not its source.",
+      "application_ko": "하나님은 제 이성을 쓰실 수 있지만 거기에 기대지 않으십니다. 제 공부는 그 빛이 들어오는 자리일 뿐, 빛의 원인이 아닙니다.",
+      "focus": "not the less ... for that / be made use of / as A, not as B"
+    },
+    {
+      "id": 7,
+      "english": "But persons with an ordinary degree of knowledge are capable, without a long and subtle train of reasoning, to see the divine excellency of the things of religion: they are capable of being taught by the Spirit of God, as well as learned men.",
+      "paraphrase": "Yet ordinary people, without a long and complicated chain of reasoning, are able to see the divine excellence of the things of religion; they too can be taught by God’s Spirit, just as learned scholars can.",
+      "pronunciation": "벗 퍼슨즈 위드 언 오디너리 디그리 오브 널리지 아 케이퍼블, 위드아웃 어 롱 앤드 서틀 트레인 오브 리즈닝, 투 씨 더 디바인 엑설런시 오브 더 씽즈 오브 릴리전: 데어 아 케이퍼블 오브 비잉 토트 바이 더 스피릿 오브 갓, 애즈 웰 애즈 러닝드 멘. (강세: PERsons · ORdi·nary · KNOWLedge · CApable · withOUT · LONG · SUBtle · TRAIN · REAsoning · SEE · diVINE · EXcellence · RELigion · TAUGHT · SPIRit · LEARNed)",
+      "korean": "그러나 보통 수준의 지식을 가진 사람들도, 길고 미묘한 추론을 거치지 않고서도 종교의 신적 탁월함을 볼 수 있습니다. 학식 있는 사람들만큼이나 성령께 가르침을 받을 수 있는 것입니다.",
+      "structure": "But(전환) persons with an ordinary degree of knowledge(주어) are capable(동사) / without a long and subtle train of reasoning(부사구) / to see the divine excellency ...(to부정사, capable 보충) : they(대명사 반복) are capable of being taught by the Spirit of God(as well as learned men)(동명사 수동 + 비교)",
+      "grammar": "`be capable of -ing`는 '~할 수 있다'입니다. `a train of reasoning`은 '이어지는 추론의 과정', `as well as`는 '~만큼이나·~뿐 아니라'입니다. 콜론(:) 뒤의 절은 앞의 내용을 다시 풀어 강조합니다.",
+      "context": "설교의 적용 부분에서, 복음의 증거가 학자만의 것이 아니라 평범한 사람도 성령의 가르침으로 누릴 수 있는 은혜임을 강조합니다.",
+      "application_en": "I do not need to be a scholar to know God; I can ask the Spirit to teach me today.",
+      "application_ko": "하나님을 알기 위해 학자가 될 필요는 없습니다. 오늘 성령께 가르쳐 달라고 구할 수 있습니다.",
+      "focus": "be capable of / a train of reasoning / as well as"
+    },
+    {
+      "id": 8,
+      "english": "This spiritual light is the dawning of the light of glory in the heart. There is nothing so powerful as this to support persons in affliction, and to give the mind peace and brightness in this stormy and dark world.",
+      "paraphrase": "This spiritual light is the first dawn of heaven’s glory rising in the heart. Nothing strengthens people in hardship like it, giving the mind peace and brightness in this stormy, dark world.",
+      "pronunciation": "디스 스피리추얼 라이트 이즈 더 도닝 오브 더 라이트 오브 글로리 인 더 하트. 데어 이즈 낫씽 소 파워풀 애즈 디스 투 서포트 퍼슨즈 인 어플릭션, 앤드 투 기브 더 마인드 피스 앤드 브라이트니스 인 디스 스토미 앤드 다크 월드. (강세: SPIRitual · LIGHT · DAWNing · GLORY · HEART · NOTHing · POWERful · supPORT · afFLICtion · PEACE · BRIGHTness · STORMy · DARK · WORLD)",
+      "korean": "이 영적 빛은 마음속에 영광의 빛이 동트는 것입니다. 고난 가운데 사람을 붙들어 주고, 이 거칠고 어두운 세상에서 마음에 평안과 밝음을 주는 것 중에 이보다 강한 것은 없습니다.",
+      "structure": "This spiritual light(주어) is(동사) the dawning of the light of glory in the heart(보어) / There is nothing(주절 2) so powerful as this(비교) / to support persons in affliction, and to give the mind peace and brightness ...(목적·용도의 to부정사 병렬)",
+      "grammar": "`the dawning of ...`는 '~이 동트는 것·여명'입니다. `nothing so powerful as this to ...`는 '~하기에 이만큼 강한 것은 없다'라는 최상급 비교이고, `give + 목적어 + 명사`는 '~에게 …을 주다'라는 4형식입니다.",
+      "context": "설교 마지막 적용에서 영적 빛이 주는 기쁨과 위로를 설명하는 대목입니다. 이 빛이 고난을 견디게 하고 어두운 세상에서 마음에 평안을 준다고 말합니다.",
+      "application_en": "In a stormy, dark season, I can ask for this light to dawn in my heart and steady my mind.",
+      "application_ko": "거칠고 어두운 시절일수록, 이 빛이 마음에 동트어 제 생각을 붙들어 달라고 기도할 수 있습니다.",
+      "focus": "the dawning of / nothing so ... as / give + 목적어 + 명사"
+    },
+    {
+      "id": 9,
+      "english": "It will turn the heart to God as the fountain of good, and to choose him for the only portion.",
+      "paraphrase": "This light turns the heart toward God as the source of all good, and leads us to choose him as our one and only treasure.",
+      "pronunciation": "잇 윌 턴 더 하트 투 갓 애즈 더 파운틴 오브 굿, 앤드 투 츄즈 힘 포 더 온리 포션. (강세: TURN · HEART · GOD · FOUNtain · GOOD · CHOOSE · ONly · PORtion)",
+      "korean": "그 빛은 마음을 모든 선의 샘인 하나님께로 돌이키고, 그분만을 유일한 몫으로 선택하게 합니다.",
+      "structure": "It(주어) will turn(동사) the heart to God(목적어+전치사구) as the fountain of good(보어) / and (will) to choose him for the only portion(turn과 병렬인 to부정사구)",
+      "grammar": "`turn A to B`는 'A를 B로 돌리다'입니다. `the fountain of good`은 '모든 선의 샘·근원', `choose A for B`는 'A를 B로 택하다', `portion`은 '몫, 분깃'으로 시편의 '나의 몫' 이미지를 떠올리게 합니다.",
+      "context": "이 빛이 영혼의 성향을 바꾼다는 설명의 한 문장입니다. 에드워즈는 이 빛이 세상에서 마음을 떼어 하늘의 것을 향하게 하고, 하나님을 유일한 몫으로 택하게 한다고 말합니다.",
+      "application_en": "I can name the things competing to be my treasure, and choose God as the portion that lasts.",
+      "application_ko": "제 마음의 보물 자리를 두고 겨루는 것들을 떠올려 보고, 변하지 않는 몫으로 하나님을 선택할 수 있습니다.",
+      "focus": "turn A to B / the fountain of good / choose A for B"
+    },
+    {
+      "id": 10,
+      "english": "This light, and this only, has its fruit in an universal holiness of life.",
+      "paraphrase": "Only this light bears fruit in a whole life made holy.",
+      "pronunciation": "디스 라이트, 앤드 디스 온리, 해즈 잇츠 프룻 인 언 유니버설 홀리니스 오브 라이프. (강세: LIGHT · ONly · FRUIT · uniVERsal · HOliness · LIFE)",
+      "korean": "이 빛만이 삶 전체를 거룩하게 하는 열매를 맺습니다.",
+      "structure": "This light, and this only(주어, 동격 강조) / has(동사) its fruit in an universal holiness of life(in 전치사구)",
+      "grammar": "`and this only`는 '그리고 오직 이것만'이라는 강조입니다. `have its fruit in ...`은 '~ 안에서 열매를 맺다'입니다. `universal holiness`는 '삶 전체에 걸친 거룩함'이고, `an universal`은 18세기 표기로 현대 영어로는 `a universal`입니다.",
+      "context": "설교 마지막 문단에서, 이 빛이 단순한 지식이 아니라 삶 전체의 거룩과 순종으로 이어진다고 말하며 설교를 맺습니다.",
+      "application_en": "Real light from God reaches my daily choices, not just my ideas.",
+      "application_ko": "하나님이 주시는 참 빛은 제 생각에만 머물지 않고 매일의 선택까지 비춥니다.",
+      "focus": "and this only / have its fruit in / an universal"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "impart",
+      "pos": "동사",
+      "pronunciation": "임파트 (강세: 파)",
+      "meaning": "주다, 나누어 주다, 전해 주다",
+      "hint": "give, bestow, pass on",
+      "example_en": "A good teacher can impart more than facts—a love for the subject can be passed on too.",
+      "example_ko": "좋은 선생님은 사실만이 아니라 그 주제를 향한 사랑까지도 전해 줄 수 있습니다."
+    },
+    {
+      "word": "notional",
+      "pos": "형용사",
+      "pronunciation": "노셔널 (강세: 노)",
+      "meaning": "관념적인, 머리로만 아는",
+      "hint": "merely intellectual, not felt or lived",
+      "example_en": "A notional faith can agree with the truth without ever tasting it.",
+      "example_ko": "관념만의 믿음은 진리에 동의하면서도 그것을 맛보지는 못할 수 있습니다."
+    },
+    {
+      "word": "loveliness",
+      "pos": "명사",
+      "pronunciation": "러블리니스 (강세: 러)",
+      "meaning": "사랑스러움, 아름다움",
+      "hint": "beauty that draws love; charm",
+      "example_en": "The loveliness of holiness is easier to sense than to define.",
+      "example_ko": "거룩함의 사랑스러움은 정의하기보다 느끼기가 더 쉽습니다."
+    },
+    {
+      "word": "excellency",
+      "pos": "명사",
+      "pronunciation": "엑설런시 (강세: 셀)",
+      "meaning": "탁월함, 뛰어남",
+      "hint": "excellence, supreme worth",
+      "example_en": "The excellency of Christ is the theme of every sermon here.",
+      "example_ko": "그리스도의 탁월함이 이곳 모든 설교의 주제입니다."
+    },
+    {
+      "word": "assent",
+      "pos": "명사",
+      "pronunciation": "어센트 (강세: 센)",
+      "meaning": "동의, 승인",
+      "hint": "agreement, acceptance",
+      "example_en": "When the beauty of the gospel is clearly seen, it commands assent.",
+      "example_ko": "복음의 아름다움이 분명히 보이면, 그것은 동의를 이끌어 냅니다."
+    },
+    {
+      "word": "conviction",
+      "pos": "명사",
+      "pronunciation": "컨빅션 (강세: 빅)",
+      "meaning": "확신, 확신감",
+      "hint": "firm certainty, being convinced",
+      "example_en": "Conviction is more than an opinion; it is a truth the heart has accepted.",
+      "example_ko": "확신은 의견 이상입니다. 마음이 받아들인 진리입니다."
+    },
+    {
+      "word": "faculty",
+      "pos": "명사",
+      "pronunciation": "패컬티 (강세: 패)",
+      "meaning": "능력, 기능(이성의 기능)",
+      "hint": "power or ability of the mind; often plural",
+      "example_en": "God uses our faculties without making them the source of his light.",
+      "example_ko": "하나님은 우리의 능력을 쓰시되, 그것을 빛의 원인으로 삼지는 않으십니다."
+    },
+    {
+      "word": "affliction",
+      "pos": "명사",
+      "pronunciation": "어플릭션 (강세: 플릭)",
+      "meaning": "고난, 환난",
+      "hint": "suffering, hardship, trouble",
+      "example_en": "This light has power to support a person in affliction.",
+      "example_ko": "이 빛에는 고난 가운데 있는 사람을 붙들어 주는 힘이 있습니다."
+    },
+    {
+      "word": "dawning",
+      "pos": "명사",
+      "pronunciation": "도닝 (강세: 도)",
+      "meaning": "동틂, 여명, 시작",
+      "hint": "first light of day; a beginning",
+      "example_en": "The spiritual light is the dawning of the light of glory in the heart.",
+      "example_ko": "영적 빛은 마음속에 영광의 빛이 동트는 것입니다."
+    },
+    {
+      "word": "portion",
+      "pos": "명사",
+      "pronunciation": "포션 (강세: 포)",
+      "meaning": "몫, 분깃",
+      "hint": "share, allotted part",
+      "example_en": "The psalmist calls God his portion forever.",
+      "example_ko": "시편 기자는 하나님을 영원한 자신의 몫이라고 부릅니다."
+    }
+  ],
+  "shadowing": {
+    "tip": "에드워즈의 문장은 세미콜론(;)과 콜론(:)을 중심으로 호흡을 나누면 좋습니다. 먼저 주어와 동사(주절)를 찾고, 그 앞뒤의 관계절과 분사구를 하나씩 덧붙이며 읽어 보세요.",
+    "steps": [
+      "0.75x 속도로 원문을 들으며 세미콜론과 콜론에서 짧게 호흡합니다.",
+      "문장을 주절과 수식어(관계절·분사구)로 나누어 표시한 뒤, 주절부터 완전하게 읽습니다.",
+      "수식어를 하나씩 붙여 완전한 문장으로 3회 반복합니다.",
+      "10문장을 모두 체크하면 오늘의 DAY가 완료로 기록됩니다."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "에드워즈가 꿀의 비유로 설명한 '이성적 판단'과 '단맛을 느끼는 감각'의 차이로 가장 적절한 것은?",
+      "options": [
+        "꿀이 달다는 사실을 머리로 아는 것과, 그 단맛을 실제로 맛보는 것은 다르다.",
+        "꿀은 이성으로만 이해할 수 있고 감각으로는 알 수 없다.",
+        "꿀이 달다는 판단은 사람마다 다르므로 믿을 수 없다.",
+        "단맛을 느끼는 감각이 있으면 이성적 판단은 필요 없다."
+      ],
+      "answer": 0,
+      "explanation": "에드워즈는 꿀이 달다는 것을 이성적으로 판단하는 것과 실제로 그 단맛을 느끼는 것이 다르듯, 하나님에 대한 이성적 믿음과 마음으로 느끼는 감각도 다르다고 말합니다."
+    },
+    {
+      "question": "“this light is not the less immediately from God for that”에서 에드워즈가 말하는 것은?",
+      "options": [
+        "우리의 이성이 쓰인다고 해서 하나님이 직접 주시는 빛이라는 성격이 줄어드는 것은 아니다.",
+        "우리의 이성이 빛의 원인이므로 하나님이 직접 주시는 것은 아니다.",
+        "이 빛은 학식 있는 사람들에게만 주어진다.",
+        "이 빛은 자연적인 수단으로 충분히 얻을 수 있다."
+      ],
+      "answer": 0,
+      "explanation": "`not the less ... for that`은 '그렇다고 해서 ~이 덜한 것은 아니다'입니다. 우리의 능력은 빛이 임하는 자리(subject)일 뿐 원인(cause)이 아니라고 말합니다."
+    },
+    {
+      "question": "“This light, and this only, has its fruit in an universal holiness of life.”의 뜻으로 가장 가까운 것은?",
+      "options": [
+        "이 빛만이 삶 전체를 거룩하게 하는 열매를 맺는다.",
+        "이 빛은 삶의 일부에서만 거룩함을 보여 준다.",
+        "거룩한 삶을 살면 이 빛을 받을 필요가 없다.",
+        "이 빛은 지식만 늘려 줄 뿐 삶을 바꾸지는 않는다."
+      ],
+      "answer": 0,
+      "explanation": "`have its fruit in ...`은 '~ 안에서 열매를 맺다', `universal holiness`는 '삶 전체에 걸친 거룩함'입니다. 이 빛은 단순한 지식이 아니라 삶 전체의 거룩으로 이어집니다."
+    }
+  ],
+  "closing": "오늘의 말씀을 다시 읽으며, '하나님에 대해 머리로 아는 것'과 '마음으로 맛본 것'을 한 가지씩 적어 보세요. 그리고 성령께 오늘 그분의 선하심을 실제로 맛보게 해 달라고 한국어와 영어로 한 줄씩 기도해 봅니다."
+}

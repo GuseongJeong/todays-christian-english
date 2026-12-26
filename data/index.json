@@ -6,8 +6,8 @@
     "description": "매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널",
     "short_description": "공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브",
     "start_date": "2026-12-26",
-    "featured_day": 3,
-    "updated": "2026-12-26",
+    "featured_day": 4,
+    "updated": "2026-12-27",
     "language": "ko",
     "license_note": "설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다."
   },
@@ -35,6 +35,14 @@
       "dates": "1816–1900",
       "tradition": "영국 성공회",
       "days": [3]
+    },
+    {
+      "id": "edwards",
+      "name": "Jonathan Edwards",
+      "name_ko": "조너선 에드워즈",
+      "dates": "1703–1758",
+      "tradition": "미국 회중교회",
+      "days": [4]
     }
   ],
   "difficulties": [
@@ -111,6 +119,29 @@
       "excerpt": "The gates of heaven are broad enough to receive the worst of sinners, but too narrow to admit the smallest grain of unforsaken sin.",
       "excerpt_ko": "천국의 문은 가장 악한 죄인도 받을 만큼 넓지만, 내버리지 않은 가장 작은 죄 한 알도 들이지 못할 만큼 좁습니다.",
       "file": "data/days/003.json"
+    },
+    {
+      "day": 4,
+      "id": "004",
+      "title": "머리로 아는 믿음, 마음으로 맛보는 신적 빛",
+      "subtitle": "A Divine and Supernatural Light",
+      "preacher_id": "edwards",
+      "preacher": "Jonathan Edwards",
+      "preacher_ko": "조너선 에드워즈",
+      "dates": "1703–1758",
+      "tradition": "미국 회중교회",
+      "sermon_title": "A Divine and Supernatural Light",
+      "scripture": "Matthew 16:17",
+      "scripture_ko": "마태복음 16:17",
+      "scripture_translation": "WEB",
+      "preached_label": "1734년 간행 (노샘프턴에서 설교)",
+      "difficulty": 4,
+      "difficulty_label": "고급 · C1",
+      "study_minutes": 40,
+      "tags": ["영적 빛", "회심", "성령"],
+      "excerpt": "There is a difference between having a rational judgment that honey is sweet, and having a sense of its sweetness.",
+      "excerpt_ko": "꿀이 달다는 것을 이성적으로 판단하는 것과, 그 단맛을 실제로 느끼는 것 사이에는 차이가 있습니다.",
+      "file": "data/days/004.json"
     }
   ]
 }
