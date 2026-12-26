@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://guseongjeong.github.io/todays-christian-english/sitemap.xml
+Sitemap: https://todays-christian-english.vercel.app/sitemap.xml

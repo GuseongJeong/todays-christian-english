@@ -6,9 +6,9 @@
 공개 도메인 고전 설교에서 고른 **오늘의 핵심 문장 10개**로 발음·강세, 문장 구조, 핵심 문법, 설교 문맥, 현대어 요약, 한국어 번역, 응용 문장, TTS 섀도잉, 복습 퀴즈까지 매일 학습하는 정적 웹 아카이브입니다. 빌드 도구 없이 순수 HTML/CSS/JavaScript와 JSON만으로 동작하며 Vercel, GitHub Pages 등 정적 호스팅에 그대로 올릴 수 있습니다.
 
 - **사이트 제목**: Todays Christian English — 매일 설교로 배우는 크리스천 영어
-- **라이브 사이트**: https://guseongjeong.github.io/todays-christian-english/
-- **공개 저장소**: https://github.com/GuseongJeong/todays-christian-english
-- **문의·오류 제보**: [GitHub Issues](https://github.com/GuseongJeong/todays-christian-english/issues) (개인 이메일 주소는 공개하지 않습니다)
+- **라이브 사이트**: https://todays-christian-english.vercel.app/
+- **문의·오류 제보**: [오늘의 크리스천 영어 티스토리 방명록](https://todayschristianenglish.tistory.com/guestbook) (개인 이메일 주소는 공개하지 않습니다)
+- **소스 저장소 (운영 관리용)**: https://github.com/GuseongJeong/todays-christian-english
 - **현재 수록**: DAY 001–003 (설교 30문장, 단어 30개, 퀴즈 9문항)
 - **설교자 디렉터리**: 공개 도메인 고전 설교자 9명
 - **성경 번역**: World English Bible (WEB, Public Domain)
@@ -49,14 +49,14 @@ python3 -m http.server 8000
 ## 2. 파일 구조
 
 ```text
-todays-christian-english/        # 공개 저장소 루트 (GuseongJeong/todays-christian-english)
+todays-christian-english/        # 공개 저장소 루트
 ├── index.html                 # 홈 + 아카이브 + 설교자 SPA 셸
 ├── styles.css                 # 반응형 에디토리얼 스타일 (라이트/다크)
 ├── app.js                     # 해시 라우팅, 필터, TTS, 진도, 퀴즈, 마크다운 복사
 ├── about.html                 # 소개
 ├── copyright.html             # 저작권·퍼블릭 도메인 안내
 ├── privacy.html               # 개인정보처리방침
-├── contact.html               # 문의 안내 (GitHub Issues)
+├── contact.html               # 문의 안내 (티스토리 방명록)
 ├── 404.html                   # 정적 호스팅용 404
 ├── vercel.json                # Vercel 정적 배포 설정 + 보안 헤더
 ├── .nojekyll                  # GitHub Pages Jekyll 비활성화
@@ -209,13 +209,13 @@ python3 -m http.server 8000
 
 ## 4. 배포 방법
 
-### 4-1. Vercel
+### 4-1. Vercel (현재 라이브)
 
 1. 프로젝트 폴더를 Git 저장소에 올리거나, Vercel 대시보드에서 폴더를 Import합니다.
 2. Framework Preset: **Other**
 3. Build Command: 비움 / Output Directory: 비움(루트 그대로)
-4. Deploy를 누르면 `index.html`, `styles.css`, `app.js`, `data/`가 정적 파일로 서빙됩니다. `vercel.json`의 `cleanUrls:true`로 `/about` 같은 경로도 사용할 수 있습니다.
-5. 배포 후 Settings → Domains에서 도메인을 연결합니다.
+4. Deploy를 누르면 `index.html`, `styles.css`, `app.js`, `data/`가 정적 파일로 서빙됩니다. `vercel.json`의 `cleanUrls:true`로 `/about` 같은 경로(`.html` 주소는 clean URL로 리다이렉트)를 사용할 수 있습니다.
+5. 라이브 주소는 **https://todays-christian-english.vercel.app/** 이며, `index.html`의 `canonical`·`og:url`·`og:image`, `robots.txt`의 `Sitemap`, `sitemap.xml`이 모두 이 주소를 기준으로 설정되어 있습니다. 배포 후 Settings → Domains에서 도메인을 연결합니다.
 
 CLI를 쓸 경우(로그인 후):
 
@@ -224,21 +224,17 @@ cd todays-christian-english   # 공개 저장소 루트
 npx vercel --prod
 ```
 
-### 4-2. GitHub Pages (현재 라이브)
+### 4-2. 이전 GitHub Pages 배포 (미사용)
 
-1. 공개 저장소 `GuseongJeong/todays-christian-english`의 `main` 브랜치 루트에 이 폴더의 내용이 올라가 있습니다.
-2. 저장소 **Settings → Pages → Build and deployment**에서 Source를 **Deploy from a branch**로 두고, Branch를 `main` / `/ (root)`로 선택합니다.
-3. `.nojekyll` 파일이 포함되어 있어 Jekyll 빌드 없이 정적 파일 그대로 배포됩니다.
-4. 해시 라우팅(`#/day/1`)이므로 `https://guseongjeong.github.io/todays-christian-english/` 하위 경로에서도 별도 rewrite 설정 없이 동작합니다.
-5. 라이브 주소는 **https://guseongjeong.github.io/todays-christian-english/** 이며, `index.html`의 `canonical`·`og:url`·`og:image`, `robots.txt`의 `Sitemap`, `sitemap.xml`이 모두 이 주소를 기준으로 설정되어 있습니다.
+초기 배포에는 GitHub Pages를 사용했으나, 현재 공개 사이트는 Vercel(`https://todays-christian-english.vercel.app/`)로 운영합니다. 사이트 메타·문의처·정책 문구는 모두 Vercel 주소와 티스토리 방명록 기준으로 정리했으며, `.nojekyll` 파일은 정적 호스팅 호환을 위해 남겨 둡니다.
 
 ### 4-3. 배포 전 체크리스트
 
 문의 채널·도메인 메타·정책 문구는 라이브 배포 전에 반영을 마쳤습니다.
 
-- [x] **문의 채널**: 개인 이메일 주소 대신 GitHub Issues(`https://github.com/GuseongJeong/todays-christian-english/issues`)를 공개 문의·정정 창구로 사용합니다. 사이트와 저장소에는 개인 이메일 주소나 전화번호를 두지 않습니다.
-- [x] **도메인 메타**: `index.html`의 `canonical`, `og:url`, `og:image`를 라이브 주소 `https://guseongjeong.github.io/todays-christian-english/`로 설정했습니다.
-- [x] **robots.txt·sitemap.xml**: `robots.txt`의 `Sitemap:`과 `sitemap.xml`(홈·`about.html`·`copyright.html`·`privacy.html`·`contact.html`)을 라이브 주소로 설정했습니다.
+- [x] **문의 채널**: 개인 이메일 주소 대신 오늘의 크리스천 영어 티스토리 방명록(`https://todayschristianenglish.tistory.com/guestbook`)을 공개 문의·정정 창구로 사용합니다. 사이트와 저장소에는 개인 이메일 주소나 전화번호를 두지 않습니다.
+- [x] **도메인 메타**: `index.html`의 `canonical`, `og:url`, `og:image`를 라이브 주소 `https://todays-christian-english.vercel.app/`로 설정했습니다.
+- [x] **robots.txt·sitemap.xml**: `robots.txt`의 `Sitemap:`과 `sitemap.xml`(홈·`about`·`copyright`·`privacy`·`contact`)을 라이브 주소로 설정했습니다.
 - [ ] **AdSense**: 승인 전에는 광고를 넣지 않습니다. 승인 후 `index.html`과 `app.js`의 `ADSENSE_SLOT_HOME_INLINE`, `ADSENSE_SLOT_DAY_BOTTOM` 주석 위치에 광고 단위 코드를 넣으세요. `ads.txt`는 AdSense에서 받은 내용으로 추가합니다.
 - [ ] **정책 페이지 검토**: `privacy.html`의 시행일·문의처·광고 문구가 실제 운영 방식과 맞는지 확인하세요.
 - [ ] **설교 원문 링크 재확인**: 배포 시점에 내부 보관소의 `verification/sources/` 스냅샷으로 인용문 기계 검증을 다시 실행하세요.
@@ -275,7 +271,7 @@ npx vercel --prod
 - **원문 전사본**: Ryle 설교 전사본은 원문 스캔을 기계 판독·교정한 자료로 일부 다른 구간에 OCR 오류가 있을 수 있습니다. 이 사이트가 인용한 30문장은 모두 깨끗하게 대조된 문장만 골랐습니다.
 - **TTS**: Web Speech API는 브라우저·OS의 음성 엔진에 따라 목소리 품질과 사용 가능 여부가 달라집니다. 음성이 없는 환경에서는 안내 토스트가 표시됩니다.
 - **광고**: AdSense 코드는 아직 삽입되지 않았습니다. 광고 심사·정책 준수는 계정 승인 후 별도로 확인해야 합니다.
-- **문의 채널**: 문의·오류 제보는 GitHub Issues로 받습니다. 공개 게시판이므로 개인정보나 민감한 정보는 적지 않도록 안내하고 있습니다.
+- **문의 채널**: 문의·오류 제보는 오늘의 크리스천 영어 티스토리 방명록에서 받습니다. 공개 게시판이므로 개인정보나 민감한 정보는 적지 않도록 안내하고 있습니다.
 
 ---
 
