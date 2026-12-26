@@ -6,6 +6,9 @@
 공개 도메인 고전 설교에서 고른 **오늘의 핵심 문장 10개**로 발음·강세, 문장 구조, 핵심 문법, 설교 문맥, 현대어 요약, 한국어 번역, 응용 문장, TTS 섀도잉, 복습 퀴즈까지 매일 학습하는 정적 웹 아카이브입니다. 빌드 도구 없이 순수 HTML/CSS/JavaScript와 JSON만으로 동작하며 Vercel, GitHub Pages 등 정적 호스팅에 그대로 올릴 수 있습니다.
 
 - **사이트 제목**: Todays Christian English — 매일 설교로 배우는 크리스천 영어
+- **라이브 사이트**: https://guseongjeong.github.io/todays-christian-english/
+- **공개 저장소**: https://github.com/GuseongJeong/todays-christian-english
+- **문의·오류 제보**: [GitHub Issues](https://github.com/GuseongJeong/todays-christian-english/issues) (개인 이메일 주소는 공개하지 않습니다)
 - **현재 수록**: DAY 001–003 (설교 30문장, 단어 30개, 퀴즈 9문항)
 - **설교자 디렉터리**: 공개 도메인 고전 설교자 9명
 - **성경 번역**: World English Bible (WEB, Public Domain)
@@ -15,10 +18,10 @@
 
 ## 1. 빠른 로컬 미리보기
 
-프로젝트 폴더에서:
+프로젝트 폴더(공개 저장소 루트)에서:
 
 ```bash
-cd projects/todays-christian-english
+cd todays-christian-english
 python3 -m http.server 8000
 # 브라우저에서 http://localhost:8000 접속
 ```
@@ -46,43 +49,35 @@ python3 -m http.server 8000
 ## 2. 파일 구조
 
 ```text
-projects/todays-christian-english/
+todays-christian-english/        # 공개 저장소 루트 (GuseongJeong/todays-christian-english)
 ├── index.html                 # 홈 + 아카이브 + 설교자 SPA 셸
 ├── styles.css                 # 반응형 에디토리얼 스타일 (라이트/다크)
 ├── app.js                     # 해시 라우팅, 필터, TTS, 진도, 퀴즈, 마크다운 복사
 ├── about.html                 # 소개
 ├── copyright.html             # 저작권·퍼블릭 도메인 안내
 ├── privacy.html               # 개인정보처리방침
-├── contact.html               # 문의 안내
+├── contact.html               # 문의 안내 (GitHub Issues)
 ├── 404.html                   # 정적 호스팅용 404
 ├── vercel.json                # Vercel 정적 배포 설정 + 보안 헤더
 ├── .nojekyll                  # GitHub Pages Jekyll 비활성화
-├── robots.txt                 # 크롤링 허용
+├── robots.txt                 # 크롤링 허용 + sitemap.xml 위치
+├── sitemap.xml                # 홈·정책 페이지 사이트맵
 ├── README.md
 ├── assets/
 │   ├── favicon.svg
 │   ├── og-cover.svg           # Open Graph 대표 이미지 원본
 │   ├── og-cover.png           # Open Graph 대표 이미지 (1200×630 PNG)
 │   └── policy.js              # 정적 정책 페이지용 테마 토글/연도
-├── data/
-│   ├── index.json             # 사이트 메타, DAY 목록, 설교자 목록, 스키마 버전
-│   ├── preachers.json         # 공개 도메인 설교자 디렉터리 9명
-│   └── days/
-│       ├── 001.json           # DAY 001 — Charles H. Spurgeon (1855)
-│       ├── 002.json           # DAY 002 — Dwight L. Moody (1884)
-│       └── 003.json           # DAY 003 — J. C. Ryle (1900)
-├── verification/
-│   ├── verify_quotes.py       # 인용문 30개를 원문 스냅샷과 기계 대조
-│   ├── day_001_quotes.json    # 검증 결과
-│   ├── day_002_quotes.json
-│   ├── day_003_quotes.json
-│   ├── browser_verification.json
-│   └── sources/
-│       ├── spurgeon_1855.txt  # 공개 도메인 원문 전사 스냅샷
-│       ├── moody_1884.txt
-│       └── ryle_1900.txt
-└── preview_*.png              # 데스크톱/모바일 검증 스크린샷
+└── data/
+    ├── index.json             # 사이트 메타, DAY 목록, 설교자 목록, 스키마 버전
+    ├── preachers.json         # 공개 도메인 설교자 디렉터리 9명
+    └── days/
+        ├── 001.json           # DAY 001 — Charles H. Spurgeon (1855)
+        ├── 002.json           # DAY 002 — Dwight L. Moody (1884)
+        └── 003.json           # DAY 003 — J. C. Ryle (1900)
 ```
+
+원문 인용문 기계 검증 스크립트(`verify_quotes.py`)·원문 스냅샷·검증 결과 JSON·브라우저 검증 스크린샷은 공개 저장소에 포함하지 않고 운영 내부에서 별도로 보관합니다. 공개 사이트에는 각 DAY 페이지의 공개 도메인 원문 출처 링크만 표시합니다.
 
 ### 주요 기능
 
@@ -108,10 +103,12 @@ projects/todays-christian-english/
 
 ### 3-2. 원문 스냅샷과 인용문 검증
 
-1. 원문 페이지를 내려받아 `verification/sources/{preacher}_{year}.txt`로 저장합니다. HTML에서 본문 문단만 뽑아 평문으로 저장하면 됩니다.
+원문 인용문 기계 검증은 운영 내부에서 진행합니다. 검증 스크립트·원문 스냅샷·검증 결과 기록은 공개 저장소에 넣지 않으며, 공개 사이트에는 각 DAY 페이지의 출처 링크만 표시합니다.
+
+1. 원문 페이지를 내려받아 내부 보관소의 `verification/sources/{preacher}_{year}.txt`로 저장합니다. HTML에서 본문 문단만 뽑아 평문으로 저장하면 됩니다.
 2. 설교에서 **정확히 10문장**을 고릅니다. 너무 길면 문장을 자르지 말고, 가능하면 원문의 완결된 문장을 그대로 발췌합니다. 고어 철자(`armour`, `Holy Ghost`, `unto`)는 그대로 둡니다.
-3. `verification/verify_quotes.py`의 `SOURCES` 딕셔너리에 새 DAY 번호와 스냅샷 경로를 추가합니다.
-4. `python3 verification/verify_quotes.py` 실행 → `day_004_quotes.json`이 생성되고 10/10이어야 통과입니다.
+3. 내부 검증 스크립트 `verify_quotes.py`의 `SOURCES` 딕셔너리에 새 DAY 번호와 스냅샷 경로를 추가합니다.
+4. 검증 스크립트를 실행 → `day_004_quotes.json`이 생성되고 10/10이어야 통과입니다.
 5. 인용문과 별도로 **현대어 요약(paraphrase)**을 새로 씁니다. paraphrase는 원문 인용이 아니며 화면에서 `MODERN ENGLISH`로 구분됩니다.
 
 ### 3-3. JSON 작성
@@ -197,9 +194,9 @@ projects/todays-christian-english/
 ### 3-4. 추가 후 확인
 
 ```bash
-cd projects/todays-christian-english
-python3 verification/verify_quotes.py
+cd todays-christian-english   # 공개 저장소 루트
 python3 -m http.server 8000
+# 원문 인용 검증은 내부 검증 스크립트로 별도 실행 (공개 저장소에 미포함)
 ```
 
 - `/#/day/4`가 열리고 문장 10개·단어 10개·퀴즈 3문항이 보이는지 확인
@@ -223,29 +220,28 @@ python3 -m http.server 8000
 CLI를 쓸 경우(로그인 후):
 
 ```bash
-cd projects/todays-christian-english
+cd todays-christian-english   # 공개 저장소 루트
 npx vercel --prod
 ```
 
-### 4-2. GitHub Pages
+### 4-2. GitHub Pages (현재 라이브)
 
-1. 이 폴더의 내용을 GitHub 저장소 루트에 올립니다.
+1. 공개 저장소 `GuseongJeong/todays-christian-english`의 `main` 브랜치 루트에 이 폴더의 내용이 올라가 있습니다.
 2. 저장소 **Settings → Pages → Build and deployment**에서 Source를 **Deploy from a branch**로 두고, Branch를 `main` / `/ (root)`로 선택합니다.
 3. `.nojekyll` 파일이 포함되어 있어 Jekyll 빌드 없이 정적 파일 그대로 배포됩니다.
-4. 해시 라우팅(`#/day/1`)이므로 `username.github.io/repo/` 하위 경로에서도 별도 rewrite 설정 없이 동작합니다.
-5. 프로젝트 페이지 주소가 `https://username.github.io/repo/`라면, 필요 시 `index.html`의 정적 메타 설명과 `robots.txt` 주석을 실제 주소에 맞게 확인하세요.
+4. 해시 라우팅(`#/day/1`)이므로 `https://guseongjeong.github.io/todays-christian-english/` 하위 경로에서도 별도 rewrite 설정 없이 동작합니다.
+5. 라이브 주소는 **https://guseongjeong.github.io/todays-christian-english/** 이며, `index.html`의 `canonical`·`og:url`·`og:image`, `robots.txt`의 `Sitemap`, `sitemap.xml`이 모두 이 주소를 기준으로 설정되어 있습니다.
 
-### 4-3. 배포 전 체크리스트 (중요)
+### 4-3. 배포 전 체크리스트
 
-배포 전에 아래 항목을 반드시 처리하세요. 현재 저장소는 “배포 준비 완료” 상태이지만 운영자 정보가 필요한 자리표시자가 남아 있습니다.
+문의 채널·도메인 메타·정책 문구는 라이브 배포 전에 반영을 마쳤습니다.
 
-- [ ] **문의 이메일 교체**: `privacy.html`, `contact.html`의 `contact@todays-christian-english.com`을 실제 수신 가능한 이메일로 바꾸고, 이메일 아래의 “※ 배포 전 운영자가 실제 수신 이메일로 교체해야 합니다.” 안내 문단을 삭제하세요.
-- [ ] **도메인 메타 교체**: `index.html` 상단의 주석 처리된 `canonical`, `og:url`, `og:image`를 실제 도메인으로 바꾸고 주석을 해제하세요. `og:image`는 `https://실제도메인/assets/og-cover.png`를 사용하면 됩니다(1200×630).
-- [ ] **robots.txt**: `Sitemap:` 주석을 해제하고 실제 도메인으로 바꾸거나, 사이트맵이 없으면 그대로 두어도 됩니다.
+- [x] **문의 채널**: 개인 이메일 주소 대신 GitHub Issues(`https://github.com/GuseongJeong/todays-christian-english/issues`)를 공개 문의·정정 창구로 사용합니다. 사이트와 저장소에는 개인 이메일 주소나 전화번호를 두지 않습니다.
+- [x] **도메인 메타**: `index.html`의 `canonical`, `og:url`, `og:image`를 라이브 주소 `https://guseongjeong.github.io/todays-christian-english/`로 설정했습니다.
+- [x] **robots.txt·sitemap.xml**: `robots.txt`의 `Sitemap:`과 `sitemap.xml`(홈·`about.html`·`copyright.html`·`privacy.html`·`contact.html`)을 라이브 주소로 설정했습니다.
 - [ ] **AdSense**: 승인 전에는 광고를 넣지 않습니다. 승인 후 `index.html`과 `app.js`의 `ADSENSE_SLOT_HOME_INLINE`, `ADSENSE_SLOT_DAY_BOTTOM` 주석 위치에 광고 단위 코드를 넣으세요. `ads.txt`는 AdSense에서 받은 내용으로 추가합니다.
 - [ ] **정책 페이지 검토**: `privacy.html`의 시행일·문의처·광고 문구가 실제 운영 방식과 맞는지 확인하세요.
-- [ ] **이메일 주소가 공개되는 것에 동의하는지 확인**: 문의처는 사이트에 공개됩니다. 개인 네이버 메일을 그대로 노출하지 말고, 가능하면 사이트 전용 주소나 별칭을 쓰세요.
-- [ ] **설교 원문 링크 재확인**: 배포 시점에 `verification/sources/`의 스냅샷과 `verify_quotes.py`를 다시 실행하세요.
+- [ ] **설교 원문 링크 재확인**: 배포 시점에 내부 보관소의 `verification/sources/` 스냅샷으로 인용문 기계 검증을 다시 실행하세요.
 
 ---
 
@@ -263,7 +259,7 @@ npx vercel --prod
 - [ ] `copyright.html`의 DAY 출처 표와 `data/days/00N.json`의 `source_url`이 맞는가?
 - [ ] `data/preachers.json`의 `pd_basis`에 사망 연도·간행 연도·근거를 적었는가?
 
-현재 DAY 001–003의 검증 결과는 `verification/day_00{1,2,3}_quotes.json`에 있으며, 2026-12-26 기준 **30/30 문장이 원문과 일치**했습니다.
+현재 DAY 001–003은 2026-12-26 기준 **30/30 문장이 원문과 일치**함을 기계 대조로 확인했습니다. 검증 결과 JSON과 원문 스냅샷은 운영 내부 보관소에 있습니다.
 
 | DAY | 설교자 (생몰) | 설교 | 원문 간행 | 원문 출처 |
 |---|---|---|---|---|
@@ -279,7 +275,7 @@ npx vercel --prod
 - **원문 전사본**: Ryle 설교 전사본은 원문 스캔을 기계 판독·교정한 자료로 일부 다른 구간에 OCR 오류가 있을 수 있습니다. 이 사이트가 인용한 30문장은 모두 깨끗하게 대조된 문장만 골랐습니다.
 - **TTS**: Web Speech API는 브라우저·OS의 음성 엔진에 따라 목소리 품질과 사용 가능 여부가 달라집니다. 음성이 없는 환경에서는 안내 토스트가 표시됩니다.
 - **광고**: AdSense 코드는 아직 삽입되지 않았습니다. 광고 심사·정책 준수는 계정 승인 후 별도로 확인해야 합니다.
-- **문의 이메일**: 위 “배포 전 체크리스트”의 자리표시자를 반드시 교체해야 합니다.
+- **문의 채널**: 문의·오류 제보는 GitHub Issues로 받습니다. 공개 게시판이므로 개인정보나 민감한 정보는 적지 않도록 안내하고 있습니다.
 
 ---
 
@@ -287,10 +283,7 @@ npx vercel --prod
 
 ### 6-1. 인용문 대조
 
-```bash
-cd projects/todays-christian-english
-python3 verification/verify_quotes.py
-```
+원문 인용문 기계 대조는 운영 내부 보관소에서 실행하며, 검증 스크립트(`verify_quotes.py`)·원문 스냅샷(`verification/sources/`)·결과 JSON(`day_00N_quotes.json`)은 공개 저장소에 포함하지 않습니다.
 
 2026-12-26 실행 결과:
 
@@ -322,21 +315,9 @@ TOTAL: 30/30 quotes verified
 
 스크린샷:
 
-- `preview_desktop_home.png` — 데스크톱 홈
-- `preview_desktop_day.png` — DAY 001 상단
-- `preview_desktop_day_sentences.png` — DAY 001 문장 카드
-- `preview_desktop_day_dark.png` — 다크 모드
-- `preview_desktop_shadowing.png` — 섀도잉 체크
-- `preview_desktop_quiz.png` — 퀴즈 채점 결과
-- `preview_desktop_preachers.png` — 설교자 디렉터리
-- `preview_mobile_home.png` — 모바일 홈
-- `preview_mobile_day.png` — 모바일 DAY 002 상단
-- `preview_mobile_vocab.png` — 모바일 단어 카드
-- `preview_mobile_shadowing.png` — 모바일 섀도잉
-- `preview_mobile_preachers.png` — 모바일 설교자 디렉터리
-- `preview_mobile_privacy.png` — 모바일 정책 페이지
+검증에 사용한 데스크톱(1440px)·모바일(390px) 스크린샷과 콘솔 로그는 운영 내부 보관소에 있으며, 공개 저장소에는 포함하지 않습니다.
 
-> 검증 환경 메모: 이 작업 환경에서는 원격 `browser_*` 도구가 `127.0.0.1` 접근을 차단하고, 셸 백그라운드 프로세스가 호출 간 유지되지 않아 임시 터널도 유지할 수 없었습니다. 그래서 동일한 Chromium 엔진을 로컬 Playwright로 실행해 스크린샷과 콘솔 로그를 수집했습니다. 위 화면은 모두 실제 로컬 서버(`python3 -m http.server`)에서 렌더링한 결과입니다.
+> 검증 환경 메모: 이 작업 환경에서는 원격 `browser_*` 도구가 `127.0.0.1` 접근을 차단하고, 셸 백그라운드 프로세스가 호출 간 유지되지 않아 임시 터널도 유지할 수 없었습니다. 그래서 동일한 Chromium 엔진을 로컬 Playwright로 실행해 스크린샷과 콘솔 로그를 수집했습니다. 검증 화면은 모두 실제 로컬 서버(`python3 -m http.server`)에서 렌더링한 결과입니다.
 
 ---
 
@@ -355,7 +336,6 @@ TOTAL: 30/30 quotes verified
 ## 8. 다음에 이어서 할 일 (선택)
 
 - DAY 004+ 원고 추가 (예: Jonathan Edwards, George Whitefield, John Wesley)
-- 문의 이메일·도메인 메타 교체 후 Vercel/GitHub Pages 배포
 - AdSense 승인 후 광고 슬롯 삽입 및 `ads.txt` 추가
-- `sitemap.xml` 생성(현재는 `robots.txt`만 제공)
+- 새 DAY를 추가하면 `sitemap.xml`의 홈 `lastmod`와 `data/index.json`의 `updated`를 갱신
 - 설교 원문별 오디오 북마크·검색 인덱스 확장이 필요하면 `data/index.json`에 요약 필드를 추가
