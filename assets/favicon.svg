@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Todays Christian English">
+  <rect width="64" height="64" rx="14" fill="#17242b"/>
+  <circle cx="32" cy="20" r="7" fill="#d6a55c"/>
+  <path d="M14 29c6-3 12-2 18 2 6-4 12-5 18-2v23c-6-3-12-3-18 1-6-4-12-4-18-1V29Z" fill="#f6efe2"/>
+  <path d="M32 31v22" stroke="#17242b" stroke-width="2.4"/>
+  <path d="M20 35c3-1 6-1 8 1M20 41c3-1 6-1 8 1M36 36c3-2 6-2 8-1M36 42c3-2 6-2 8-1" stroke="#9f5d36" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

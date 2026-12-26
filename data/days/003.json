@@ -1,0 +1,319 @@
+{
+  "day": 3,
+  "id": "003",
+  "title": "믿음의 경주, 무게를 내려놓고 인내로 달리라",
+  "subtitle": "The Christian Race",
+  "preacher": {
+    "id": "ryle",
+    "name": "J. C. Ryle",
+    "name_ko": "J. C. 라일",
+    "dates": "1816–1900",
+    "death_year": 1900,
+    "tradition": "영국 성공회 · 리버풀 초대 주교",
+    "tradition_short": "영국 성공회",
+    "era": "빅토리아 시대"
+  },
+  "sermon": {
+    "title": "The Christian Race",
+    "title_ko": "그리스도인의 경주",
+    "preached": "1900",
+    "preached_label": "1900년 유고 설교집 간행",
+    "venue": "The Christian Race, and Other Sermons, Sermon XII",
+    "published": "Hodder & Stoughton, London (1900)",
+    "scripture": "Hebrews 12:1-2",
+    "scripture_ko": "히브리서 12:1-2",
+    "scripture_translation": "WEB",
+    "source_url": "https://readinghisword.com/study/sermons/ryle-0712.html",
+    "source_label": "Reading His Word — 1900년 원문 전사",
+    "source_detail": "The Christian Race, and Other Sermons (Hodder & Stoughton, 1900), Sermon XII, p. 154. 라일 사후에 출간된 설교집이며 원문은 공개 도메인입니다. 이 페이지의 인용문은 원문 전사본과 기계 대조로 검증했고, 현대어 요약·한국어 번역·해설은 새로 작성했습니다."
+  },
+  "public_domain": {
+    "badge": "100% Public Domain",
+    "author_died": 1900,
+    "basis": "저자 사망 1900년 · 원문 1900년 간행 · 한국 사후 70년 보호기간 및 미국 pre-1931 기준 공개 도메인"
+  },
+  "difficulty": {
+    "level": 4,
+    "label": "고급",
+    "cefr": "C1",
+    "study_minutes": 35
+  },
+  "summary": "라일은 히브리서 12:1-2의 '경주' 이미지를 따라, 그리스도인의 삶을 오래 달려야 하는 경기로 설명합니다. 경주에는 고난이 따르고, 앞서간 수많은 증인이 있으며, 우리는 걸리적거리는 것을 벗어 버리고 시선을 예수께 고정해야 합니다. 수식어가 많은 긴 문장을 끊어 읽으며 고급 문장력을 익혀 봅니다.",
+  "verse": {
+    "reference": "Hebrews 12:1-2",
+    "reference_ko": "히브리서 12:1-2",
+    "translation": "WEB",
+    "english": "Therefore let us also, seeing we are surrounded by so great a cloud of witnesses, lay aside every weight and the sin which so easily entangles us, and let us run with perseverance the race that is set before us, looking to Jesus, the author and perfecter of faith, who for the joy that was set before him endured the cross, despising its shame, and has sat down at the right hand of the throne of God.",
+    "korean": "그러므로 우리도 이처럼 큰 증인들의 구름에 둘러싸여 있으니, 모든 무거운 것과 우리를 쉽게 얽매는 죄를 벗어 버리고, 우리 앞에 놓인 경주를 인내로 달려갑시다. 믿음의 주요 또 완성하시는 예수님을 바라보면서 말입니다. 예수님은 자신 앞에 놓인 기쁨을 위하여 부끄러움을 개의치 않으시고 십자가를 견디셨으며, 하나님의 보좌 오른편에 앉으셨습니다.",
+    "reflection": "오늘 나를 느리게 만드는 '무게'가 하나 있다면 무엇인지 정직하게 적어 보고, 그것을 내려놓은 채 예수님을 바라보는 연습을 해 보세요."
+  },
+  "key_sentences": [
+    {
+      "id": 1,
+      "english": "You will soon find that to be a real Christian is no light matter.",
+      "paraphrase": "You will quickly discover that being a genuine Christian is no small or easy thing.",
+      "pronunciation": "유 윌 순 파인드 댓 투 비 어 리얼 크리스천 이즈 노 라이트 매터. (강세: SOON · FIND · REAL · CHRIS·tian · LIGHT · MATter)",
+      "korean": "진짜 그리스도인이 되는 것이 가벼운 일이 아니라는 것을 곧 알게 될 것입니다.",
+      "structure": "You(주어) will soon find(동사) that ...(목적어절) / to be a real Christian(that절의 주어) is no light matter(동사+보어)",
+      "grammar": "`find that ...`은 '∼라는 것을 알게 되다'. `to be a real Christian`은 to부정사구가 주어이고, `no light matter`는 '가벼운 일이 아닌 것'입니다. `light`는 무게가 가벼운 → '사소한·쉬운'이라는 뜻으로 이어집니다.",
+      "context": "그리스도인의 경주를 설명하며, 경주에는 고난과 싸움이 따른다고 말한 직후의 결론입니다. 신앙생활을 편안한 취미처럼 여기는 태도를 경계합니다.",
+      "application_en": "Following Christ is not a hobby; it is a commitment that will ask something of me.",
+      "application_ko": "그리스도를 따르는 것은 취미가 아니라, 제게 무언가를 요구하는 헌신입니다.",
+      "focus": "no light matter / to be ... is ..."
+    },
+    {
+      "id": 2,
+      "english": "We must give up everything which is really hurtful to our souls.",
+      "paraphrase": "We must let go of anything that truly harms our souls.",
+      "pronunciation": "위 머스트 기브 업 에브리씽 위치 이즈 리얼리 허트풀 투 아워 소울즈. (강세: MUST · GIVE · EVERything · REALly · HURTful · SOULS)",
+      "korean": "우리는 우리 영혼에 정말 해가 되는 것은 무엇이든 내려놓아야 합니다.",
+      "structure": "We must give up(주절) everything(목적어) / which is really hurtful to our souls(관계절)",
+      "grammar": "`give up`은 '포기하다·내려놓다'입니다. `which`는 사물 선행사 `everything`을 받는 주격 관계대명사이고, `be hurtful to`는 '∼에게 해롭다'입니다.",
+      "context": "히브리서 12:1의 '무거운 것을 벗어 버리고'를 설명하는 대목입니다. 달리기 선수가 긴 옷을 벗어 던지듯, 영혼에 해로운 습관과 집착을 내려놓아야 한다고 말합니다.",
+      "application_en": "I can name one habit that hurts my soul—and begin to lay it down today.",
+      "application_ko": "제 영혼에 해가 되는 습관 하나를 구체적으로 떠올리고, 오늘부터 그것을 내려놓기 시작할 수 있습니다.",
+      "focus": "give up / which is hurtful to"
+    },
+    {
+      "id": 3,
+      "english": "We must act like men who throw off all their long and flowing garments, as an encumbrance, when about to try their speed in running.",
+      "paraphrase": "We must be like runners who throw off long, flowing clothes that get in the way before they test their speed.",
+      "pronunciation": "위 머스트 액트 라이크 멘 후 쏘우 오프 올 데어 롱 앤드 플로잉 가먼츠, 애즈 언 인컴브런스, 웬 어바웃 투 트라이 데어 스피드 인 러닝. (강세: ACT · LIKE · THROW · LONG · FLOWing · GARments · enCUMbrance · SPEED · RUNning)",
+      "korean": "우리는 달리기 속도를 내보려 할 때 긴 옷과 펄럭이는 옷을 거추장스러운 짐으로 여겨 벗어 던지는 사람들처럼 행동해야 합니다.",
+      "structure": "We must act(주절) like men(비교) / who throw off ... garments(관계절) / as an encumbrance(보어/부가 설명) / when about to try their speed(시간 부사절의 축약)",
+      "grammar": "`act like + 명사`는 '∼처럼 행동하다'입니다. `who`는 `men`을 수식하는 관계대명사이며, `when (they are) about to`에서 주어와 be동사가 생략된 분사구문입니다. `be about to + 동사`는 '막 ∼하려 하다'입니다.",
+      "context": "설교자는 고대 경기장을 떠올립니다. 선수들은 달리기를 앞두고 걸리적거리는 겉옷을 벗었습니다. 신앙의 경주에서도 '무거운 것'을 과감히 벗어야 한다는 비유입니다.",
+      "application_en": "Before I try to run well, I may need to take off something that keeps getting in my way.",
+      "application_ko": "잘 달려보기 전에, 저를 계속 걸리적거리게 하는 무언가를 먼저 벗어야 할 수 있습니다.",
+      "focus": "act like ... / when about to"
+    },
+    {
+      "id": 4,
+      "english": "The gates of heaven are broad enough to receive the worst of sinners, but too narrow to admit the smallest grain of unforsaken sin.",
+      "paraphrase": "Heaven’s gates are wide enough for the worst sinner, yet too narrow for even the smallest sin we refuse to leave behind.",
+      "pronunciation": "더 게이츠 오브 헤븐 아 브로드 이너프 투 리시브 더 월스트 오브 시너즈, 벗 투 내로우 투 어드밋 더 스몰리스트 그레인 오브 언포세이큰 신. (강세: GATES · HEAven · BROAD · eNOUGH · WORST · SINners · TOO · NARrow · SMALLest · GRAIN · unforSAKen · SIN)",
+      "korean": "천국의 문은 가장 악한 죄인도 받아들일 만큼 넓지만, 내버리지 않은 가장 작은 죄 한 알도 들이지 못할 만큼 좁습니다.",
+      "structure": "The gates of heaven(주어) are broad enough to receive ...(형용사+enough+to부정사) / but too narrow to admit ...(대조: too+형용사+to부정사)",
+      "grammar": "`형용사 + enough to + 동사`는 '∼할 만큼 충분히 …하다', `too + 형용사 + to + 동사`는 '∼하기에는 너무 …하다'입니다. `the worst of sinners`는 '가장 악한 죄인들', `the smallest grain of`은 '가장 작은 한 알의'입니다.",
+      "context": "베성죄(늘 우리를 붙잡는 죄)를 내려놓으라는 권고의 마무리입니다. 하나님의 용서는 큰 죄인에게도 넓게 열려 있지만, 붙들고 놓지 않는 죄는 경주를 막는다고 말합니다.",
+      "application_en": "I do not need to be a perfect person to come to God—but I do need to let go of what I am protecting.",
+      "application_ko": "하나님께 나아가는 데 완벽한 사람일 필요는 없습니다. 그러나 제가 붙들고 지키는 죄는 놓아야 합니다.",
+      "focus": "enough to / too ... to"
+    },
+    {
+      "id": 5,
+      "english": "Each single one of us has some weak point, each one has got a thin, shaking spot in his wall of defence against the devil, each one has a traitor in his camp ready to open the gates to Satan, and he that is wise will never rest until he has discovered where this weak point is.",
+      "paraphrase": "Every one of us has a weak spot—a shaky place in our defenses against the devil, a traitor inside our camp ready to open the gates to Satan—and the wise person will not rest until they have found it.",
+      "pronunciation": "이치 싱글 원 오브 어스 해즈 섬 위크 포인트, 이치 원 해즈 갓 어 씬, 셰이킹 스팟 인 히즈 월 오브 디펜스 어겐스트 더 데블, 이치 원 해즈 어 트레이터 인 히즈 캠프 레디 투 오픈 더 게이츠 투 세이턴, 앤드 히 댓 이즈 와이즈 윌 네버 레스트 언틸 히 해즈 디스커버드 웨어 디스 위크 포인트 이즈. (강세: EACH · SINGLE · WEAK · POINT · THIN · SHAKing · WALL · deFENCE · DEVil · TRAitor · CAMP · READY · OPEN · GATES · SAYtan · WISE · NEVer · REST · disCOVered)",
+      "korean": "우리 각자는 누구나 약한 지점이 있고, 각자는 마귀를 막는 방어벽에 얇고 흔들리는 곳이 있으며, 각자의 진영에는 사탄에게 문을 열어 줄 배신자가 있습니다. 그러므로 지혜로운 사람은 그 약점이 어디인지 찾아내기 전에는 결코 안심하지 않을 것입니다.",
+      "structure": "Each single one of us(주어) has(동사) some weak point(목적어) / each one has got ...(병렬 2) / each one has ...(병렬 3) / and he that is wise(주어) will never rest(동사) until ...(시간 부사절)",
+      "grammar": "`each single one of us`는 '우리 각자 하나하나'를 강조합니다. `has got`은 `has`의 구어적 강조형입니다. `a traitor ... ready to open`에서 `ready to`는 앞의 명사를 꾸미는 형용사구이고, `he that is wise`는 '지혜로운 사람'이라는 옛 표현이며, `until` 뒤 현재완료 `has discovered`는 미래의 완료를 나타냅니다.",
+      "context": "모든 그리스도인에게 저마다 다른 '베성죄'가 있다고 말하며, 남의 죄를 살피기 전에 자기 방어벽의 약한 곳을 찾아 경계해야 한다고 권고합니다.",
+      "application_en": "I can be honest enough to ask, “Where is my weak spot, and what usually gives the enemy a way in?”",
+      "application_ko": "저는 용기를 내어 이렇게 물을 수 있습니다. “나의 약한 곳은 어디이고, 보통 어떤 부분에서 틈이 생기는가?”",
+      "focus": "each single one / has got / he that is wise"
+    },
+    {
+      "id": 6,
+      "english": "Think not that you have anything which makes your journey more difficult than others’; the saints at God’s right hand were perfected through sufferings; and you must run with patience; millions have gone safe through, and so shall you.",
+      "paraphrase": "Do not think your journey is harder than everyone else’s. The saints in God’s presence were made perfect through suffering. You too must keep running with patience; millions have made it safely through, and so will you.",
+      "pronunciation": "씽크 낫 댓 유 해브 애니씽 위치 메익스 유어 저니 모어 디피컬트 댄 어더즈; 더 세인츠 앳 갓즈 라이트 핸드 워 퍼펙티드 쓸루 서퍼링즈; 앤드 유 머스트 런 위드 페이션스; 밀리언즈 해브 곤 세이프 쓸루, 앤드 소 셜 유. (강세: THINK · NOT · ANYthing · JOURney · MORE · DIFFicult · SAINTS · PERfected · SUFferings · RUN · PAItience · MILlions · SAFE · SHALL)",
+      "korean": "당신의 여정이 다른 사람들보다 더 어렵게 만드는 무언가가 있다고 생각하지 마십시오. 하나님의 오른편에 있는 성도들도 고난을 통해 완성되었습니다. 당신도 인내로 달려야 합니다. 수많은 사람이 안전하게 통과했고, 당신도 그렇게 될 것입니다.",
+      "structure": "Think not(부정 명령) that ...(목적어절) / which makes your journey more difficult than others’(관계절) / the saints ... were perfected(독립절) / and you must run(독립절) / millions have gone ... and so shall you(병렬+도치)",
+      "grammar": "`Think not`은 `Do not think`의 문어적 표현입니다. `others’`는 `others’ [journey]`에서 명사가 생략된 소유격입니다. `were perfected`는 수동태, `so shall you`는 '당신도 그렇게 될 것이다'라는 도치 표현입니다.",
+      "context": "‘많은 증인이 우리를 둘러싸고 있다’는 말씀을 풀며, 앞서간 성도들도 같은 고난을 지나 하나님께 이르렀다고 격려합니다. 당신만 특별히 더 힘든 것이 아니라는 메시지입니다.",
+      "application_en": "When my race feels unfair, I can remember the cloud of witnesses and keep running with patience.",
+      "application_ko": "제 경주가 유난히 불공평하게 느껴질 때, 증인들의 구름을 기억하며 인내로 계속 달릴 수 있습니다.",
+      "focus": "Think not / others' / so shall you"
+    },
+    {
+      "id": 7,
+      "english": "Look simply unto Jesus, and then the weight shall fall from off your shoulders, and the course shall be clear and plain, and you shall run the race which is set before you.",
+      "paraphrase": "Simply look to Jesus. Then the weight will fall from your shoulders, the path will become clear, and you will run the race set before you.",
+      "pronunciation": "룩 심플리 언투 지저스, 앤드 덴 더 웨이트 셜 폴 프럼 오프 유어 숄더즈, 앤드 더 코스 셜 클리어 앤드 플레인, 앤드 유 셜 런 더 레이스 위치 이즈 셋 비포 유. (강세: LOOK · SIMply · JEsus · WEIGHT · FALL · SHOULDers · COURSE · CLEAR · PLAIN · RUN · RACE · SET · BEFORE)",
+      "korean": "단순히 예수님을 바라보십시오. 그러면 무게가 어깨에서 떨어지고, 길이 분명하고 평탄해지며, 앞에 놓인 경주를 달리게 될 것입니다.",
+      "structure": "Look simply unto Jesus(명령문) / and then + 절 1(weight shall fall) / 절 2(course shall be clear) / 절 3(you shall run ...)(결과의 연쇄)",
+      "grammar": "`unto`는 `to`의 고어·문어형입니다. `and then` 뒤의 세 절이 `shall`로 병렬되어 미래의 확실한 결과를 나타냅니다. `which is set before you`는 `the race`를 꾸미는 수동태 관계절입니다.",
+      "context": "설교의 마지막 부분에서 '예수님을 바라보는 것'이 해답이라고 강조합니다. 시선을 예수께 고정하면 짐이 가벼워지고 길이 보인다고 말합니다.",
+      "application_en": "When I am overwhelmed, I can stop staring at the weight and simply look to Jesus first.",
+      "application_ko": "무게에 압도될 때, 저는 무게만 바라보기를 멈추고 먼저 예수님을 바라볼 수 있습니다.",
+      "focus": "unto / shall / which is set before you"
+    },
+    {
+      "id": 8,
+      "english": "Truly a man may be mistaken for a season, and walk in darkness for a time, but if he once determine to look to Jesus he shall not greatly err.",
+      "paraphrase": "A person may be wrong for a while and walk in darkness for a time, but once they decide to look to Jesus, they will not go far astray.",
+      "pronunciation": "트루리 어 맨 메이 비 미스테이큰 포 어 시즌, 앤드 워크 인 다크니스 포 어 타임, 벗 이프 히 원스 디터민 투 룩 투 지저스 히 셜 낫 그레잇리 어. (강세: TRUly · MAN · misTAKen · SEAson · WALK · DARKness · TIME · ONCE · deTERmine · LOOK · JEsus · GREATly · ERR)",
+      "korean": "참으로 사람은 한동안 착각할 수 있고 잠시 어둠 속을 걸을 수 있지만, 한번 예수님을 바라보기로 결심하면 크게 길을 잃지는 않을 것입니다.",
+      "structure": "Truly(부사) a man may be mistaken ... and walk ...(양보·가능성) / but if he once determine ...(조건) / he shall not greatly err(결과)",
+      "grammar": "`may`는 가능성, `for a season`은 '한동안'입니다. `if` 조건절에서는 `if he (does) once determine`처럼 현재형으로 미래를 나타내며, `once`는 '한번 ∼하면'이라는 강조입니다. `err`는 '길을 잃다·잘못하다'라는 뜻입니다.",
+      "context": "예수님을 바라보는 삶이 완벽한 사람의 삶은 아니지만, 방향을 예수께 두면 완전히 벗어나지는 않는다고 격려합니다.",
+      "application_en": "I may get it wrong for a season, but I can turn my eyes back to Jesus and keep walking.",
+      "application_ko": "한동안 잘못을 반복할 수 있지만, 저는 다시 예수님께 눈을 돌려 계속 걸을 수 있습니다.",
+      "focus": "for a season / if ... determine / err"
+    },
+    {
+      "id": 9,
+      "english": "Oh, keep your eye steadily fixed on Christ, and you shall go through fire and water and they shall not hurt you.",
+      "paraphrase": "Keep your eyes firmly fixed on Christ, and you will pass through fire and water unharmed.",
+      "pronunciation": "오, 킵 유어 아이 스테디리 픽스드 온 크라이스트, 앤드 유 셜 고 쓸루 파이어 앤드 워터 앤드 데이 셜 낫 허트 유. (강세: EYE · STEADily · FIXED · CHRIST · GO · THROUGH · FIRE · WATER · HURT)",
+      "korean": "오, 그리스도께 시선을 꾸준히 고정하십시오. 그러면 불과 물을 지나가게 될 것이고, 그것들이 당신을 해치지 못할 것입니다.",
+      "structure": "keep your eye steadily fixed on Christ(명령문, 5형식) / and you shall go through ...(결과) / and they shall not hurt you(병렬 결과)",
+      "grammar": "`keep + 목적어 + 과거분사`는 '∼을 …된 상태로 유지하다'입니다. `go through fire and water`는 '불과 물을 통과하다' 즉 어떤 위험도 지나가다라는 성경적 표현입니다. `shall`은 확실한 미래를 나타냅니다.",
+      "context": "베드로가 물 위를 걷다가 파도를 보고 두려워 빠진 이야기를 떠올리며, 시선을 그리스도께서 떼지 말라고 권합니다. 시선이 흔들리면 마음도 가라앉는다는 것입니다.",
+      "application_en": "When fear pulls my eyes away, I can gently bring my attention back to Christ.",
+      "application_ko": "두려움이 제 시선을 다른 곳으로 끌어갈 때, 저는 조용히 주의를 다시 그리스도께 돌릴 수 있습니다.",
+      "focus": "keep + 목적어 + fixed / go through"
+    },
+    {
+      "id": 10,
+      "english": "Away with everything which keeps us back; our feet are slow at the very best, we have a long course to run, we cannot afford to carry weight, if we are really contending for everlasting life.",
+      "paraphrase": "Get rid of everything that holds us back! Even at our best we are slow, the course is long, and we cannot afford extra weight if we are truly striving for eternal life.",
+      "pronunciation": "어웨이 위드 에브리씽 위치 킵스 어스 백; 아워 핏 아 슬로우 앳 더 베리 베스트, 위 해브 어 롱 코스 투 런, 위 캔낫 어포드 투 캐리 웨이트, 이프 위 아 리얼리 컨텐딩 포 에버래스팅 라이프. (강세: AWAY · EVERything · KEEPS · BACK · FEET · SLOW · BEST · LONG · COURSE · RUN · CANnot · afFORD · CARRy · WEIGHT · REALly · conTENDing · EVERlasting · LIFE)",
+      "korean": "우리를 뒤로 붙잡는 것은 무엇이든 내버리십시오. 우리 발은 아무리 잘해도 느리고, 달려야 할 길은 길며, 참으로 영생을 위해 애쓰고 있다면 짐을 짊어질 여유는 없습니다.",
+      "structure": "Away with everything(명령·제거) / which keeps us back(관계절) / our feet are slow(독립절 1) / we have a long course to run(독립절 2) / we cannot afford to carry weight(독립절 3) / if we are really contending ...(조건)",
+      "grammar": "`Away with ...!`는 '∼을 치워 버려라!'라는 강한 명령입니다. `at the very best`는 '아무리 잘해도·최선을 다해도', `cannot afford to + 동사`는 '∼할 여유가 없다'입니다. `contend for`는 '∼을 위해 애쓰다·싸우다'입니다.",
+      "context": "‘무거운 것을 벗어 버리고’라는 말씀을 다시 한번 강하게 적용합니다. 경주가 길고 우리가 느리기 때문에, 아무리 작은 짐이라도 내려놓아야 한다고 말합니다.",
+      "application_en": "I can ask what is slowing me down and lay it aside—not out of fear, but to run freely.",
+      "application_ko": "무엇이 저를 느리게 하는지 물어보고 내려놓을 수 있습니다. 두려움 때문이 아니라, 자유롭게 달리기 위해서입니다.",
+      "focus": "Away with ...! / cannot afford to / contend for"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "hurtful",
+      "pos": "형용사",
+      "pronunciation": "허트풀 (강세: 허트)",
+      "meaning": "해로운, 상처를 주는",
+      "hint": "harmful, damaging",
+      "example_en": "Some habits are hurtful even when they feel comfortable.",
+      "example_ko": "어떤 습관은 편안하게 느껴져도 해로울 수 있습니다."
+    },
+    {
+      "word": "flowing",
+      "pos": "형용사",
+      "pronunciation": "플로잉 (강세: 플로)",
+      "meaning": "펄럭이는, 흐르는",
+      "hint": "loose and hanging; moving smoothly",
+      "example_en": "He wore a long, flowing robe.",
+      "example_ko": "그는 길고 펄럭이는 옷을 입었습니다."
+    },
+    {
+      "word": "encumbrance",
+      "pos": "명사",
+      "pronunciation": "인컴브런스 (강세: 컴)",
+      "meaning": "거추장스러운 것, 짐",
+      "hint": "burden, hindrance",
+      "example_en": "Extra equipment became an encumbrance on the climb.",
+      "example_ko": "여분의 장비는 등반에 짐이 되었습니다."
+    },
+    {
+      "word": "defence",
+      "pos": "명사",
+      "pronunciation": "디펜스 (강세: 펜)",
+      "meaning": "방어, 방어벽",
+      "hint": "protection (US: defense)",
+      "example_en": "A strong wall is no help without a watchful guard.",
+      "example_ko": "강한 벽도 깨어 있는 파수꾼이 없으면 도움이 되지 않습니다."
+    },
+    {
+      "word": "traitor",
+      "pos": "명사",
+      "pronunciation": "트레이터 (강세: 트레)",
+      "meaning": "배신자",
+      "hint": "betrayer",
+      "example_en": "A trusted voice can become a traitor to the soul.",
+      "example_ko": "신뢰하던 목소리가 영혼의 배신자가 될 수 있습니다."
+    },
+    {
+      "word": "patience",
+      "pos": "명사",
+      "pronunciation": "페이션스 (강세: 페)",
+      "meaning": "인내, 참을성",
+      "hint": "endurance, perseverance",
+      "example_en": "Patience means staying on the road when progress feels slow.",
+      "example_ko": "인내는 진전이 느리게 느껴질 때도 길을 떠나지 않는 것입니다."
+    },
+    {
+      "word": "err",
+      "pos": "동사",
+      "pronunciation": "어 (강세: 어)",
+      "meaning": "잘못하다, 길을 잃다",
+      "hint": "go wrong, stray",
+      "example_en": "Even wise people can err when they trust their own eyes too much.",
+      "example_ko": "지혜로운 사람도 자기 눈만 너무 믿으면 길을 잃을 수 있습니다."
+    },
+    {
+      "word": "determine",
+      "pos": "동사",
+      "pronunciation": "디터민 (강세: 터)",
+      "meaning": "결심하다, 결단하다",
+      "hint": "decide firmly",
+      "example_en": "She determined to begin again.",
+      "example_ko": "그녀는 다시 시작하기로 결심했습니다."
+    },
+    {
+      "word": "contend",
+      "pos": "동사",
+      "pronunciation": "컨텐드 (강세: 텐)",
+      "meaning": "다투다, 애쓰다, 겨루다",
+      "hint": "strive, struggle",
+      "example_en": "They contend for what they believe matters most.",
+      "example_ko": "그들은 가장 중요하다고 믿는 것을 위해 애씁니다."
+    },
+    {
+      "word": "unforsaken",
+      "pos": "형용사",
+      "pronunciation": "언포세이큰 (강세: 세이)",
+      "meaning": "내버려지지 않은, 놓지 않은",
+      "hint": "not left behind; still held onto",
+      "example_en": "An unforsaken grudge can become a heavy weight.",
+      "example_ko": "놓지 않은 원한은 무거운 짐이 될 수 있습니다."
+    }
+  ],
+  "shadowing": {
+    "tip": "라일의 문장은 세미콜론(;)을 중심으로 호흡을 나누면 좋습니다. 먼저 주절(주어+동사)을 찾고, 그 앞뒤의 관계절을 덧붙이며 읽어 보세요.",
+    "steps": [
+      "0.75x 속도로 원문을 들으며 세미콜론과 쉼표마다 짧게 호흡합니다.",
+      "문장을 주절과 수식어로 나누어 표시한 뒤, 주절부터 완전하게 읽습니다.",
+      "수식어를 하나씩 붙여 완전한 문장으로 3회 반복합니다.",
+      "10문장을 모두 체크하면 오늘의 DAY가 완료로 기록됩니다."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "“to be a real Christian is no light matter”에서 `no light matter`의 뜻으로 가장 적절한 것은?",
+      "options": [
+        "가볍게 다룰 수 없는, 결코 만만한 일이 아니다.",
+        "빛이 없는 어두운 문제다.",
+        "무게가 아주 가벼운 일이다.",
+        "짧은 시간에 끝낼 수 있는 일이다."
+      ],
+      "answer": 0,
+      "explanation": "`light`는 '가벼운 → 사소한·쉬운'이라는 뜻입니다. `no light matter`는 '가벼운 일이 아닌 것', 즉 각오가 필요한 중요한 일입니다."
+    },
+    {
+      "question": "“too narrow to admit the smallest grain of unforsaken sin”의 의미로 가장 가까운 것은?",
+      "options": [
+        "천국의 문은 죄인이 한 명도 들어갈 수 없을 정도로 좁다.",
+        "천국의 문은 가장 악한 죄인에게도 활짝 열려 있다.",
+        "천국의 문은 내버리지 않은 가장 작은 죄라도 들이지 못할 만큼 좁다.",
+        "천국의 문은 작은 죄는 모두 허용할 만큼 넓다."
+      ],
+      "answer": 2,
+      "explanation": "`too + 형용사 + to + 동사`는 '∼하기에는 너무 …하다'입니다. 용서는 크게 열려 있지만, 붙들고 놓지 않는 죄는 경주를 막는다는 뜻입니다."
+    },
+    {
+      "question": "“millions have gone safe through, and so shall you”에서 `so shall you`가 뜻하는 것은?",
+      "options": [
+        "당신도 그렇게 안전하게 통과하게 될 것이다.",
+        "당신은 결코 통과하지 못할 것이다.",
+        "수백만 명만 통과할 것이다.",
+        "당신은 지금 멈추어야 한다."
+      ],
+      "answer": 0,
+      "explanation": "`so + 조동사 + 주어`는 '∼도 그렇게 하다'라는 도치 표현입니다. 수많은 사람이 안전하게 지나갔듯 당신도 그렇게 될 것이라는 격려입니다."
+    }
+  ],
+  "closing": "오늘의 경주에서 가장 무겁게 느껴지는 것을 하나 적어 보세요. 그리고 그 무게를 예수님 앞에 내려놓는 짧은 기도를 한국어와 영어로 한 줄씩 적어 봅니다."
+}

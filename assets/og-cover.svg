@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Todays Christian English">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7f1e6"/>
+      <stop offset="1" stop-color="#e9dfcd"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d9a35a" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#d9a35a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="950" cy="150" r="260" fill="url(#sun)"/>
+  <g fill="none" stroke="#b07a49" stroke-width="2" opacity="0.55">
+    <path d="M0 520C180 480 300 500 430 535s260 45 410 8 240-70 360-46"/>
+    <path d="M0 555c200-38 330-24 450 8s260 38 400 4 240-62 350-42"/>
+  </g>
+  <text x="84" y="112" fill="#9d5c34" font-family="Georgia, 'Times New Roman', serif" font-size="26" letter-spacing="5">TODAYS CHRISTIAN ENGLISH</text>
+  <text x="84" y="230" fill="#17242b" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700">매일 설교로 배우는</text>
+  <text x="84" y="324" fill="#17242b" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700">크리스천 영어</text>
+  <text x="84" y="394" fill="#4d5d61" font-family="Georgia, 'Times New Roman', serif" font-size="29">10 sentences a day · Public-domain classic sermons</text>
+  <rect x="84" y="446" width="292" height="54" rx="27" fill="#17242b"/>
+  <text x="114" y="481" fill="#f7f1e6" font-family="Arial, sans-serif" font-size="21" letter-spacing="1">100% PUBLIC DOMAIN</text>
+  <g transform="translate(930 330)">
+    <rect x="-130" y="-130" width="260" height="260" rx="34" fill="#17242b"/>
+    <circle cx="0" cy="-56" r="29" fill="#d6a55c"/>
+    <path d="M-76 -20c25-12 50-8 76 8 26-16 51-20 76-8v96c-25-12-50-12-76 4-26-16-51-16-76-4V-20Z" fill="#f6efe2"/>
+    <path d="M0 -12v90" stroke="#17242b" stroke-width="8"/>
+  </g>
+  <text x="84" y="582" fill="#6a787a" font-family="Arial, sans-serif" font-size="20">공개 도메인 고전 설교 · WEB 성경 · 매일 10문장 · TTS 섀도잉</text>
+</svg>

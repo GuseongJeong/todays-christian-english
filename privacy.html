@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>개인정보처리방침 — Todays Christian English</title>
+  <meta name="description" content="Todays Christian English의 개인정보처리방침: 서버 계정 없이 브라우저 localStorage에만 저장되는 학습 진도, 음성 읽기, 호스팅 로그, 향후 AdSense 광고와 쿠키에 관한 안내.">
+  <meta name="theme-color" content="#f5eee2">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () { try { var s = localStorage.getItem('tce.theme'); document.documentElement.dataset.theme = s || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); } catch (e) {} })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html#/" aria-label="Todays Christian English 홈">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true"><rect width="64" height="64" rx="14" fill="currentColor" class="brand-bg"/><circle cx="32" cy="20" r="7" fill="#d6a55c"/><path d="M14 29c6-3 12-2 18 2 6-4 12-5 18-2v23c-6-3-12-3-18 1-6-4-12-4-18-1V29Z" fill="#f6efe2"/><path d="M32 31v22" stroke="#17242b" stroke-width="2.4"/><path d="M20 35c3-1 6-1 8 1M20 41c3-1 6-1 8 1M36 36c3-2 6-2 8-1M36 42c3-2 6-2 8-1" stroke="#9f5d36" stroke-width="2" fill="none" stroke-linecap="round"/></svg></span>
+        <span class="brand-text"><strong>Todays Christian English</strong><small>매일 설교로 배우는 크리스천 영어</small></span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html#/">아카이브</a>
+        <a href="index.html#/preachers">설교자</a>
+        <a href="about.html">소개</a>
+        <a href="copyright.html">저작권</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="다크 모드 전환"><span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">테마</span></button>
+    </div>
+  </header>
+
+  <main class="container" id="main-content">
+    <div class="legal-page">
+      <header class="legal-hero">
+        <p class="eyebrow">Privacy Policy</p>
+        <h1>개인정보처리방침</h1>
+        <p>시행일: 2026년 12월 26일 · Todays Christian English(이하 “사이트”)는 학습자의 개인정보를 최소한으로 다루고, 계정이나 서버 데이터베이스를 운영하지 않습니다.</p>
+      </header>
+
+      <article class="legal-body">
+        <div class="note-box">
+          <p><strong>핵심 요약</strong> · 사이트는 회원가입·로그인·댓글·문의 폼을 통해 이름, 이메일, 전화번호 같은 개인정보를 직접 수집하지 않습니다. 학습 진도와 테마 설정은 사용자의 브라우저 <code>localStorage</code>에만 저장되며 사이트 서버로 전송되지 않습니다.</p>
+        </div>
+
+        <h2>1. 사이트가 직접 저장하는 정보</h2>
+        <p>사이트는 다음 정보를 사용자의 브라우저에 저장합니다. 이 정보는 기기를 떠나지 않으며, 운영자가 열람할 수 없습니다.</p>
+        <table>
+          <thead><tr><th>저장 키</th><th>내용</th><th>목적</th><th>보관 기간</th></tr></thead>
+          <tbody>
+            <tr><td><code>tce.progress.v1</code></td><td>완료한 DAY, 섀도잉 체크 목록, 연속 학습일·최고 기록·마지막 학습 날짜</td><td>학습 진도 표시 및 연속 학습일 계산</td><td>사용자가 브라우저 데이터를 삭제할 때까지</td></tr>
+            <tr><td><code>tce.theme</code></td><td>라이트/다크 테마 선택</td><td>화면 테마 유지</td><td>사용자가 브라우저 데이터를 삭제할 때까지</td></tr>
+          </tbody>
+        </table>
+        <p>원하시면 브라우저의 사이트 데이터 삭제 기능을 통해 언제든지 위 정보를 지울 수 있습니다. 사이트의 “체크 모두 해제”는 섀도잉 체크만 지우며, 완료한 DAY 기록은 브라우저 데이터 삭제 전까지 남아 있습니다.</p>
+
+        <h2>2. 음성 읽기(TTS) 기능</h2>
+        <p>문장 듣기 기능은 브라우저에 내장된 Web Speech API와 기기·운영체제의 음성 엔진을 사용합니다. 사이트는 음성을 녹음하거나 저장하지 않습니다. 다만 사용하는 브라우저나 운영체제에 따라 음성 합성을 위해 읽을 텍스트가 해당 브라우저·기기 제조사의 음성 서비스로 전달될 수 있으며, 그 처리는 해당 서비스의 개인정보처리방침을 따릅니다.</p>
+
+        <h2>3. 자동으로 생성되는 접속 기록</h2>
+        <p>사이트를 호스팅하는 플랫폼(Vercel, GitHub Pages 등)은 보안·장애 대응·이용 통계를 위해 IP 주소, 브라우저·기기 정보(User-Agent), 요청 시각, 방문한 페이지, 참조 URL 같은 표준 서버 로그를 자동으로 기록할 수 있습니다. 운영자는 이 로그를 사이트 운영·보안·오류 확인 목적으로만 사용하며, 개인을 식별하려는 목적으로 사용하지 않습니다.</p>
+
+        <h2>4. 광고 및 제3자 쿠키</h2>
+        <p>사이트는 향후 Google AdSense 등 제3자 광고를 도입할 수 있습니다. 현재 공개된 코드에는 광고 스크립트가 자동으로 로드되지 않으며, 운영자가 승인된 광고 코드를 삽입한 시점부터 아래 내용이 적용됩니다.</p>
+        <ul>
+          <li>Google 등 제3자 광고 사업자는 쿠키를 사용하여 이용자의 이전 방문 기록을 바탕으로 맞춤형 광고를 게재할 수 있습니다.</li>
+          <li>Google의 광고 쿠키 사용을 통해 Google과 파트너는 이 사이트 및 다른 사이트 방문 기록을 바탕으로 이용자에게 광고를 표시할 수 있습니다.</li>
+          <li>이용자는 <a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer">Google 광고 설정</a>에서 맞춤형 광고를 해제할 수 있고, <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">Digital Advertising Alliance</a> 등에서도 제3자 광고 쿠키를 관리할 수 있습니다.</li>
+          <li>유럽경제지역(EEA), 영국, 스위스 이용자에 대해서는 필요한 경우 동의 관리 플랫폼(CMP)을 통해 광고·쿠키 동의를 받도록 하겠습니다.</li>
+          <li>Google의 데이터 처리에 관한 자세한 내용은 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 광고 기술 안내</a>를 참고하세요.</li>
+        </ul>
+
+        <h2>5. 외부 서비스</h2>
+        <p>사이트는 글꼴 표시를 위해 jsDelivr CDN에서 Pretendard 웹폰트를 불러올 수 있습니다. 이 과정에서 사용자의 IP 주소·브라우저 정보가 CDN 제공자에게 전달될 수 있습니다. 설교 원문 출처·공개 도메인 안내 링크를 누르면 외부 사이트로 이동하며, 그 사이트의 개인정보처리방침이 적용됩니다.</p>
+
+        <h2>6. 수집하지 않는 정보와 아동</h2>
+        <ul>
+          <li>사이트는 이름, 이메일 주소, 전화번호, 주소, 결제 정보, 정확한 위치 정보를 직접 수집하지 않습니다.</li>
+          <li>만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다. 아동이 개인정보를 제공했다고 판단되는 경우 문의처로 알려 주시면 확인 후 조치하겠습니다.</li>
+          <li>댓글·게시판·회원 기능은 운영하지 않습니다.</li>
+        </ul>
+
+        <h2>7. 이용자의 권리와 선택</h2>
+        <ul>
+          <li>브라우저 설정에서 사이트 데이터를 삭제하여 저장된 학습 기록과 테마 설정을 언제든 지울 수 있습니다.</li>
+          <li>광고 쿠키는 위 Google 광고 설정 등에서 선택적으로 거부할 수 있습니다.</li>
+          <li>개인정보 처리에 관한 문의·이의제기는 <a href="contact.html">문의 안내</a> 페이지의 연락처로 보내 주세요.</li>
+        </ul>
+
+        <h2>8. 보관 및 파기</h2>
+        <p>사이트가 직접 보관하는 개인정보는 없습니다. 브라우저에 저장된 정보는 사용자가 직접 삭제할 때까지 남아 있습니다. 호스팅 플랫폼의 접속 로그는 해당 플랫폼의 보관 정책에 따라 보관·파기됩니다.</p>
+
+        <h2>9. 방침의 변경</h2>
+        <p>법령·서비스·광고 도입 등에 따라 이 방침이 바뀔 수 있습니다. 중요한 변경이 있을 때는 이 페이지의 시행일과 내용을 갱신합니다. 변경 후 사이트를 계속 이용하면 갱신된 방침에 동의한 것으로 봅니다.</p>
+
+        <h2>10. 문의처</h2>
+        <div class="contact-card">
+          <h2>개인정보 및 사이트 문의</h2>
+          <p>이메일: <a class="contact-email" href="mailto:contact@todays-christian-english.com">contact@todays-christian-english.com</a></p>
+          <p class="small muted" style="margin-bottom:0">※ 배포 전 운영자가 실제 수신 이메일로 교체해야 합니다. (README의 “배포 전 체크리스트” 참고)</p>
+        </div>
+
+        <div class="legal-actions">
+          <a class="btn btn-primary" href="index.html#/">아카이브로 돌아가기</a>
+          <a class="btn btn-ghost" href="contact.html">문의 안내</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><p class="footer-title">Todays Christian English</p><p class="footer-desc">매일 설교로 배우는 크리스천 영어.</p><p class="footer-note">설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다.</p></div>
+      <div class="footer-links">
+        <div><p class="footer-label">둘러보기</p><a href="index.html#/">아카이브</a><a href="index.html#/preachers">공개 도메인 설교자</a><a href="about.html">사이트 소개</a></div>
+        <div><p class="footer-label">운영·정책</p><a href="copyright.html">저작권·퍼블릭 도메인 안내</a><a href="privacy.html">개인정보처리방침</a><a href="contact.html">문의 안내</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© <span id="footer-year">2026</span> Todays Christian English. 원문·성경은 Public Domain.</p><p>Scripture quotations are from the World English Bible (WEB), Public Domain.</p></div>
+  </footer>
+  <script src="assets/policy.js" defer></script>
+</body>
+</html>

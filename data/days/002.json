@@ -1,0 +1,314 @@
+{
+  "day": 2,
+  "id": "002",
+  "title": "지식으로는 다 알 수 없는 그리스도의 사랑",
+  "subtitle": "Love that Passeth Knowledge",
+  "preacher": {
+    "id": "moody",
+    "name": "Dwight L. Moody",
+    "name_ko": "드와이트 L. 무디",
+    "dates": "1837–1899",
+    "death_year": 1899,
+    "tradition": "미국 복음주의 부흥사 · Chicago/Northfield",
+    "tradition_short": "미국 복음주의 부흥사",
+    "era": "19세기 미국 부흥운동"
+  },
+  "sermon": {
+    "title": "Love that Passeth Knowledge",
+    "title_ko": "지식으로는 다 알 수 없는 사랑",
+    "preached": "1884",
+    "preached_label": "1884년 간행 (강연집 수록)",
+    "venue": "The Way to God and How to Find It, Address 1",
+    "published": "Fleming H. Revell, Chicago and New York (1884)",
+    "scripture": "Ephesians 3:19",
+    "scripture_ko": "에베소서 3:19",
+    "scripture_translation": "WEB",
+    "source_url": "https://thesermonarchive.org/sermons/moody/love-that-passeth-knowledge/",
+    "source_label": "The Sermon Archive / Project Gutenberg #30449",
+    "source_detail": "The Way to God and How to Find It (Fleming H. Revell, 1884), Address 1. 원문은 Project Gutenberg eBook #30449의 공개 도메인 전사본을 바탕으로 합니다. 이 페이지의 인용문은 원문과 기계 대조로 검증했고, 현대어 요약·한국어 번역·해설은 새로 작성했습니다."
+  },
+  "public_domain": {
+    "badge": "100% Public Domain",
+    "author_died": 1899,
+    "basis": "저자 사망 1899년 · 원문 1884년 간행 · 한국 사후 70년 보호기간 및 미국 pre-1931 기준 공개 도메인"
+  },
+  "difficulty": {
+    "level": 2,
+    "label": "중급",
+    "cefr": "B1–B2",
+    "study_minutes": 25
+  },
+  "summary": "무디는 '하나님이 우리를 사랑하신다'는 가장 단순한 진리가 사람을 바꾸는 힘이라고 말합니다. 사람들은 하나님을 미워하는 분으로 오해해 달아나지만, 하나님은 죄인을 사랑하시며 해처럼 그 본성대로 사랑하십니다. 짧고 대화체인 문장으로 사랑의 복음을 영어로 익혀 봅니다.",
+  "verse": {
+    "reference": "Ephesians 3:19",
+    "reference_ko": "에베소서 3:19",
+    "translation": "WEB",
+    "english": "and to know Christ’s love which surpasses knowledge, that you may be filled with all the fullness of God.",
+    "korean": "또 그리스도의 사랑을 알아야 합니다. 그 사랑은 지식으로는 다 헤아릴 수 없습니다. 그리하여 여러분이 하나님의 충만하심으로 가득 차게 하려는 것입니다.",
+    "reflection": "오늘은 '하나님을 더 많이 이해하려는 공부'를 넘어, 그 사랑에 내가 먼저 붙들리기를 구하는 날입니다."
+  },
+  "key_sentences": [
+    {
+      "id": 1,
+      "english": "If you can convince a man that you love him you have won his heart.",
+      "paraphrase": "Once someone is truly convinced that you love them, you have captured their heart.",
+      "pronunciation": "이프 유 캔 컨빈스 어 맨 댓 유 러브 힘, 유 해브 원 히즈 하트. (강세: conVINCE · LOVE · WON · HEART)",
+      "korean": "누군가에게 당신이 그를 사랑한다는 것을 설득할 수 있다면, 당신은 이미 그의 마음을 얻은 것입니다.",
+      "structure": "If + 절(조건) / you have won his heart(주절, 현재완료)",
+      "grammar": "`if` 조건문이며, 주절에 `have won`을 써서 '이미 얻은 결과'를 강조합니다. `convince A that B`는 'A에게 B를 확신시키다'입니다. `won his heart`는 '그의 마음을 얻다'라는 관용 표현입니다.",
+      "context": "무디는 '하나님이 사랑이시다'는 한 문장만 제대로 믿게 할 수 있다면 전 세계를 누비며 전하고 싶다고 말하며, 사람을 움직이는 것은 사랑에 대한 확신이라고 강조합니다.",
+      "application_en": "If you want to win someone’s heart, first help them feel sure that they are loved.",
+      "application_ko": "누군가의 마음을 얻고 싶다면, 먼저 그가 사랑받는다는 것을 확신할 수 있게 도와주세요.",
+      "focus": "convince A that B / win someone's heart"
+    },
+    {
+      "id": 2,
+      "english": "The trouble is that men think God hates them; and so they are all the time running away from Him.",
+      "paraphrase": "The problem is that people believe God hates them, so they keep running away from Him.",
+      "pronunciation": "더 트러블 이즈 댓 멘 씽크 갓 헤이츠 뎀; 앤드 소 데이 아 올 더 타임 러닝 어웨이 프럼 힘. (강세: TROUble · THINK · GOD · HATES · ALL · TIME · RUNning · AWAY)",
+      "korean": "문제는 사람들이 하나님이 자기들을 미워하신다고 생각해서 늘 그분에게서 달아난다는 것입니다.",
+      "structure": "The trouble is(주어+동사) that men think God hates them(보어절: that절 안에 또 that절) / and so they are ... running away(결과)",
+      "grammar": "`The trouble is that ...`은 '문제는 ∼라는 것이다'입니다. `think (that) God hates them`처럼 `think` 뒤에 절이 이어집니다. `all the time + 현재진행형`은 '늘 ∼하고 있다'는 반복·지속을 나타냅니다.",
+      "context": "사람들이 하나님을 멀리하는 근본 이유는 하나님에 대한 잘못된 이미지입니다. 무디는 하나님의 사랑을 알게 하는 것이 회복의 출발점이라고 말합니다.",
+      "application_en": "When I pull away from God, I can ask whether I am believing a false picture of Him.",
+      "application_ko": "제가 하나님에게서 멀어질 때, 하나님에 대한 잘못된 이미지를 믿고 있는 것은 아닌지 물어볼 수 있습니다.",
+      "focus": "The trouble is that ... / all the time + -ing"
+    },
+    {
+      "id": 3,
+      "english": "It is of little account what men say if the Word of God only gets an entrance into the sinner’s heart.",
+      "paraphrase": "What people say matters very little, as long as God’s Word finds a way into the sinner’s heart.",
+      "pronunciation": "잇 이즈 오브 리틀 어카운트 왓 멘 세이 이프 더 워드 오브 갓 온리 겟츠 언 엔트런스 인투 더 시너즈 하트. (강세: LITtle · acCOUNT · SAY · WORD · GOD · ONly · ENtrance · SINner's · HEART)",
+      "korean": "하나님의 말씀이 죄인의 마음에 들어가기만 한다면, 사람들이 무슨 말을 하든 별로 중요하지 않습니다.",
+      "structure": "It(가주어) is of little account(보어) [what men say](진주어) / if the Word of God only gets an entrance into the sinner’s heart(조건)",
+      "grammar": "`It is of little account ...`는 '…은 거의 중요하지 않다'이며, `what men say`가 진주어입니다. `get an entrance into`는 '∼에 들어가다·들어갈 길을 얻다', `only`는 '단지 …하기만 하면'의 조건 강조입니다.",
+      "context": "시카고 교회의 가스등 간판 'God is Love'를 보고 마음이 녹아 교회로 돌아온 한 방탕아의 이야기 뒤에 나오는 문장입니다. 설교보다 말씀이 마음에 들어가는 것이 본질이라고 말합니다.",
+      "application_en": "The words that matter most are not mine—they are the Word of God finding room in a heart.",
+      "application_ko": "가장 중요한 말은 제 말이 아니라, 한 사람의 마음에 자리를 얻는 하나님의 말씀입니다.",
+      "focus": "it is of little account / get an entrance into"
+    },
+    {
+      "id": 4,
+      "english": "When we wish to know the love of God we should go to Calvary.",
+      "paraphrase": "If we want to understand God’s love, we should look to Calvary and the cross.",
+      "pronunciation": "웬 위 위시 투 노우 더 러브 오브 갓, 위 슈드 고 투 캘버리. (강세: WISH · KNOW · LOVE · GOD · SHOULD · GO · CALvary)",
+      "korean": "우리가 하나님의 사랑을 알고 싶다면, 갈보리로 가야 합니다.",
+      "structure": "When + 절(시간·조건) / we should go to Calvary(주절: 조동사 should)",
+      "grammar": "`when`은 여기서 '∼하고 싶을 때'라는 조건에 가깝습니다. `should`는 조언·당위의 '∼해야 한다'이고, `go to + 장소`는 이동을 나타냅니다. `Calvary`는 예수께서 십자가에 달리신 곳입니다.",
+      "context": "하나님의 사랑은 추상적인 개념이 아니라 십자가에서 드러난 사건이라고 무디는 말합니다. 그 사랑을 알려면 십자가를 바라봐야 한다는 것입니다.",
+      "application_en": "When I doubt that God loves me, I can look again at the cross and let it answer my doubt.",
+      "application_ko": "하나님이 나를 사랑하신다는 것이 의심될 때, 십자가를 다시 바라보며 그 사랑의 답을 듣습니다.",
+      "focus": "when we wish to ... / should"
+    },
+    {
+      "id": 5,
+      "english": "Nothing speaks to us of the love of God, like the cross of Christ.",
+      "paraphrase": "Nothing shows us God’s love as clearly as the cross of Christ.",
+      "pronunciation": "낫씽 스픽스 투 어스 오브 더 러브 오브 갓, 라이크 더 크로스 오브 크라이스트. (강세: NOTHing · SPEAKS · LOVE · GOD · LIKE · CROSS · CHRIST)",
+      "korean": "그리스도의 십자가만큼 우리에게 하나님의 사랑을 분명히 말해 주는 것은 없습니다.",
+      "structure": "Nothing(주어) speaks to us of the love of God(동사+전치사구) / like the cross of Christ(비교)",
+      "grammar": "`Nothing ... like ...`는 '…만큼 ∼한 것은 없다'라는 최상급 의미의 비교입니다. `speak to someone of something`은 '누군가에게 ∼에 대해 말하다·드러내다'입니다.",
+      "context": "갈보리에서 십자가를 바라보라며, 십자가보다 하나님의 사랑을 잘 보여 주는 것은 없다고 선포합니다. 십자가는 사랑의 최고의 교사라는 뜻입니다.",
+      "application_en": "When words fail, the cross still speaks: it says that God’s love is real.",
+      "application_ko": "말이 잘 나오지 않을 때도 십자가는 말합니다. 하나님의 사랑은 진짜라고요.",
+      "focus": "Nothing ... like ... / speak to A of B"
+    },
+    {
+      "id": 6,
+      "english": "God loves the sinner; but He hates the sin.",
+      "paraphrase": "God loves the person who sins, even while He hates the sin itself.",
+      "pronunciation": "갓 러브즈 더 시너; 벗 히 헤이츠 더 신. (강세: LOVES · SINner · HATES · SIN)",
+      "korean": "하나님은 죄인을 사랑하시지만, 죄는 미워하십니다.",
+      "structure": "God loves the sinner(주절 1) / but He hates the sin(주절 2, 대조)",
+      "grammar": "`but`으로 두 문장을 대조합니다. `the sinner`(죄인, 사람)와 `the sin`(죄, 행위)의 차이가 핵심입니다. 대명사 `He`는 하나님을 가리킵니다.",
+      "context": "사람들이 잘못했을 때 하나님도 미워하신다고 가르치는 것은 잘못이라고 말한 뒤, 죄와 죄인을 구분하라고 강조합니다.",
+      "application_en": "I can hate what is wrong without rejecting the person who did it.",
+      "application_ko": "잘못된 일은 미워하되, 그 일을 한 사람을 버리지 않을 수 있습니다.",
+      "focus": "sinner vs. sin / contrast with but"
+    },
+    {
+      "id": 7,
+      "english": "It is just because God loves the sinner that He hates sin.",
+      "paraphrase": "The very reason God hates sin is that He loves the sinner.",
+      "pronunciation": "잇 이즈 저스트 비코즈 갓 러브즈 더 시너 댓 히 헤이츠 신. (강세: JUST · beCAUSE · LOVES · SINner · HATES · SIN)",
+      "korean": "하나님이 죄를 미워하시는 바로 그 이유는 죄인을 사랑하시기 때문입니다.",
+      "structure": "It is(강조 구문) / just because God loves the sinner(강조된 이유) / that He hates sin(나머지)",
+      "grammar": "`It is because A that B`는 'B인 것은 바로 A 때문이다'라는 강조 구문입니다. `just`가 이유를 더욱 강조합니다. `hate` 뒤에는 목적어로 `sin`이 옵니다.",
+      "context": "6번 문장을 한 단계 더 밀고 나갑니다. 하나님이 죄를 미워하시는 이유는 사람을 싫어해서가 아니라 사람을 사랑하셔서 그 사람을 망가뜨리는 죄를 싫어하시기 때문이라고 설명합니다.",
+      "application_en": "The reason someone hates what harms you can be love, not rejection.",
+      "application_ko": "누군가 당신을 해치는 것을 미워하는 이유가 거절이 아니라 사랑일 수 있습니다.",
+      "focus": "It is because A that B"
+    },
+    {
+      "id": 8,
+      "english": "It is His nature to love; just as it is the nature of the sun to shine.",
+      "paraphrase": "Loving is part of God’s very nature, just as shining is part of the sun’s nature.",
+      "pronunciation": "잇 이즈 히즈 네이처 투 러브; 저스트 애즈 잇 이즈 더 네이처 오브 더 선 투 샤인. (강세: NATure · LOVE · JUST · NATure · SUN · SHINE)",
+      "korean": "사랑하시는 것은 그분의 본성입니다. 마치 빛나는 것이 해의 본성인 것과 같습니다.",
+      "structure": "It is His nature to love(주어+동사+to부정사) / just as it is the nature of the sun to shine(유사 비교절)",
+      "grammar": "`It is one’s nature to + 동사`는 '∼하는 것이 누군가의 본성이다'라는 구문입니다. `just as`는 '마치 ∼처럼'이라는 비교를 이끕니다. `It`은 `to love`를 받는 가주어입니다.",
+      "context": "왜 하나님이 우리를 사랑하시는지 묻는다면 설명하기 어렵지만, 그것이 하나님의 본성이라고 무디는 말합니다. 사람이 노력해서 해처럼 빛나려 하지 않듯, 하나님께서는 그 본성대로 사랑하십니다.",
+      "application_en": "I do not have to earn God’s love any more than the sun has to earn the right to shine.",
+      "application_ko": "해가 빛날 자격을 얻어야 하지 않듯, 저도 하나님의 사랑을 받기 위해 자격을 얻을 필요가 없습니다.",
+      "focus": "It is one's nature to ... / just as"
+    },
+    {
+      "id": 9,
+      "english": "He loved us before we ever thought of loving Him.",
+      "paraphrase": "God loved us long before we ever began to love Him.",
+      "pronunciation": "히 러브드 어스 비포 위 에버 쏫 오브 러빙 힘. (강세: LOVED · BEFORE · EVER · THOUGHT · LOVing)",
+      "korean": "그분은 우리가 그분을 사랑할 생각을 하기도 전에 이미 우리를 사랑하셨습니다.",
+      "structure": "He loved us(주절, 과거) / before we ever thought of loving Him(시간 부사절)",
+      "grammar": "`before`는 '∼하기 전에'이고, `ever`로 '그런 생각조차 하기 전'을 강조합니다. `think of + 동명사`는 '∼할 생각을 하다'입니다. 주절이 `loved`, 종속절이 `thought`로 같은 과거 시제를 씁니다.",
+      "context": "우리가 먼저 하나님을 사랑해야 하나님도 사랑하신다는 생각은 성경에 없다고 말하며, 하나님이 먼저 우리를 사랑하셨음을 강조합니다.",
+      "application_en": "Even before I had anything to offer, I was already loved by God.",
+      "application_ko": "제가 드릴 것이 아무것도 없던 때에도, 저는 이미 하나님의 사랑 안에 있었습니다.",
+      "focus": "before + 과거 / think of -ing"
+    },
+    {
+      "id": 10,
+      "english": "Do not think that, because you are a sinner, God does not love you, or care for you.",
+      "paraphrase": "Do not believe that God loves or cares for you any less because you are a sinner.",
+      "pronunciation": "두 낫 씽크 댓, 비코즈 유 아 어 시너, 갓 더즈 낫 러브 유, 오어 케어 포 유. (강세: NOT · THINK · beCAUSE · SINner · GOD · LOVES · CARE)",
+      "korean": "당신이 죄인이라는 이유로 하나님이 당신을 사랑하지 않으시거나 돌보지 않으신다고 생각하지 마십시오.",
+      "structure": "Do not think(부정 명령문) / that ... God does not love you or care for you(목적어절) / because you are a sinner(삽입된 이유절)",
+      "grammar": "`Do not think that ...`은 '∼라고 생각하지 마라'입니다. `that`절 안에서 `because you are a sinner`가 이유를 보태고, `does not love ... or care for ...`처럼 부정어가 두 동사를 함께 부정합니다. `care for`는 '돌보다·신경 쓰다'입니다.",
+      "context": "설교의 결론부에서 거듭 강조하는 초청입니다. 죄 때문에 하나님이 나를 버리셨다고 생각하는 사람에게, 그분은 여전히 사랑하시고 돌보신다고 말합니다.",
+      "application_en": "I do not have to hide from God because of my failures—He still cares for me.",
+      "application_ko": "제 실패 때문에 하나님을 피할 필요가 없습니다. 그분은 여전히 저를 돌보십니다.",
+      "focus": "Do not think that ... / care for"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "convince",
+      "pos": "동사",
+      "pronunciation": "컨빈스 (강세: 빈)",
+      "meaning": "설득하다, 확신시키다",
+      "hint": "persuade, assure",
+      "example_en": "She convinced him that he was not alone.",
+      "example_ko": "그녀는 그에게 혼자가 아니라고 확신시켰습니다."
+    },
+    {
+      "word": "heart",
+      "pos": "명사",
+      "pronunciation": "하트",
+      "meaning": "마음, 중심",
+      "hint": "inner self, will",
+      "example_en": "A kind word can reach the heart.",
+      "example_ko": "다정한 한마디가 마음에 닿을 수 있습니다."
+    },
+    {
+      "word": "account",
+      "pos": "명사",
+      "pronunciation": "어카운트 (강세: 카운)",
+      "meaning": "중요성, 가치 (of little account)",
+      "hint": "importance, value",
+      "example_en": "His opinion is of little account to the committee.",
+      "example_ko": "그의 의견은 위원회에 거의 중요하지 않습니다."
+    },
+    {
+      "word": "sinner",
+      "pos": "명사",
+      "pronunciation": "시너 (강세: 시)",
+      "meaning": "죄인",
+      "hint": "one who sins",
+      "example_en": "The message is hope for every sinner.",
+      "example_ko": "그 메시지는 모든 죄인에게 주는 소망입니다."
+    },
+    {
+      "word": "Calvary",
+      "pos": "고유명사",
+      "pronunciation": "캘버리 (강세: 캘)",
+      "meaning": "갈보리, 예수께서 십자가에 달리신 곳",
+      "hint": "the place of the crucifixion",
+      "example_en": "At Calvary, love took the weight of sin.",
+      "example_ko": "갈보리에서 사랑이 죄의 무게를 짊어졌습니다."
+    },
+    {
+      "word": "cross",
+      "pos": "명사",
+      "pronunciation": "크로스",
+      "meaning": "십자가",
+      "hint": "crucifix; symbol of Christ's death",
+      "example_en": "The cross shows love that we cannot earn.",
+      "example_ko": "십자가는 우리가 받을 수 없는 사랑을 보여 줍니다."
+    },
+    {
+      "word": "nature",
+      "pos": "명사",
+      "pronunciation": "네이처 (강세: 네)",
+      "meaning": "본성, 성품",
+      "hint": "essential character",
+      "example_en": "It is in his nature to help others.",
+      "example_ko": "다른 사람을 돕는 것은 그의 본성입니다."
+    },
+    {
+      "word": "shine",
+      "pos": "동사",
+      "pronunciation": "샤인",
+      "meaning": "빛나다, 비추다",
+      "hint": "give light, glow",
+      "example_en": "The sun shines whether we notice it or not.",
+      "example_ko": "해는 우리가 알아차리든 말든 빛납니다."
+    },
+    {
+      "word": "unbelief",
+      "pos": "명사",
+      "pronunciation": "언빌리프 (강세: 리프)",
+      "meaning": "불신, 믿지 않음",
+      "hint": "lack of faith, doubt",
+      "example_en": "Unbelief kept him from asking for help.",
+      "example_ko": "불신 때문에 그는 도움을 요청하지 못했습니다."
+    },
+    {
+      "word": "tenderness",
+      "pos": "명사",
+      "pronunciation": "텐더니스 (강세: 텐)",
+      "meaning": "다정함, 부드러움",
+      "hint": "gentleness, kindness",
+      "example_en": "She spoke with tenderness to the child.",
+      "example_ko": "그녀는 아이에게 다정하게 말했습니다."
+    }
+  ],
+  "shadowing": {
+    "tip": "무디의 문장은 짧고 말하듯 이어집니다. 문장 끝을 올리지 말고, 핵심 단어(`love`, `God`, `heart`)에 힘을 주어 또렷하게 읽어 보세요.",
+    "steps": [
+      "0.75x 속도로 원문을 듣고, 무디가 회중에게 직접 말하듯 따라 합니다.",
+      "1.0x로 다시 들으며 `that`절과 `if`절을 손가락으로 짚어 봅니다.",
+      "한국어를 보고 영어 문장을 말해 본 뒤, 원문을 확인하며 3회 반복합니다.",
+      "10문장을 모두 체크하면 오늘의 DAY가 완료로 기록됩니다."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "“The trouble is that men think God hates them.”에서 `The trouble`의 뜻으로 가장 가까운 것은?",
+      "options": [
+        "사람들이 하나님이 자신을 미워한다고 믿는 것이 문제다.",
+        "하나님이 사람들의 미움을 받으신다.",
+        "사람들이 하나님을 너무 사랑한다.",
+        "하나님의 사랑이 부족하다."
+      ],
+      "answer": 0,
+      "explanation": "`The trouble is that ...`은 '문제는 ∼라는 것이다'입니다. 사람들이 하나님을 미워하는 분으로 오해해 달아나는 것이 문제라고 말합니다."
+    },
+    {
+      "question": "“It is just because God loves the sinner that He hates sin.”의 의미로 가장 적절한 것은?",
+      "options": [
+        "하나님은 죄인을 미워하시고 죄를 사랑하신다.",
+        "죄를 미워하시는 바로 그 이유는 죄인을 사랑하시기 때문이다.",
+        "죄를 미워하시는 만큼 죄인도 미워하신다.",
+        "죄가 없어야만 하나님의 사랑을 받는다."
+      ],
+      "answer": 1,
+      "explanation": "`It is because A that B` 강조 구문입니다. 하나님이 죄를 미워하시는 이유는 사람을 사랑하시기 때문이라고 설명합니다."
+    },
+    {
+      "question": "“It is His nature to love”에서 `It`이 가리키는 것은 무엇일까요?",
+      "options": ["the sun", "the nature", "to love", "the sinner"],
+      "answer": 2,
+      "explanation": "`It is one’s nature to + 동사`에서 `It`은 뒤의 `to love`를 받는 가주어입니다."
+    }
+  ],
+  "closing": "오늘은 하나님에 대해 품고 있던 오해 한 가지를 적어 보고, 그 옆에 오늘 배운 문장 하나를 적어 보세요. 예: “He loved me before I ever thought of loving Him.”"
+}

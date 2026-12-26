@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "site": {
+    "title": "Todays Christian English",
+    "title_ko": "매일 설교로 배우는 크리스천 영어",
+    "description": "매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널",
+    "short_description": "공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브",
+    "start_date": "2026-12-26",
+    "featured_day": 3,
+    "updated": "2026-12-26",
+    "language": "ko",
+    "license_note": "설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다."
+  },
+  "preachers": [
+    {
+      "id": "spurgeon",
+      "name": "Charles H. Spurgeon",
+      "name_ko": "찰스 H. 스펄전",
+      "dates": "1834–1892",
+      "tradition": "영국 침례교",
+      "days": [1]
+    },
+    {
+      "id": "moody",
+      "name": "Dwight L. Moody",
+      "name_ko": "드와이트 L. 무디",
+      "dates": "1837–1899",
+      "tradition": "미국 복음주의 부흥사",
+      "days": [2]
+    },
+    {
+      "id": "ryle",
+      "name": "J. C. Ryle",
+      "name_ko": "J. C. 라일",
+      "dates": "1816–1900",
+      "tradition": "영국 성공회",
+      "days": [3]
+    }
+  ],
+  "difficulties": [
+    { "level": 2, "label": "중급" },
+    { "level": 3, "label": "중급–고급" },
+    { "level": 4, "label": "고급" }
+  ],
+  "days": [
+    {
+      "day": 1,
+      "id": "001",
+      "title": "고난이 깊을수록 위로도 깊어진다",
+      "subtitle": "Consolation Proportionate to Spiritual Sufferings",
+      "preacher_id": "spurgeon",
+      "preacher": "Charles H. Spurgeon",
+      "preacher_ko": "찰스 H. 스펄전",
+      "dates": "1834–1892",
+      "tradition": "영국 침례교",
+      "sermon_title": "Consolation Proportionate to Spiritual Sufferings",
+      "scripture": "2 Corinthians 1:5",
+      "scripture_ko": "고린도후서 1:5",
+      "scripture_translation": "WEB",
+      "preached_label": "1855년 3월 11일 주일 오전",
+      "difficulty": 3,
+      "difficulty_label": "중급–고급 · B2",
+      "study_minutes": 30,
+      "tags": ["고난", "위로", "성령"],
+      "excerpt": "God always keeps a pair of scales — in this side he puts his people’s trials and in that he puts their consolations.",
+      "excerpt_ko": "하나님은 언제나 저울 한 쌍을 들고 계십니다. 한쪽에는 시련을, 다른 쪽에는 위로를 올려놓으십니다.",
+      "file": "data/days/001.json"
+    },
+    {
+      "day": 2,
+      "id": "002",
+      "title": "지식으로는 다 알 수 없는 그리스도의 사랑",
+      "subtitle": "Love that Passeth Knowledge",
+      "preacher_id": "moody",
+      "preacher": "Dwight L. Moody",
+      "preacher_ko": "드와이트 L. 무디",
+      "dates": "1837–1899",
+      "tradition": "미국 복음주의 부흥사",
+      "sermon_title": "Love that Passeth Knowledge",
+      "scripture": "Ephesians 3:19",
+      "scripture_ko": "에베소서 3:19",
+      "scripture_translation": "WEB",
+      "preached_label": "1884년 간행 (강연집 수록)",
+      "difficulty": 2,
+      "difficulty_label": "중급 · B1–B2",
+      "study_minutes": 25,
+      "tags": ["사랑", "십자가", "복음"],
+      "excerpt": "It is His nature to love; just as it is the nature of the sun to shine.",
+      "excerpt_ko": "사랑하시는 것은 그분의 본성입니다. 마치 빛나는 것이 해의 본성인 것과 같습니다.",
+      "file": "data/days/002.json"
+    },
+    {
+      "day": 3,
+      "id": "003",
+      "title": "믿음의 경주, 무게를 내려놓고 인내로 달리라",
+      "subtitle": "The Christian Race",
+      "preacher_id": "ryle",
+      "preacher": "J. C. Ryle",
+      "preacher_ko": "J. C. 라일",
+      "dates": "1816–1900",
+      "tradition": "영국 성공회",
+      "sermon_title": "The Christian Race",
+      "scripture": "Hebrews 12:1-2",
+      "scripture_ko": "히브리서 12:1-2",
+      "scripture_translation": "WEB",
+      "preached_label": "1900년 유고 설교집 간행",
+      "difficulty": 4,
+      "difficulty_label": "고급 · C1",
+      "study_minutes": 35,
+      "tags": ["인내", "경주", "제자도"],
+      "excerpt": "The gates of heaven are broad enough to receive the worst of sinners, but too narrow to admit the smallest grain of unforsaken sin.",
+      "excerpt_ko": "천국의 문은 가장 악한 죄인도 받을 만큼 넓지만, 내버리지 않은 가장 작은 죄 한 알도 들이지 못할 만큼 좁습니다.",
+      "file": "data/days/003.json"
+    }
+  ]
+}

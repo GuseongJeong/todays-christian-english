@@ -1,0 +1,319 @@
+{
+  "day": 1,
+  "id": "001",
+  "title": "고난이 깊을수록 위로도 깊어진다",
+  "subtitle": "Consolation Proportionate to Spiritual Sufferings",
+  "preacher": {
+    "id": "spurgeon",
+    "name": "Charles H. Spurgeon",
+    "name_ko": "찰스 H. 스펄전",
+    "dates": "1834–1892",
+    "death_year": 1892,
+    "tradition": "영국 침례교 · Metropolitan Tabernacle",
+    "tradition_short": "영국 침례교",
+    "era": "빅토리아 시대"
+  },
+  "sermon": {
+    "title": "Consolation Proportionate to Spiritual Sufferings",
+    "title_ko": "영적 고난에 비례하는 위로",
+    "preached": "1855-03-11",
+    "preached_label": "1855년 3월 11일 주일 오전",
+    "venue": "Exeter Hall, Strand, London",
+    "published": "The New Park Street Pulpit, Vol. 1, No. 13 (1855)",
+    "scripture": "2 Corinthians 1:5",
+    "scripture_ko": "고린도후서 1:5",
+    "scripture_translation": "WEB",
+    "source_url": "https://www.spurgeon.org/sermons/consolation-proportionate-to-spiritual-sufferings",
+    "source_label": "The Spurgeon Library",
+    "source_detail": "New Park Street Pulpit, Vol. 1, No. 13 (1855)의 공개 도메인 원문. 본 학습 자료의 인용문은 원문과 기계 대조로 검증했고, 현대어 요약·한국어 번역·해설은 새로 작성했습니다."
+  },
+  "public_domain": {
+    "badge": "100% Public Domain",
+    "author_died": 1892,
+    "basis": "저자 사망 1892년 · 원문 1855년 간행 · 한국 사후 70년 보호기간 및 미국 pre-1931 기준 공개 도메인"
+  },
+  "difficulty": {
+    "level": 3,
+    "label": "중급–고급",
+    "cefr": "B2",
+    "study_minutes": 30
+  },
+  "summary": "스펄전은 고난과 위로를 저울에 비유합니다. 시련의 접시가 무거워질수록 하나님의 위로의 접시도 그만큼 무거워지며, 고난은 위로가 들어올 공간을 깊이 파는 삽이 됩니다. 오늘은 빅토리아 시대 설교의 장엄한 리듬을 따라가며 고난을 바라보는 시선을 바꿔 봅니다.",
+  "verse": {
+    "reference": "2 Corinthians 1:5",
+    "reference_ko": "고린도후서 1:5",
+    "translation": "WEB",
+    "english": "For as the sufferings of Christ abound to us, even so our comfort also abounds through Christ.",
+    "korean": "그리스도의 고난이 우리에게 넘치므로, 그리스도를 통해 우리의 위로도 넘칩니다.",
+    "reflection": "고난을 없애 달라는 기도에 멈추지 말고, 그 고난의 크기만큼 더 깊이 임하는 위로를 구하는 기도로 오늘을 시작해 보세요."
+  },
+  "key_sentences": [
+    {
+      "id": 1,
+      "english": "But, blessed be God, we have consolation, we have joy in the Holy Ghost.",
+      "paraphrase": "But praise be to God—we have comfort, and we have joy given by the Holy Spirit.",
+      "pronunciation": "벗, 블레스드 비 갓, 위 해브 컨솔레이션, 위 해브 조이 인 더 홀리 고스트. (강세: blessed · consoLAtion · joy · HOly · GHOST)",
+      "korean": "그러나 하나님을 찬송합니다. 우리에게는 위로가 있고, 우리에게는 성령 안에서 누리는 기쁨이 있습니다.",
+      "structure": "But(전환) + blessed be God(삽입 감탄) / we have consolation(주절 1) / we have joy in the Holy Ghost(주절 2, 병렬)",
+      "grammar": "`blessed be God`은 '하나님을 찬송하라'는 오래된 감탄 표현입니다. `have + 명사`를 두 번 반복해 '우리에게는 …이 있다'는 뜻을 병렬로 강조하고, `in the Holy Ghost`는 기쁨이 성령 안에서 온다는 뜻입니다. `Holy Ghost`는 `Holy Spirit`의 고전적 표현입니다.",
+      "context": "설교 도입부에서 세상에는 참된 위로가 없지만 성경과 그리스도의 종교 안에는 위로와 성령의 기쁨이 있다고 선언하며, 본문의 '고난 중의 위로' 주제를 꺼냅니다.",
+      "application_en": "When I feel empty, I can still say, “Blessed be God—I have comfort and joy in the Holy Spirit.”",
+      "application_ko": "마음이 빈 느낌이 들 때도 저는 이렇게 고백할 수 있습니다. “하나님을 찬송합니다. 나에게는 위로가 있고 성령 안의 기쁨이 있습니다.”",
+      "focus": "blessed be God / in the Holy Ghost"
+    },
+    {
+      "id": 2,
+      "english": "Before we buckle on the Christian armour we ought to know what that service is which is expected of us.",
+      "paraphrase": "Before we commit to following Christ, we should understand what kind of service is required of us.",
+      "pronunciation": "비포 위 벅클 온 더 크리스천 아머, 위 어트 투 노우 왓 댓 서비스 이즈 위치 이즈 익스펙티드 오브 어스. (강세: BUCKle · CHRIS·tian · ARmour · OUGHT · SERvice · exPECted)",
+      "korean": "우리가 그리스도인의 갑옷을 입기 전에, 우리에게 요구되는 그 섬김이 어떤 것인지 알아야 합니다.",
+      "structure": "Before + 절(시간 부사절) / we ought to know(주절) / what that service is(목적어절) / which is expected of us(관계절, service 수식)",
+      "grammar": "`buckle on`은 '갑옷을 채우다, 허리에 차다'라는 뜻입니다. `ought to`는 '~해야 한다'는 의무, `what ... is`는 간접의문문, `which is expected of us`는 '우리에게 요구되는'이라는 수동태 관계절입니다.",
+      "context": "설교자는 그리스도인의 삶을 군인의 입대에 비유합니다. 모집관은 군 생활을 순탄하게만 설명하지만 예수님은 먼저 '값을 계산하라'고 하셨고, 그래서 고난을 각오하는 신자가 되어야 한다고 말합니다.",
+      "application_en": "Before I say yes to a new commitment, I ought to know what is expected of me.",
+      "application_ko": "새로운 헌신을 '예'라고 말하기 전에, 나에게 무엇이 요구되는지 먼저 알아야 합니다.",
+      "focus": "buckle on / ought to / what ... is"
+    },
+    {
+      "id": 3,
+      "english": "It is not a smooth road to heaven, believe me; for those who have gone but a very few steps therein, have found it to be a rough one.",
+      "paraphrase": "Trust me—the path to heaven is not easy; even those who have taken only a few steps have discovered how rough it is.",
+      "pronunciation": "잇 이즈 낫 어 스무드 로드 투 헤븐, 빌리브 미; 포 드즈 후 해브 곤 벗 어 베리 퓨 스텝스 데린, 해브 파운드 잇 투 비 어 러프 원. (강세: SMOOTH · HEAven · beLIEVE · FEW · STEPS · FOUND · ROUGH)",
+      "korean": "천국으로 가는 길은 평탄하지 않습니다. 믿으십시오. 그 길을 아주 몇 걸음 걸어 본 사람들조차 그것이 험하다는 것을 알았습니다.",
+      "structure": "It is not a smooth road to heaven(주절) / believe me(삽입구) / for ...(이유 접속사) / those who have gone ... therein(주어+관계절) / have found it to be a rough one(동사+목적격보어)",
+      "grammar": "`believe me`는 명령형 삽입구로 '내 말을 믿으세요'입니다. `those who ...`는 '~한 사람들', `have found it to be + 형용사`는 '그것이 ~임을 깨닫다'라는 5형식 구조이며, `one`은 앞의 `road`를 받습니다. `therein`은 '그 길 안에서'라는 고어체 부사입니다.",
+      "context": "그리스도인의 삶에 고난이 없다는 낙관적 설명을 반박하며, 길은 '즐거운 길'이지만 결코 '쉬운 길'은 아니라고 구분합니다. 함께 걷는 그리스도와 약속 때문에 즐거운 길이라고 덧붙입니다.",
+      "application_en": "A meaningful journey is not always smooth; I can keep walking because I am not walking alone.",
+      "application_ko": "의미 있는 길이 항상 평탄한 것은 아닙니다. 그러나 혼자 걷는 것이 아니기에 계속 걸을 수 있습니다.",
+      "focus": "believe me / those who have gone ... / find it to be"
+    },
+    {
+      "id": 4,
+      "english": "The trials of a true Christian are as much the sufferings of Christ, as the agonies of Calvary.",
+      "paraphrase": "When a true Christian suffers for Christ, Christ suffers with them—just as truly as He suffered on the cross.",
+      "pronunciation": "더 트라이얼즈 오브 어 트루 크리스천 아 앳 머치 더 서퍼링즈 오브 크라이스트, 애즈 더 애거니즈 오브 캘버리. (강세: TRIals · TRUE · CHRIS·tian · as MUCH · SUFferings · CHRIST · AGonies · CALvary)",
+      "korean": "참 그리스도인의 시련은 갈보리의 고통만큼이나 그리스도의 고난입니다.",
+      "structure": "The trials of a true Christian(주어) / are(동사) / as much the sufferings of Christ(보어) / as the agonies of Calvary(비교)",
+      "grammar": "`as much ... as ...`는 '…만큼이나 …하다'라는 동등 비교입니다. 여기서는 그리스도인의 고난이 그리스도와 무관한 사건이 아니라, 머리이신 그리스도의 고난에 실제로 참여하는 것임을 강조합니다.",
+      "context": "설교의 둘째 부분에서 '모든 고난이 그리스도인의 고난은 아니다'라고 구별한 뒤, 그리스도를 위해 겪는 고난은 갈보리처럼 그리스도께서 함께 아파하시는 고난이라고 설명합니다.",
+      "application_en": "When I suffer for doing what is right, I am not alone—Christ is close to me in it.",
+      "application_ko": "옳은 일을 하다 고난을 겪을 때, 나는 혼자가 아닙니다. 그 순간에도 그리스도께서 가까이 계십니다.",
+      "focus": "as much ... as"
+    },
+    {
+      "id": 5,
+      "english": "God always keeps a pair of scales — in this side he puts his people’s trials and in that he puts their consolations.",
+      "paraphrase": "God always balances the scales: on one side He places His people’s trials, and on the other their comfort.",
+      "pronunciation": "갓 올웨이즈 킵스 어 페어 오브 스케일즈 — 인 디스 사이드 히 풋츠 히즈 피플즈 트라이얼즈 앤드 인 댓 히 풋츠 데어 컨솔레이션즈. (강세: ALways · KEEPS · PAIR · SCALES · SIDE · PUTS · TRIals · CONsoLAtions)",
+      "korean": "하나님은 언제나 저울 한 쌍을 들고 계십니다. 한쪽에는 백성들의 시련을, 다른 쪽에는 그들의 위로를 올려놓으십니다.",
+      "structure": "God(주어) always keeps(동사) a pair of scales(목적어) — in this side ... / in that ...(양쪽 접시의 내용을 대조하는 병렬구)",
+      "grammar": "`a pair of scales`는 '저울 한 쌍'입니다. `in this side ... and in that ...`처럼 대칭 구조를 이뤄 두 접시를 시각적으로 보여 줍니다. `his people’s`는 사람들을 뜻하는 복수 소유격입니다.",
+      "context": "본문 2 Corinthians 1:5의 '고난이 넘치면 위로도 넘친다'는 말씀을 저울 이미지로 풀어내는 대목입니다. 시련의 접시가 무거워지면 위로의 접시도 그만큼 무거워진다고 설교합니다.",
+      "application_en": "When trials feel heavy, I can look for the comfort God is placing on the other side of the scale.",
+      "application_ko": "시련이 무겁게 느껴질 때, 하나님께서 저울의 다른 쪽에 올려놓으시는 위로를 찾아볼 수 있습니다.",
+      "focus": "a pair of scales / in this side ... in that ..."
+    },
+    {
+      "id": 6,
+      "english": "Great hearts can only be made by great troubles.",
+      "paraphrase": "Only deep troubles can produce truly great and compassionate hearts.",
+      "pronunciation": "그레이트 하츠 캔 온리 비 메이드 바이 그레이트 트러블즈. (강세: GREAT · HEARTS · ONly · MADE · GREAT · TROUBles)",
+      "korean": "위대한 마음은 오직 위대한 고난을 통해서만 만들어집니다.",
+      "structure": "Great hearts(주어) / can only be made(수동태 동사) / by great troubles(행위자)",
+      "grammar": "`can only be made by`는 '오직 ~에 의해서만 만들어질 수 있다'라는 수동태입니다. `only`를 조동사 `can` 뒤에 두어 '오직'을 강조합니다. `heart`는 여기서 '마음의 넓이·인격'을 뜻합니다.",
+      "context": "고난이 위로를 위한 '공간'을 만든다는 세 번째 대목의 핵심 문장입니다. 큰 시련을 겪은 사람만이 다른 이의 아픔을 헤아리는 큰 마음을 갖게 된다고 말합니다.",
+      "application_en": "My hardest seasons are not wasted—they can widen my heart to understand others.",
+      "application_ko": "가장 힘든 계절은 헛되지 않습니다. 그 계절은 다른 사람을 이해하는 마음을 넓혀 줍니다.",
+      "focus": "can only be made by"
+    },
+    {
+      "id": 7,
+      "english": "The spade of trouble digs the reservoir of comfort deeper, and makes more room for consolation.",
+      "paraphrase": "Trouble is like a shovel that digs the reservoir of comfort deeper and makes more space for consolation.",
+      "pronunciation": "더 스페이드 오브 트러블 디그즈 더 레저보어 오브 컴퍼트 디퍼, 앤드 메익스 모어 룸 포 컨솔레이션. (강세: SPADE · TROUble · DIGS · RESerVOIR · COMfort · DEEPer · MAKES · MORE · ROOM · CONsoLAtion)",
+      "korean": "고난이라는 삽은 위로의 저수지를 더 깊이 파고, 위안이 들어올 자리를 더 넓힙니다.",
+      "structure": "The spade of trouble(주어) / digs(동사 1) the reservoir of comfort deeper(목적어+부사) / and makes(동사 2) more room for consolation(목적어)",
+      "grammar": "`dig + 목적어 + 형용사(비교급)`는 '~을 더 깊이 파다'처럼 결과 상태를 나타냅니다. `make room for`는 '~을 위한 자리를 만들다'라는 관용 표현입니다. `of`가 이어 주는 은유(고난=삽, 위로=저수지)가 핵심입니다.",
+      "context": "고난이 위로의 그릇을 넓힌다는 설명을 농사·우물 이미지로 바꾼 문장입니다. 고난이 마음을 파고들수록 하나님의 위로가 채워질 공간이 커진다고 말합니다.",
+      "application_en": "A hard experience can dig a deeper place in me for comfort—for myself and for others.",
+      "application_ko": "힘든 경험은 제 안에 위로가 담길 더 깊은 자리를 만들어 줍니다. 저 자신에게도, 다른 사람에게도요.",
+      "focus": "dig ... deeper / make room for"
+    },
+    {
+      "id": 8,
+      "english": "Where showers fall most, there the grass is greenest.",
+      "paraphrase": "The places that receive the most rain are the places where the grass is the greenest.",
+      "pronunciation": "웨어 샤워즈 폴 모스트, 데어 더 그래스 이즈 그리니스트. (강세: SHOWers · MOST · GRASS · GREENest)",
+      "korean": "소나기가 가장 많이 내리는 곳이 바로 풀이 가장 푸른 곳입니다.",
+      "structure": "Where showers fall most(장소 부사절) / there the grass is greenest(주절)",
+      "grammar": "`Where A, there B`는 'A하는 곳에는 B하다'라는 대구 구조입니다. `most`는 부사 '가장 많이', `greenest`는 최상급입니다. 문장 앞뒤가 짝을 이뤄 리듬을 만듭니다.",
+      "context": "고난이 은혜를 연단한다는 설명 중의 한 문장입니다. 비가 많이 오는 곳에 풀이 더 푸르듯, 고난과 어려움이 많은 곳에 하나님의 위로와 사랑도 더 짙게 자란다고 말합니다.",
+      "application_en": "The season that brings the most rain can also be the season when something new turns green.",
+      "application_ko": "가장 많은 비가 내리는 계절이, 동시에 새로운 것이 가장 푸르게 자라는 계절일 수 있습니다.",
+      "focus": "Where ..., there ... / 최상급"
+    },
+    {
+      "id": 9,
+      "english": "Troubles are the ballast of a believer.",
+      "paraphrase": "For a believer, troubles are like the ballast that keeps a ship steady.",
+      "pronunciation": "트러블즈 아 더 밸러스트 오브 어 빌리버. (강세: TROUbles · BALlast · beLIEver)",
+      "korean": "고난은 신자의 밑짐입니다.",
+      "structure": "Troubles(주어) / are(동사) / the ballast of a believer(명사 보어)",
+      "grammar": "`A is B` 은유 문장입니다. `ballast`는 배가 무게 중심을 잡도록 바닥에 싣는 '밑짐·균형추'입니다. `of a believer`는 '신자에게 있어서의'라는 소유·관계의 의미를 가집니다.",
+      "context": "고난을 배의 밑짐에 비유합니다. 큰 돛을 단 배에 밑짐이 필요하듯, 신자에게 고난은 믿음을 안정시키고 하나님께 가까이 붙들어 두는 역할을 한다고 설교합니다.",
+      "application_en": "The weight I carry can steady me and keep me close to God instead of blowing me off course.",
+      "application_ko": "제가 짊어진 무게가 저를 흔들리지 않게 잡아 주고, 하나님께 가까이 붙들어 둘 수 있습니다.",
+      "focus": "ballast / metaphor A is B"
+    },
+    {
+      "id": 10,
+      "english": "We never have such close dealings with God, as when we are in tribulation.",
+      "paraphrase": "We are never closer to God, or more honest with Him, than when we are suffering.",
+      "pronunciation": "위 네버 해브 서치 클로즈 딜링즈 위드 갓, 애즈 웬 위 아 인 트리뷰레이션. (강세: NEver · CLOSE · DEALings · GOD · WHEN · TRIbuLAtion)",
+      "korean": "우리는 환난 가운데 있을 때처럼 하나님과 그렇게 가깝게 교제한 적이 없습니다.",
+      "structure": "We(주어) never have(동사) such close dealings with God(목적어) / as when we are in tribulation(비교 부사절)",
+      "grammar": "`such ... as ...`는 '…할 때처럼 그렇게 …한 것은 없다'라는 비교 표현입니다. `have close dealings with`는 '~와 가깝게 거래하다·교제하다'라는 뜻으로, 여기서는 하나님과의 친밀한 교통을 가리킵니다. `tribulation`은 '큰 환난·고난'입니다.",
+      "context": "기쁠 때는 하나님을 잊기 쉽지만 고난을 만나면 하나님께 더 가까이 나아가게 된다고 설명하는 대목입니다. 그래서 고난은 하나님과의 친밀함으로 이어진다고 말합니다.",
+      "application_en": "When I am struggling, I can turn toward God instead of away from Him; that is often where closeness begins.",
+      "application_ko": "힘들 때 하나님을 멀리하기보다 그분께로 향할 수 있습니다. 친밀함은 흔히 그 자리에서 시작됩니다.",
+      "focus": "such ... as when / close dealings with"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "consolation",
+      "pos": "명사",
+      "pronunciation": "컨솔레이션 (강세: 솔)",
+      "meaning": "위로, 위안",
+      "hint": "comfort, solace",
+      "example_en": "His words brought me great consolation.",
+      "example_ko": "그의 말은 나에게 큰 위로를 주었습니다."
+    },
+    {
+      "word": "armour",
+      "pos": "명사",
+      "pronunciation": "아머 (강세: 아)",
+      "meaning": "갑옷, 방어 장비",
+      "hint": "protective gear (US: armor)",
+      "example_en": "Truth can be our armour in difficult conversations.",
+      "example_ko": "진실은 어려운 대화에서 우리의 갑옷이 될 수 있습니다."
+    },
+    {
+      "word": "abound",
+      "pos": "동사",
+      "pronunciation": "어바운드 (강세: 바운드)",
+      "meaning": "넘치다, 풍성하다",
+      "hint": "overflow, be plentiful",
+      "example_en": "Hope abounds where love is present.",
+      "example_ko": "사랑이 있는 곳에는 소망이 넘칩니다."
+    },
+    {
+      "word": "tribulation",
+      "pos": "명사",
+      "pronunciation": "트리뷰레이션 (강세: 레이)",
+      "meaning": "환난, 큰 고난",
+      "hint": "severe trouble, hardship",
+      "example_en": "In tribulation, his faith grew stronger.",
+      "example_ko": "환난 속에서 그의 믿음은 더 강해졌습니다."
+    },
+    {
+      "word": "agony",
+      "pos": "명사",
+      "pronunciation": "애거니 (강세: 애)",
+      "meaning": "극심한 고통",
+      "hint": "intense pain, anguish",
+      "example_en": "The garden of Gethsemane was a place of agony.",
+      "example_ko": "겟세마네 동산은 극심한 고통의 자리였습니다."
+    },
+    {
+      "word": "proportion",
+      "pos": "명사",
+      "pronunciation": "프로포션 (강세: 포)",
+      "meaning": "비례, 균형",
+      "hint": "ratio, balance",
+      "example_en": "There is a proportion between effort and growth.",
+      "example_ko": "노력과 성장 사이에는 비례 관계가 있습니다."
+    },
+    {
+      "word": "reservoir",
+      "pos": "명사",
+      "pronunciation": "레저보어 (강세: 레)",
+      "meaning": "저수지, 저장고",
+      "hint": "a store of something",
+      "example_en": "Music became a reservoir of comfort for her.",
+      "example_ko": "음악은 그녀에게 위로가 담긴 저장고가 되었습니다."
+    },
+    {
+      "word": "ballast",
+      "pos": "명사",
+      "pronunciation": "밸러스트 (강세: 밸)",
+      "meaning": "밑짐, 균형추",
+      "hint": "something that steadies",
+      "example_en": "Routine can be ballast for a restless mind.",
+      "example_ko": "규칙적인 생활은 불안한 마음을 잡아 주는 밑짐이 될 수 있습니다."
+    },
+    {
+      "word": "affliction",
+      "pos": "명사",
+      "pronunciation": "어플릭션 (강세: 플릭)",
+      "meaning": "고난, 병고",
+      "hint": "suffering, distress",
+      "example_en": "She comforted others out of her own affliction.",
+      "example_ko": "그녀는 자신의 고난을 통해 다른 이들을 위로했습니다."
+    },
+    {
+      "word": "buckle on",
+      "pos": "동사구",
+      "pronunciation": "벅클 온 (강세: 벅)",
+      "meaning": "(갑옷·벨트를) 채우다, 매다",
+      "hint": "fasten, put on",
+      "example_en": "He buckled on his belt before the long walk.",
+      "example_ko": "그는 긴 산책 전에 벨트를 매었습니다."
+    }
+  ],
+  "shadowing": {
+    "tip": "스펄전의 문장은 호흡이 깁니다. 한 번에 다 읽으려 하지 말고, `구두점과 강세 표시`를 따라 세 덩어리로 끊어 읽은 뒤 이어 붙여 보세요.",
+    "steps": [
+      "0.75x 속도로 원문을 듣고, 의미를 생각하지 말고 소리와 리듬만 따라 합니다.",
+      "1.0x로 다시 듣고, 괄호 안 한국어 해설을 보지 않은 채 문장 구조를 떠올립니다.",
+      "녹음 버튼 대신 큰 소리로 한 문장씩 3회 따라 읽고, 체크박스를 표시합니다.",
+      "10문장을 모두 체크하면 오늘의 DAY가 완료로 기록되고 연속 학습일이 올라갑니다."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "“God always keeps a pair of scales”에서 스펄전이 말하려는 핵심은 무엇일까요?",
+      "options": [
+        "하나님은 우리의 시련과 위로의 균형을 맞춰 주신다.",
+        "하나님은 우리에게 주시는 위로를 아끼신다.",
+        "고난은 항상 위로보다 크다.",
+        "저울은 하나님의 심판을 뜻하는 도구다."
+      ],
+      "answer": 0,
+      "explanation": "바로 다음 문장에서 한쪽 접시에는 시련을, 다른 쪽에는 위로를 올려놓으시며, 시련이 무거워지면 위로도 그만큼 무거워진다고 설명합니다."
+    },
+    {
+      "question": "“The trials of a true Christian are as much the sufferings of Christ, as the agonies of Calvary.”의 뜻으로 가장 가까운 것은?",
+      "options": [
+        "그리스도인의 시련은 갈보리의 고통과 아무 관련이 없다.",
+        "참 그리스도인의 시련은 갈보리의 고통만큼이나 그리스도의 고난이다.",
+        "그리스도인은 갈보리에만 가면 고난을 면한다.",
+        "그리스도인의 시련은 갈보리보다 항상 가볍다."
+      ],
+      "answer": 1,
+      "explanation": "`as much A as B`는 'B만큼이나 A'라는 동등 비교입니다. 그리스도를 위해 겪는 시련을 그리스도께서 함께 겪으시는 고난으로 보는 문장입니다."
+    },
+    {
+      "question": "“Troubles are the ballast of a believer.”에서 `ballast`의 의미로 가장 적절한 것은?",
+      "options": [
+        "배의 돛",
+        "항해를 막는 닻줄",
+        "배를 안정시키는 밑짐",
+        "바다 위의 등대"
+      ],
+      "answer": 2,
+      "explanation": "`ballast`는 배의 무게 중심을 잡아 주는 밑짐·균형추입니다. 고난이 신자의 믿음을 안정시키고 하나님께 가까이 붙들어 둔다는 은유입니다."
+    }
+  ],
+  "closing": "오늘의 문장 중 하나를 골라, 힘든 일을 겪고 있는 누군가에게 따뜻하게 말해 주세요. 영어 한 문장, 한국어 한 문장이면 충분합니다."
+}

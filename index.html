@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Todays Christian English — 매일 설교로 배우는 크리스천 영어</title>
+  <meta name="description" content="매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널. 공개 도메인 고전 설교에서 고른 오늘의 10문장으로 발음, 문법, 번역, 섀도잉, 퀴즈까지 매일 학습합니다.">
+  <meta name="theme-color" content="#f7f1e6">
+  <meta property="og:site_name" content="Todays Christian English">
+  <meta property="og:title" content="Todays Christian English — 매일 설교로 배우는 크리스천 영어">
+  <meta property="og:description" content="공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브. 오늘의 말씀, 발음·강세, 문장 구조, 섀도잉, 복습 퀴즈.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <!-- 배포 전 실제 도메인으로 교체하세요: canonical, og:url, og:image 절대 URL -->
+  <!-- <meta property="og:url" content="https://YOUR-DOMAIN/"> -->
+  <!-- <meta property="og:image" content="https://YOUR-DOMAIN/assets/og-cover.png"> -->
+  <!-- <link rel="canonical" href="https://YOUR-DOMAIN/"> -->
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('tce.theme');
+        var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Todays Christian English",
+    "alternateName": "매일 설교로 배우는 크리스천 영어",
+    "description": "공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브",
+    "inLanguage": ["ko", "en"],
+    "about": {
+      "@type": "LearningResource",
+      "name": "매일 설교로 배우는 크리스천 영어",
+      "learningResourceType": "영어 학습 아카이브",
+      "teaches": ["Christian English", "English reading", "Pronunciation", "Shadowing", "Grammar"],
+      "educationalLevel": "B1–C1",
+      "isAccessibleForFree": true,
+      "license": "https://creativecommons.org/publicdomain/mark/1.0/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#app">본문으로 건너뛰기</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#/" aria-label="Todays Christian English 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="38" height="38" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="currentColor" class="brand-bg"/>
+            <circle cx="32" cy="20" r="7" fill="#d6a55c"/>
+            <path d="M14 29c6-3 12-2 18 2 6-4 12-5 18-2v23c-6-3-12-3-18 1-6-4-12-4-18-1V29Z" fill="#f6efe2"/>
+            <path d="M32 31v22" stroke="#17242b" stroke-width="2.4"/>
+            <path d="M20 35c3-1 6-1 8 1M20 41c3-1 6-1 8 1M36 36c3-2 6-2 8-1M36 42c3-2 6-2 8-1" stroke="#9f5d36" stroke-width="2" fill="none" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Todays Christian English</strong>
+          <small>매일 설교로 배우는 크리스천 영어</small>
+        </span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="#/" data-nav="home">아카이브</a>
+        <a href="#/preachers" data-nav="preachers">설교자</a>
+        <a href="about.html" data-nav="about">소개</a>
+        <a href="copyright.html" data-nav="copyright">저작권</a>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="다크 모드 전환" title="다크 모드 전환">
+        <span class="theme-icon" aria-hidden="true">◐</span>
+        <span class="theme-label">테마</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1">
+    <div class="loading-state" role="status" aria-live="polite">
+      <span class="loading-dot"></span>
+      <p>오늘의 설교 영어를 불러오는 중…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">Todays Christian English</p>
+        <p class="footer-desc">매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널.</p>
+        <p class="footer-note">설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <p class="footer-label">둘러보기</p>
+          <a href="#/">아카이브</a>
+          <a href="#/preachers">공개 도메인 설교자</a>
+          <a href="about.html">사이트 소개</a>
+        </div>
+        <div>
+          <p class="footer-label">운영·정책</p>
+          <a href="copyright.html">저작권·퍼블릭 도메인 안내</a>
+          <a href="privacy.html">개인정보처리방침</a>
+          <a href="contact.html">문의 안내</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="footer-year">2026</span> Todays Christian English. 원문·성경은 Public Domain.</p>
+      <p>Scripture quotations are from the World English Bible (WEB), Public Domain.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
