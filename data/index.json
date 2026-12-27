@@ -6,8 +6,8 @@
     "description": "매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널",
     "short_description": "공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브",
     "start_date": "2026-12-26",
-    "featured_day": 4,
-    "updated": "2026-12-27",
+    "featured_day": 5,
+    "updated": "2026-12-28",
     "language": "ko",
     "license_note": "설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다."
   },
@@ -43,6 +43,14 @@
       "dates": "1703–1758",
       "tradition": "미국 회중교회",
       "days": [4]
+    },
+    {
+      "id": "baxter",
+      "name": "Richard Baxter",
+      "name_ko": "리처드 백스터",
+      "dates": "1615–1691",
+      "tradition": "영국 청교도",
+      "days": [5]
     }
   ],
   "difficulties": [
@@ -142,6 +150,29 @@
       "excerpt": "There is a difference between having a rational judgment that honey is sweet, and having a sense of its sweetness.",
       "excerpt_ko": "꿀이 달다는 것을 이성적으로 판단하는 것과, 그 단맛을 실제로 느끼는 것 사이에는 차이가 있습니다.",
       "file": "data/days/004.json"
+    },
+    {
+      "day": 5,
+      "id": "005",
+      "title": "값없이 주신 구원, 가볍게 여길 수 없는 이유",
+      "subtitle": "Making Light of Christ and Salvation",
+      "preacher_id": "baxter",
+      "preacher": "Richard Baxter",
+      "preacher_ko": "리처드 백스터",
+      "dates": "1615–1691",
+      "tradition": "영국 청교도",
+      "sermon_title": "Making Light of Christ and Salvation",
+      "scripture": "Matthew 22:5",
+      "scripture_ko": "마태복음 22:5",
+      "scripture_translation": "WEB",
+      "preached_label": "1655년 간행 (런던 로렌스 저리에서 설교)",
+      "difficulty": 4,
+      "difficulty_label": "고급 · C1",
+      "study_minutes": 40,
+      "tags": ["은혜", "회개", "구원"],
+      "excerpt": "God takes not pleasure in the death of sinners, but rather that they return and live. But men take such pleasure in sin that they will die before they will return.",
+      "excerpt_ko": "하나님은 죄인이 죽는 것을 기뻐하시지 않습니다. 오히려 그들이 돌이켜 살기를 바라십니다. 그러나 사람들은 죄에서 그토록 기쁨을 찾기 때문에, 돌이키기보다 차라리 죽기를 택합니다.",
+      "file": "data/days/005.json"
     }
   ]
 }

@@ -1,0 +1,319 @@
+{
+  "day": 5,
+  "id": "005",
+  "title": "값없이 주신 구원, 가볍게 여길 수 없는 이유",
+  "subtitle": "Making Light of Christ and Salvation",
+  "preacher": {
+    "id": "baxter",
+    "name": "Richard Baxter",
+    "name_ko": "리처드 백스터",
+    "dates": "1615–1691",
+    "death_year": 1691,
+    "tradition": "영국 청교도 · 목회자",
+    "tradition_short": "영국 청교도",
+    "era": "17세기 청교도 시대"
+  },
+  "sermon": {
+    "title": "Making Light of Christ and Salvation",
+    "title_ko": "그리스도와 구원을 가볍게 여김",
+    "preached": "1655",
+    "preached_label": "1655년 간행 (런던 로렌스 저리에서 설교)",
+    "venue": "Making Light of Christ and Salvation (1655)",
+    "published": "The World's Great Sermons, Volume 2: Hooker to South, Funk & Wagnalls (1908), ed. Grenville Kleiser · Project Gutenberg #11627",
+    "scripture": "Matthew 22:5",
+    "scripture_ko": "마태복음 22:5",
+    "scripture_translation": "WEB",
+    "source_url": "https://thesermonarchive.org/sermons/baxter/making-light-of-christ-and-salvation/",
+    "source_label": "The Sermon Archive — 1908년 Kleiser 편 선집(Project Gutenberg #11627) 전사",
+    "source_detail": "리처드 백스터가 런던 로렌스 저리(Lawrence-Jury)에서 설교하고 1655년에 간행한 설교입니다. 이 페이지의 원문은 1908년 Funk & Wagnalls에서 출간한 The World's Great Sermons 제2권(Grenville Kleiser 편)을 Project Gutenberg(#11627)이 전사한 본문을 옮긴 The Sermon Archive 판본이며, 원문은 공개 도메인입니다. 이 페이지의 인용문은 전사본과 기계 대조로 검증했고, 현대어 요약·한국어 번역·해설은 새로 작성했습니다."
+  },
+  "public_domain": {
+    "badge": "100% Public Domain",
+    "author_died": 1691,
+    "basis": "저자 사망 1691년 · 원 설교 1655년 간행 · 1908년 선집 전사본 · 한국 사후 70년 보호기간 및 미국 pre-1931 기준 공개 도메인"
+  },
+  "difficulty": {
+    "level": 4,
+    "label": "고급",
+    "cefr": "C1",
+    "study_minutes": 40
+  },
+  "summary": "백스터는 마태복음 22:5의 “그들이 그것을 가볍게 여기고”라는 한 구절로 설교를 엽니다. 하나님이 아들을 보내시고 그리스도께서 죽으심으로 값없이 마련해 주신 구원이 충분한데도 사람들이 멸망하는 까닭은, 그 은혜를 가볍게 여기기 때문입니다. 죄에 사로잡혀 있으면서도 자유하다고 착각하는 마음, 죄의 기쁨 때문에 돌이키지 못하는 마음, 하나님의 말씀을 흘려듣는 태도를 하나씩 짚어 내고, 십자가의 피를 ‘넉넉한 고약’으로 마련해 두신 의사 그리스도를 청중 앞에 세웁니다. 영원한 실체를 놓아 버리고 그림자를 붙잡지 않는 것이 오늘의 숙제입니다.",
+  "verse": {
+    "reference": "Matthew 22:5",
+    "reference_ko": "마태복음 22:5",
+    "translation": "WEB",
+    "english": "But they made light of it, and went their ways, one to his own farm, another to his merchandise,",
+    "korean": "그러나 그들은 그것을 가볍게 여기고 저마다 제 갈 길로 갔습니다. 한 사람은 자기 농장으로, 또 한 사람은 자기 장사하러 갔습니다.",
+    "reflection": "오늘 하루, 내가 가장 가볍게 여기며 뒤로 미루는 일과 하나님이 나를 얼마나 귀하게 여기셨는지를 나란히 적어 보세요."
+  },
+  "key_sentences": [
+    {
+      "id": 1,
+      "english": "It is the case of most sinners to think themselves freest from those sins that they are most enslaved to; and one reason why we can not reform them is because we can not convince them of their guilt.",
+      "paraphrase": "Most sinners think they are most free from the very sins they are most enslaved to; and one reason we cannot reform them is that we cannot convince them of their guilt.",
+      "pronunciation": "잇 이즈 더 케이스 오브 모스트 시너즈 투 씽크 뎀셀브즈 프리스 프럼 도즈 신즈 댓 데이 아 모스트 인슬레이브드 투; 앤드 원 리즌 와이 위 캔 낫 리폼 뎀 이즈 비코즈 위 캔 낫 컨빈스 뎀 오브 데어 길트. (강세: CASE · MOST · SINners · themSELVES · FREEST · SINS · enSLAVED · ONE · REAson · WHY · CAN not · reFORM · beCAUSE · conVINCE · GUILT)",
+      "korean": "대부분의 죄인은 자기가 가장 사로잡혀 있는 죄일수록 오히려 거기서 가장 자유롭다고 생각합니다. 우리가 그들을 고쳐 주지 못하는 이유 하나는, 그들의 죄책을 납득시키지 못하기 때문입니다.",
+      "structure": "It is the case of most sinners(가주어·허사 구조) to think themselves freest from those sins(진주어 to부정사 + 목적어 + 보어) / that they are most enslaved to(관계절, sins 수식) ; and one reason(주어) why we can not reform them(관계절) is(동사) because we can not convince them of their guilt(보어절)",
+      "grammar": "`It is the case of A to ...`는 ‘A는 …하는 처지다’입니다. `think themselves freest from ...`는 `think + 목적어 + 형용사`의 5형식으로, `freest`는 `free`의 최상급입니다. `be enslaved to`는 ‘~에 사로잡히다·노예가 되다’, `convince A of B`는 ‘A에게 B를 납득시키다’입니다. `the reason ... is because ...`는 고전·구어적 구문으로, 현대 문어에서는 `the reason ... is that ...`을 더 권합니다.",
+      "context": "설교 본론의 출발점입니다. 죄는 죄인을 눈멀게 해서 자기가 죄에 사로잡혀 있으면서도 자유하다고 착각하게 만듭니다. 그래서 백스터는 먼저 듣는 이들이 자기 죄를 깨닫도록 질문을 던지기 시작합니다.",
+      "application_en": "The sin I excuse most easily may be the one that holds me most tightly.",
+      "application_ko": "제가 가장 쉽게 변명하는 죄가 실은 저를 가장 단단히 붙들고 있는 죄일 수 있습니다.",
+      "focus": "think + 목적어 + 최상급 / be enslaved to / convince A of B"
+    },
+    {
+      "id": 2,
+      "english": "It is one of the wonders of the world, that when God hath so loved the world as to send His Son, and Christ hath made a satisfaction by His death sufficient for them all, and offereth the benefits of it so freely to them, even without money or price, that yet the most of the world should perish; yea, the most of those that are thus called by His Word!",
+      "paraphrase": "It is one of the world's great wonders that, though God so loved the world that he sent his Son, and Christ made a satisfaction by his death sufficient for all, and offers its benefits so freely, even without money or price, yet most of the world should still perish—indeed, most of those who are called by his Word!",
+      "pronunciation": "잇 이즈 원 오브 더 원더즈 오브 더 월드, 댓 웬 갓 해쓰 소 러브드 더 월드 애즈 투 샌드 히즈 썬, 앤드 크라이스트 해쓰 메이드 어 새티스팩션 바이 히즈 데쓰 서피션트 포 뎀 올, 앤드 오퍼레쓰 더 베너핏츠 오브 잇 소 프리리 투 뎀, 이븐 위드아웃 머니 오어 프라이스, 댓 옛 더 모스트 오브 더 월드 슈드 페리시; 예, 더 모스트 오브 도즈 댓 아 더스 콜드 바이 히즈 워드! (강세: WONders · WORLD · LOVED · SON · sat·is·FACtion · DEATH · suf·FIcient · OFfer·eth · BENefits · FREELY · MONEY · PRICE · YET · MOST · PERish · YEA · CALLED · WORD)",
+      "korean": "세상에서 가장 놀라운 일 가운데 하나는, 하나님이 세상을 그토록 사랑하셔서 아들을 보내셨고, 그리스도께서 죽으심으로 모든 사람에게 충분한 속죄를 이루셨으며, 그 은혜를 돈도 값도 없이 그토록 값없이 베푸시는데도, 세상 대부분이 멸망한다는 것입니다. 그분의 말씀으로 부름받은 사람들 대부분이 그러하니 말입니다!",
+      "structure": "It is one of the wonders of the world(주절) that ...(진주어 명사절) / when God hath so loved the world as to send His Son(부사절: so ~ as to) / and Christ hath made a satisfaction ... sufficient for them all(병렬절) / and offereth the benefits of it so freely to them, even without money or price(병렬절 + 삽입구) / that yet the most of the world should perish(진주어절의 핵심) ; yea, the most of those that are thus called by His Word!(강조의 덧붙임)",
+      "grammar": "`one of the wonders` 뒤의 `that`절이 진주어입니다. `so + 형용사/부사 + as to`는 ‘너무 ~해서 …하다’, `hath`는 `has`, `offereth`는 `offers`(3인칭 -eth)입니다. `make a satisfaction by His death`는 ‘죽으심으로 속죄를 이루다’, `should perish`는 놀라움을 담은 `should`(‘멸망하게 되다’), `yea`는 ‘하물며·더욱이’라는 고어입니다.",
+      "context": "하나님이 아들을 보내시고 그리스도께서 십자가로 구원을 충분히, 값없이 마련해 두셨는데도 많은 사람이 멸망하는 것—백스터는 이것을 세상의 큰 수수께끼로 제시하고, 그 답을 바로 다음 문장에서 ‘가볍게 여김’으로 꼽습니다.",
+      "application_en": "Salvation is free, but it is not cheap; I should not mistake \"free\" for \"unimportant.\"",
+      "application_ko": "구원은 값없이 주어지지만 싸구려가 아닙니다. ‘공짜’를 ‘중요하지 않음’으로 착각하지 않아야 합니다.",
+      "focus": "one of the wonders that / so ... as to / should perish / yea"
+    },
+    {
+      "id": 3,
+      "english": "Why, here is the reason—when Christ hath done all this, men make light of it.",
+      "paraphrase": "Here is the reason: after everything Christ has done, people treat it as unimportant.",
+      "pronunciation": "와이, 히어 이즈 더 리즌—웬 크라이스트 해쓰 던 올 디스, 멘 메이크 라이트 오브 잇. (강세: HERE · REAson · CHRIST · DONE · ALL · MAKE LIGHT of · IT)",
+      "korean": "그 이유가 바로 여기 있습니다. 그리스도께서 이 모든 일을 하셨는데도, 사람들이 그것을 가볍게 여기는 것입니다.",
+      "structure": "Why(화자의 감탄·전환) / here is the reason(이유 제시) — when Christ hath done all this(시간 부사절) men make light of it(주절)",
+      "grammar": "`here is the reason`은 ‘이유는 이것이다’. `make light of A`는 ‘A를 가볍게 여기다·대수롭지 않게 여기다’로, 이 설교 전체를 관통하는 핵심 표현입니다. 대시(—) 뒤에서 그 이유를 바로 풀어 줍니다. `hath done`은 `has done`입니다.",
+      "context": "앞의 ‘세상의 놀라움’에 대한 답입니다. 그리스도께서 다 이루신 일을 사람들이 가볍게 여기는 것—이것이 백스터가 밝히는 멸망의 이유이자 설교의 주제 문장입니다.",
+      "application_en": "The question is not whether Christ has done enough, but whether I treat what he has done as important.",
+      "application_ko": "문제는 그리스도께서 충분히 하셨는지가 아니라, 제가 그분의 일을 얼마나 중요하게 여기는가입니다.",
+      "focus": "here is the reason / make light of"
+    },
+    {
+      "id": 4,
+      "english": "God hath showed that He is not unwilling; and Christ hath showed that He is not unwilling that men should be restored to God's favor and be saved; but men are actually unwilling themselves.",
+      "paraphrase": "God has shown that he is not unwilling, and Christ has shown that he is not unwilling that people be restored to God's favor and be saved; but people themselves are actually unwilling.",
+      "pronunciation": "갓 해쓰 쇼드 댓 히 이즈 낫 언윌링; 앤드 크라이스트 해쓰 쇼드 댓 히 이즈 낫 언윌링 댓 멘 슈드 비 리스토어드 투 갓즈 페이버 앤드 비 세이브드; 벗 멘 아 액추얼리 언윌링 뎀셀브즈. (강세: SHOWED · NOT · UNWILling · CHRIST · reSTORED · FAVOR · SAVED · ACTual·ly · themSELVES)",
+      "korean": "하나님은 내키지 않아 하시는 분이 아니심을 보이셨고, 그리스도께서도 사람이 하나님의 은총으로 회복되어 구원받기를 내키지 않아 하시는 분이 아니심을 보이셨습니다. 그러나 사람들 자신이 오히려 내키지 않아 합니다.",
+      "structure": "God hath showed(주절 1) that He is not unwilling(명사절) ; and Christ hath showed(병렬 주절) that He is not unwilling that men should be restored ... and be saved(이중 that절) ; but men are actually unwilling themselves(대조의 주절)",
+      "grammar": "`not unwilling`은 이중 부정으로 ‘꺼리지 않으시는’입니다. `be unwilling that S (should) V`는 ‘~하기를 내키지 않다’, `be restored to`는 ‘~로 회복되다’입니다. `actually ... themselves`는 ‘정작 사람 쪽이’라는 대조 강조이고, `hath showed`는 `has shown`입니다.",
+      "context": "구원이 미루어지는 이유가 하나님 편의 거절이 아니라 사람 편의 거절임을 보여 주는 문장입니다. 하나님이 먼저 찾아오셨고 그리스도가 길을 여셨는데, 사람이 초대를 가볍게 여긴다는 것입니다.",
+      "application_en": "If I feel distant from God, I can check whether the unwillingness is on his side or on mine.",
+      "application_ko": "하나님과 멀어졌다고 느껴질 때, 내키지 않는 쪽이 하나님인지 제 쪽인지 돌아볼 수 있습니다.",
+      "focus": "not unwilling / be unwilling that / be restored to"
+    },
+    {
+      "id": 5,
+      "english": "God takes not pleasure in the death of sinners, but rather that they return and live. But men take such pleasure in sin that they will die before they will return.",
+      "paraphrase": "God takes no pleasure in the death of sinners; he would rather they turn back and live. But people take such pleasure in sin that they would rather die than turn back.",
+      "pronunciation": "갓 테이크스 낫 플레저 인 더 데쓰 오브 시너즈, 벗 래더 댓 데이 리턴 앤드 리브. 벗 멘 테이크 서치 플레저 인 신 댓 데이 윌 다이 비포어 데이 윌 리턴. (강세: PLEA·sure · DEATH · SINners · RATHER · reTURN · LIVE · SUCH · SIN · DIE · beFORE)",
+      "korean": "하나님은 죄인이 죽는 것을 기뻐하시지 않습니다. 오히려 그들이 돌이켜 살기를 바라십니다. 그러나 사람들은 죄에서 그토록 기쁨을 찾기 때문에, 돌이키기보다 차라리 죽기를 택합니다.",
+      "structure": "God takes not pleasure in the death of sinners(주절 1) but rather (takes pleasure) that they return and live(병렬 목적) . But men take such pleasure in sin(주절 2) that they will die before they will return(such ~ that 결과절)",
+      "grammar": "`take pleasure in A`는 ‘A에서 기쁨을 얻다·A를 기뻐하다’, `not A but rather B`는 ‘A가 아니라 오히려 B’입니다. `such ... that ...`은 ‘너무 ~해서 …하다’이고, `before`는 접속사로 ‘~하기보다는’의 뜻입니다. `will die`는 의지의 미래입니다.",
+      "context": "에스겔 33:11(“내가 악인의 죽음을 기뻐하지 않고 돌이켜 살기를 원한다”)을 풀어 쓴 문장입니다. 하나님의 마음과 사람의 마음이 정반대로 엇갈리는 대조가 인상적입니다.",
+      "application_en": "What I keep running back to shows what I really love; God's heart toward me is that I turn and live.",
+      "application_ko": "제가 자꾸 돌아가는 곳이 제가 진짜 사랑하는 것을 보여 줍니다. 하나님의 마음은 제가 돌이켜 사는 것입니다.",
+      "focus": "take pleasure in / not A but rather B / such ... that"
+    },
+    {
+      "id": 6,
+      "english": "The Lord Jesus was content to be their physician, and hath provided them a sufficient plaster of His own blood: but if men make light of it, and will not apply it, what wonder if they perish after all?",
+      "paraphrase": "The Lord Jesus was willing to be their physician and prepared them a sufficient remedy in his own blood; but if people treat it lightly and refuse to apply it, is it any wonder they perish in the end?",
+      "pronunciation": "더 로드 지저스 워즈 컨텐트 투 비 데어 피지션, 앤드 해쓰 프로바이디드 뎀 어 서피션트 플래스터 오브 히즈 오운 블러드: 벗 이프 멘 메이크 라이트 오브 잇, 앤드 윌 낫 어플라이 잇, 왓 원더 이프 데이 페리시 애프터 올? (강세: LORD · JE·sus · conTENT · phySIcian · proVIDed · suf·FIcient · PLASter · BLOOD · MAKE LIGHT · APply · WONder · PERish · AFter all)",
+      "korean": "주 예수님은 기꺼이 그들의 의사가 되셔서, 당신의 피로 넉넉한 고약을 마련해 주셨습니다. 그러나 사람들이 그것을 가볍게 여기고 바르지 않는다면, 결국 멸망한들 이상할 것이 무엇입니까?",
+      "structure": "The Lord Jesus(주어) was content to be their physician(보어) and (was content to) have provided them a sufficient plaster of His own blood(병렬 서술, 4형식) : but if men make light of it, and will not apply it(조건절) what wonder if they perish after all?(수사 의문문)",
+      "grammar": "`be content to`는 ‘기꺼이 ~하다’, `provide A B`는 ‘A에게 B를 제공하다’(현대에는 주로 `provide A with B`)입니다. `plaster`는 ‘고약·첩약’, `apply`는 ‘(약을) 바르다·적용하다’, `what wonder if ...?`는 ‘…한다면 무엇이 이상하랴(당연하다)’, `after all`은 ‘결국·마침내’입니다.",
+      "context": "그리스도를 ‘의사’로, 십자가의 피를 ‘고약’으로 소개하는 비유입니다. 약이 충분한데도 환자가 가볍게 여겨 바르지 않으면 낫지 않습니다. 받아들이지 않는 것은 약의 부족이 아니라 환자의 문제라는 것입니다.",
+      "application_en": "Christ has prepared the remedy; the question is whether I will actually put it to use.",
+      "application_ko": "그리스도께서는 약을 마련해 두셨습니다. 이제 중요한 것은 제가 그것을 실제로 받아들이고 쓰는 일입니다.",
+      "focus": "be content to / provide A B / what wonder if / after all"
+    },
+    {
+      "id": 7,
+      "english": "Things that men highly value will be remembered; they will be matter of their freest and sweetest thoughts.",
+      "paraphrase": "The things people value highly are remembered; they naturally become the subject of their most free and pleasant thoughts.",
+      "pronunciation": "씽즈 댓 멘 하이리 밸류 윌 비 리멤버드; 데이 윌 비 매터 오브 데어 프리스트 앤드 스위티스트 쏘츠. (강세: THINGS · HIGHly · VALue · reMEMbered · MATter · FREEst · SWEETest · THOUGHTS)",
+      "korean": "사람들이 높이 여기는 것은 기억에 남습니다. 그것은 그들이 가장 자유롭고 달콤하게 떠올리는 생각의 주제가 됩니다.",
+      "structure": "Things(주어) that men highly value(관계절) will be remembered(수동태 동사) ; they(대명사 반복) will be matter of their freest and sweetest thoughts(보어)",
+      "grammar": "`things that ... value`는 ‘~가 소중히 여기는 것들’, `be matter of`는 ‘~의 소재가 되다’입니다. 최상급 `freest and sweetest`가 복수 `thoughts`를 꾸며 ‘가장 자유롭고 기쁜 생각’을 뜻합니다. `will`은 ‘~하기 마련이다’라는 습성의 미래입니다.",
+      "context": "‘사람들이 가치 있게 여기는 것은 생각에 자주 오르내린다’는 원리로, 그리스도와 구원을 가볍게 여기는 첫 번째 증거를 대는 대목입니다. 이어서 백스터는 ‘그리스도를 얼마나 드물고 냉담하게 생각하는가’를 묻습니다.",
+      "application_en": "What fills my free thoughts shows what I truly value.",
+      "application_ko": "제 머리가 자유로울 때 무심코 떠올리는 것이, 제가 진짜 소중히 여기는 것을 보여 줍니다.",
+      "focus": "things that / be matter of / 최상급 + 명사"
+    },
+    {
+      "id": 8,
+      "english": "Thou makest light of Him that made not light of thee who deserve it.",
+      "paraphrase": "You treat lightly the One who did not treat you lightly—even though you deserve it.",
+      "pronunciation": "다우 메이키스트 라이트 오브 힘 댓 메이드 낫 라이트 오브 디 후 디저브 잇. (강세: THOU · MAKest · LIGHT · HIM · MADE not · THEE · deSERVE)",
+      "korean": "당신은, 정히 가볍게 여김을 받을 만한데도 당신을 가볍게 여기지 않으신 그분을 도리어 가볍게 여기고 있습니다.",
+      "structure": "Thou(주어) makest light of(동사구) Him(목적어) that made not light of thee(관계절, Him 수식) who deserve it(관계절, thee 수식)",
+      "grammar": "`Thou`는 주격 2인칭 단수 고어, `makest`는 `make`, `thee`는 목적격입니다. 같은 `make light of`를 두 번 써서 ‘당신이 가볍게 여김’과 ‘그분이 가볍게 여기지 않으심’을 정면으로 대조합니다. `who deserve it`의 `who`는 `thee`를 받으며 ‘가볍게 여김받아 마땅한’이라는 뜻입니다. 사람을 받는 `that`은 현대 영어라면 `who`가 자연스럽습니다.",
+      "context": "설교 후반 ‘10가지 고려 사항’의 첫째입니다. 우리는 그리스도를 가볍게 여기지만, 그리스도는 우리를 가볍게 여기지 않으시고 오히려 십자가로 오셨다는 것입니다.",
+      "application_en": "When I am tempted to shrug at grace, I can remember who did not shrug at me.",
+      "application_ko": "은혜를 대수롭지 않게 여기고 싶어질 때, 저를 가볍게 여기지 않으신 분이 누구신지 떠올릴 수 있습니다.",
+      "focus": "thou / makest / thee / make light of의 대조"
+    },
+    {
+      "id": 9,
+      "english": "Shall the God of heaven speak and men make light of it? You would not slight the voice of an angel or a prince.",
+      "paraphrase": "Will the God of heaven speak, and people treat it lightly? You would not ignore the voice of an angel or a prince.",
+      "pronunciation": "섈 더 갓 오브 헤븐 스피크 앤드 멘 메이크 라이트 오브 잇? 유 우드 낫 슬라이트 더 보이스 오브 언 에인절 오어 어 프린스. (강세: SHALL · GOD · HEAVen · SPEAK · MAKE LIGHT · SLIGHT · VOICE · ANGEL · PRINCE)",
+      "korean": "하늘의 하나님이 말씀하시는데, 사람들이 그것을 가볍게 여기겠습니까? 여러분이라면 천사나 왕의 목소리는 가볍게 넘기지 않을 것입니다.",
+      "structure": "Shall the God of heaven speak and men make light of it?(의문문: Shall + 주어 + 동사, and 이하 병렬) / You would not slight the voice of an angel or a prince(부연 평서문)",
+      "grammar": "`Shall ...?`는 ‘~하리요?’라는 수사 의문문입니다. `make light of it`의 `it`은 하나님의 말씀입니다. `slight`는 동사로 ‘가볍게 여기다·무시하다’이며, `make light of`의 동의어로 쓰여 어휘를 반복·변주합니다. `would not`은 ‘~하지 않을 것이다’라는 일반인의 상식입니다.",
+      "context": "‘10가지 고려 사항’ 중 넷째—이 메시지를 보내신 분이 하나님이심을 묻는 대목입니다. 천사나 왕의 말도 소홀히 하지 않을 사람이 하늘 하나님의 말씀을 가볍게 여긴다는 모순을 지적합니다.",
+      "application_en": "If I would not ignore a king's message, how much more carefully should I listen to God's word?",
+      "application_ko": "왕의 말도 흘려듣지 않을 제가 하나님의 말씀은 얼마나 더 조심히 들어야 할까요.",
+      "focus": "Shall ...? / slight / make light of의 변주"
+    },
+    {
+      "id": 10,
+      "english": "Oh, that men knew what poor, deceiving shadow they grasp at while they let go the everlasting substance!",
+      "paraphrase": "If only people knew what a poor, deceptive shadow they are grabbing at while they let go of the everlasting reality!",
+      "pronunciation": "오, 댓 멘 뉴 왓 푸어, 디시빙 섀도우 데이 그래스프 앳 와일 데이 렛 고 더 에버래스팅 서브스턴스! (강세: OH · KNEW · POOR · deCEIving · SHADow · GRASP at · WHILE · let GO · everLASTing · SUBstance)",
+      "korean": "오, 사람들이 영원한 실체를 놓아 버리면서 얼마나 보잘것없고 속이는 그림자를 붙잡고 있는지 알았더라면!",
+      "structure": "Oh, that men knew(아쉬움의 가정법) what poor, deceiving shadow(간접의문절 목적어) they grasp at(관계사 생략) while they let go the everlasting substance(부사절: while)",
+      "grammar": "`Oh, that + 주어 + 과거동사!`는 ‘~였더라면!’ 하고 바라는 고전적 감탄 구문입니다. `grasp at`은 ‘~을 움켜쥐려 하다·붙잡으려 하다’, `deceiving`은 ‘속이는·미혹하는’이라는 현재분사형 형용사, `let go`는 ‘놓아 버리다’, `substance`는 그림자와 대조되는 ‘실체·본질’입니다.",
+      "context": "‘사람들이 그리스도보다 앞세우는 세상의 것들’을 묻는 대목의 탄식입니다. 세상의 영광과 쾌락은 잡으려 할수록 사라지는 그림자이고, 영원한 것은 놓아 버린 실체라는 것입니다.",
+      "application_en": "I can hold a shadow so tightly that my hands are full when the lasting thing passes by.",
+      "application_ko": "그림자를 꽉 쥐고 있으면, 변하지 않는 것이 지나갈 때 붙잡을 손이 없습니다.",
+      "focus": "Oh, that + 가정법 / grasp at / while / substance vs. shadow"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "make light of",
+      "pos": "구(동사구)",
+      "pronunciation": "메잌 라이트 오브 (강세: LIGHT)",
+      "meaning": "~을 가볍게 여기다, 대수롭지 않게 여기다",
+      "hint": "treat as unimportant; not take seriously",
+      "example_en": "The invitation was free, but they made light of it and went their own way.",
+      "example_ko": "초대는 값없이 주어졌지만, 그들은 그것을 가볍게 여기고 제 갈 길로 갔습니다."
+    },
+    {
+      "word": "enslave",
+      "pos": "동사",
+      "pronunciation": "인슬레이브 (강세: 슬레이브)",
+      "meaning": "노예로 만들다, 사로잡다",
+      "hint": "make someone a slave to something; hold captive",
+      "example_en": "A habit can enslave a person long before they notice it.",
+      "example_ko": "습관은 사람이 눈치채기도 전에 그를 사로잡을 수 있습니다."
+    },
+    {
+      "word": "convince",
+      "pos": "동사",
+      "pronunciation": "컨빈스 (강세: 빈)",
+      "meaning": "(~에게 …을) 납득시키다, 확신시키다",
+      "hint": "persuade someone to believe or admit something",
+      "example_en": "Her kindness convinced me that I was not alone.",
+      "example_ko": "그녀의 친절은 제가 혼자가 아니라는 것을 납득시켜 주었습니다."
+    },
+    {
+      "word": "satisfaction",
+      "pos": "명사",
+      "pronunciation": "새티스팩션 (강세: 팩)",
+      "meaning": "속죄(죄의 값을 치름), 만족",
+      "hint": "payment that settles a debt; in theology, Christ's payment for sin",
+      "example_en": "Christ made a satisfaction by his death sufficient for them all.",
+      "example_ko": "그리스도께서는 죽으심으로 모든 사람에게 충분한 속죄를 이루셨습니다."
+    },
+    {
+      "word": "unwilling",
+      "pos": "형용사",
+      "pronunciation": "언윌링 (강세: 윌)",
+      "meaning": "내키지 않는, 꺼리는",
+      "hint": "not wanting to do something; reluctant",
+      "example_en": "He was not unwilling to help; he simply needed to be asked.",
+      "example_ko": "그는 돕기를 꺼리지 않았습니다. 다만 부탁받을 필요가 있었을 뿐입니다."
+    },
+    {
+      "word": "perish",
+      "pos": "동사",
+      "pronunciation": "페리시 (강세: 페)",
+      "meaning": "멸망하다, 죽다",
+      "hint": "be destroyed; die; be lost",
+      "example_en": "The psalmist says the way of the wicked will perish.",
+      "example_ko": "시편 기자는 악인의 길은 멸망하리라고 말합니다."
+    },
+    {
+      "word": "physician",
+      "pos": "명사",
+      "pronunciation": "피지션 (강세: 피)",
+      "meaning": "의사, 내과 의사",
+      "hint": "a doctor who treats illness",
+      "example_en": "The Lord Jesus was content to be their physician.",
+      "example_ko": "주 예수님은 기꺼이 그들의 의사가 되셨습니다."
+    },
+    {
+      "word": "plaster",
+      "pos": "명사",
+      "pronunciation": "플래스터 (강세: 플래스)",
+      "meaning": "고약, 첩약, 치료제",
+      "hint": "a healing salve or patch applied to a wound",
+      "example_en": "He prepared a plaster of his own blood for their deepest wound.",
+      "example_ko": "그분은 그들의 가장 깊은 상처를 위해 당신의 피로 고약을 마련해 두셨습니다."
+    },
+    {
+      "word": "slight",
+      "pos": "동사",
+      "pronunciation": "슬라이트 (강세: 슬라이트)",
+      "meaning": "가볍게 여기다, 무시하다",
+      "hint": "treat as unimportant; belittle; neglect",
+      "example_en": "You would not slight the voice of an angel or a prince.",
+      "example_ko": "여러분이라면 천사나 왕의 목소리를 가볍게 넘기지 않을 것입니다."
+    },
+    {
+      "word": "substance",
+      "pos": "명사",
+      "pronunciation": "서브스턴스 (강세: 서브)",
+      "meaning": "실체, 본질",
+      "hint": "the real, lasting thing, as opposed to a shadow",
+      "example_en": "They let go the everlasting substance for a passing shadow.",
+      "example_ko": "그들은 지나가는 그림자를 위해 영원한 실체를 놓아 버렸습니다."
+    }
+  ],
+  "shadowing": {
+    "tip": "백스터의 글에는 hath·makest·thee 같은 17세기 표현이 남아 있습니다. `hath`는 `has`, `makest`는 `make`, `thee`는 `you`로 바꿔 보며 주절부터 읽으면 긴 문장도 쉽게 풀립니다. `make light of`가 나오는 곳마다 힘을 주어 읽어 보세요.",
+    "steps": [
+      "0.75x 속도로 원문을 들으며, `hath`·`thou`·`thee` 같은 고어는 현대형을 떠올리며 따라 읽습니다.",
+      "세미콜론(;)과 콜론(:)에서 호흡을 나누고, 주어와 동사를 먼저 찾아 밑줄을 칩니다.",
+      "`make light of`가 나오는 문장은 앞뒤 대조(하나님 vs 사람, 그림자 vs 실체)를 의식하며 3회 반복합니다.",
+      "10문장을 모두 체크하면 오늘의 DAY가 완료로 기록됩니다."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "“they made light of it” (마태복음 22:5)에서 'make light of'의 뜻으로 가장 가까운 것은?",
+      "options": [
+        "가볍게 여기다, 대수롭지 않게 여기다",
+        "밝은 빛으로 비추다",
+        "무거운 짐을 내려놓다",
+        "기쁨으로 받아들이다"
+      ],
+      "answer": 0,
+      "explanation": "`make light of`는 ‘~을 가볍게 여기다·대수롭지 않게 여기다’입니다. 초대받은 사람들이 잔치를 대수롭지 않게 여기고 제 갈 길로 갔다는 본문의 뜻입니다."
+    },
+    {
+      "question": "“God hath showed that He is not unwilling ... but men are actually unwilling themselves.”에서 백스터가 말하는 것은?",
+      "options": [
+        "하나님과 그리스도는 사람이 구원받기를 꺼리지 않으시지만, 사람 자신이 내키지 않아 한다.",
+        "하나님은 구원하기를 꺼리시지만 사람들이 간절히 원한다.",
+        "구원은 하나님과 사람이 모두 원하지 않아 이루어지지 않는다.",
+        "하나님도 그리스도도 사람을 가볍게 여기신다."
+      ],
+      "answer": 0,
+      "explanation": "`not unwilling`은 이중 부정으로 ‘꺼리지 않으시는’입니다. 하나님은 내키지 않아 하시는 분이 아니시고 그리스도도 그렇지만, 사람들이 초대를 가볍게 여긴다고 말합니다."
+    },
+    {
+      "question": "“what poor, deceiving shadow they grasp at while they let go the everlasting substance!”에서 '그림자(shadow)'와 '실체(substance)'가 가리키는 바로 가장 적절한 것은?",
+      "options": [
+        "그림자 = 잡으려 해도 사라지는 세상의 영광과 쾌락 / 실체 = 영원한 것(그리스도와 구원)",
+        "그림자 = 영원한 구원 / 실체 = 세상의 재물과 명예",
+        "그림자 = 하나님의 말씀 / 실체 = 사람의 지식",
+        "그림자 = 그리스도의 십자가 / 실체 = 세상의 왕국"
+      ],
+      "answer": 0,
+      "explanation": "백스터는 세상의 영광과 쾌락을 ‘보잘것없고 속이는 그림자’, 그리스도와 구원을 ‘영원한 실체’로 대조합니다. 사람들이 그림자를 붙잡느라 실체를 놓아 버린다는 탄식입니다."
+    }
+  ],
+  "closing": "오늘 하루, 내가 가장 가볍게 여기며 뒤로 미루는 일 한 가지와 하나님이 나를 얼마나 귀하게 여기셨는지 한 가지씩 적어 보세요. 그리고 그리스도께서 마련해 두신 약을 오늘 실제로 받아들이는 한 가지 행동을 정해 봅니다."
+}
