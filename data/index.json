@@ -6,8 +6,8 @@
     "description": "매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널",
     "short_description": "공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브",
     "start_date": "2026-12-26",
-    "featured_day": 5,
-    "updated": "2026-12-28",
+    "featured_day": 6,
+    "updated": "2026-12-29",
     "language": "ko",
     "license_note": "설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다."
   },
@@ -51,6 +51,14 @@
       "dates": "1615–1691",
       "tradition": "영국 청교도",
       "days": [5]
+    },
+    {
+      "id": "whitefield",
+      "name": "George Whitefield",
+      "name_ko": "조지 휫필드",
+      "dates": "1714–1770",
+      "tradition": "영국 성공회 · 복음주의 부흥운동",
+      "days": [6]
     }
   ],
   "difficulties": [
@@ -173,6 +181,29 @@
       "excerpt": "God takes not pleasure in the death of sinners, but rather that they return and live. But men take such pleasure in sin that they will die before they will return.",
       "excerpt_ko": "하나님은 죄인이 죽는 것을 기뻐하시지 않습니다. 오히려 그들이 돌이켜 살기를 바라십니다. 그러나 사람들은 죄에서 그토록 기쁨을 찾기 때문에, 돌이키기보다 차라리 죽기를 택합니다.",
       "file": "data/days/005.json"
+    },
+    {
+      "day": 6,
+      "id": "006",
+      "title": "거의 그리스도인, 온전한 그리스도인",
+      "subtitle": "The Almost Christian",
+      "preacher_id": "whitefield",
+      "preacher": "George Whitefield",
+      "preacher_ko": "조지 휫필드",
+      "dates": "1714–1770",
+      "tradition": "영국 성공회 · 복음주의 부흥운동",
+      "sermon_title": "The Almost Christian",
+      "scripture": "Acts 26:28",
+      "scripture_ko": "사도행전 26:28",
+      "scripture_translation": "WEB",
+      "preached_label": "1738년 간행 (런던 세인트 존 월핑 교회에서 설교)",
+      "difficulty": 4,
+      "difficulty_label": "고급 · C1",
+      "study_minutes": 40,
+      "tags": ["거의 그리스도인", "온전함", "경건"],
+      "excerpt": "It is true, such men are almost good; but almost to hit the mark, is really to miss it.",
+      "excerpt_ko": "그들이 ‘거의 선하다’는 것은 사실입니다. 그러나 과녁을 거의 맞힌 것은 정말로 빗나간 것입니다.",
+      "file": "data/days/006.json"
     }
   ]
 }
