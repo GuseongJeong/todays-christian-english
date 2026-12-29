@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "selection_note": "모든 인물은 사후 70년(한국 저작권 보호기간)이 지나 공개 도메인이 된 고전 설교자입니다. 아래 소개 문구는 이 사이트를 위해 새로 작성한 것이며, 원문 아카이브의 편집자 서문을 복사하지 않았습니다.",
   "preachers": [
     {
@@ -117,10 +117,10 @@
       "difficulty": 3,
       "difficulty_label": "중급–고급",
       "study_note": "핵심 신학 단어를 따로 정리해 두고 읽으면 긴 설교도 구조가 잡힙니다.",
-      "pd_basis": "저자 사망 1791년 · Sermons on Several Occasions (1771년대 간행) · 저자 사후 70년 보호기간 만료",
-      "source_url": "https://ccel.org/ccel/wesley/sermons.all.html",
-      "source_label": "CCEL — John Wesley, Sermons on Several Occasions (Public Domain)",
-      "featured_days": []
+      "pd_basis": "저자 사망 1791년 · 1738년 설교 · Sermons on Several Occasions(1872 Jackson 편집본) · 저자 사후 70년 보호기간 만료",
+      "source_url": "https://thesermonarchive.org/sermons/wesley/salvation-by-faith/",
+      "source_label": "The Sermon Archive — John Wesley, Salvation by Faith (Sermons on Several Occasions)",
+      "featured_days": [7]
     },
     {
       "id": "chrysostom",

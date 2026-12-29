@@ -6,8 +6,8 @@
     "description": "매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널",
     "short_description": "공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브",
     "start_date": "2026-12-26",
-    "featured_day": 6,
-    "updated": "2026-12-29",
+    "featured_day": 7,
+    "updated": "2026-12-30",
     "language": "ko",
     "license_note": "설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다."
   },
@@ -59,6 +59,14 @@
       "dates": "1714–1770",
       "tradition": "영국 성공회 · 복음주의 부흥운동",
       "days": [6]
+    },
+    {
+      "id": "wesley",
+      "name": "John Wesley",
+      "name_ko": "존 웨슬리",
+      "dates": "1703–1791",
+      "tradition": "영국 성공회 · 감리교 운동 창시",
+      "days": [7]
     }
   ],
   "difficulties": [
@@ -204,6 +212,29 @@
       "excerpt": "It is true, such men are almost good; but almost to hit the mark, is really to miss it.",
       "excerpt_ko": "그들이 ‘거의 선하다’는 것은 사실입니다. 그러나 과녁을 거의 맞힌 것은 정말로 빗나간 것입니다.",
       "file": "data/days/006.json"
+    },
+    {
+      "day": 7,
+      "id": "007",
+      "title": "은혜가 샘이요, 믿음이 조건이다",
+      "subtitle": "Salvation by Faith",
+      "preacher_id": "wesley",
+      "preacher": "John Wesley",
+      "preacher_ko": "존 웨슬리",
+      "dates": "1703–1791",
+      "tradition": "영국 성공회 · 감리교 운동 창시",
+      "sermon_title": "Salvation by Faith",
+      "scripture": "Ephesians 2:8",
+      "scripture_ko": "에베소서 2:8",
+      "scripture_translation": "WEB",
+      "preached_label": "1738년 6월 18일 (옥스퍼드 세인트 메리 교회, 대학 앞에서 설교)",
+      "difficulty": 3,
+      "difficulty_label": "중급–고급 · B2",
+      "study_minutes": 30,
+      "tags": ["은혜", "믿음", "구원"],
+      "excerpt": "Grace is the source, faith the condition, of salvation.",
+      "excerpt_ko": "은혜는 구원의 원천이고, 믿음은 구원의 조건입니다.",
+      "file": "data/days/007.json"
     }
   ]
 }

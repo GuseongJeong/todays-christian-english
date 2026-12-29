@@ -1,0 +1,319 @@
+{
+  "day": 7,
+  "id": "007",
+  "title": "은혜가 샘이요, 믿음이 조건이다",
+  "subtitle": "Salvation by Faith",
+  "preacher": {
+    "id": "wesley",
+    "name": "John Wesley",
+    "name_ko": "존 웨슬리",
+    "dates": "1703–1791",
+    "death_year": 1791,
+    "tradition": "영국 성공회 · 감리교 운동 창시",
+    "tradition_short": "영국 성공회",
+    "era": "18세기 복음주의 부흥운동"
+  },
+  "sermon": {
+    "title": "Salvation by Faith",
+    "title_ko": "믿음으로 얻는 구원",
+    "preached": "1738",
+    "preached_label": "1738년 6월 18일 (옥스퍼드 세인트 메리 교회, 대학 앞에서 설교)",
+    "venue": "Salvation by Faith (Sermon 1 · Sermons on Several Occasions)",
+    "published": "Sermons on Several Occasions (1872, Wesleyan Methodist Book Room, London · Works of John Wesley, ed. Thomas Jackson) · 교차 검증: Wikisource “Salvation by Faith” · The Works of the Rev. John Wesley, Vol. 1 (Bristol: William Pine, 1771), Sermon I — Project Gutenberg #59743",
+    "scripture": "Ephesians 2:8",
+    "scripture_ko": "에베소서 2:8",
+    "scripture_translation": "WEB",
+    "source_url": "https://thesermonarchive.org/sermons/wesley/salvation-by-faith/",
+    "source_label": "The Sermon Archive — Salvation by Faith (Sermons on Several Occasions, 1872)",
+    "source_detail": "존 웨슬리가 1738년 6월 18일 옥스퍼드의 세인트 메리 교회에서 대학 앞에서 설교한 Sermons on Several Occasions 제1설교입니다. 이 페이지의 원문은 The Sermon Archive가 전사한 Sermons on Several Occasions(1872년 런던, Wesleyan Methodist Book Room · Thomas Jackson 편집 Works of John Wesley, 공개 도메인) 본문이며, 같은 본문을 Wikisource의 “Salvation by Faith” 전사본과 기계 대조해 10/10 일치를 확인했습니다. 1771년 브리스틀 William Pine 판(Project Gutenberg #59743, Sermon I)과도 대조했으며, 이 판본에는 철자·표기 차이(comprize, Tho’, ‘as’ our wisdom)만 있었습니다. CCEL의 XML/HTML 마크업과 현대 서문은 사용하지 않았고, 현대어 요약·한국어 번역·해설은 새로 작성했습니다."
+  },
+  "public_domain": {
+    "badge": "100% Public Domain",
+    "author_died": 1791,
+    "basis": "저자 사망 1791년 · 원 설교 1738년 · Sermons on Several Occasions 1872년 Jackson 편집본 전사 · Wikisource·1771년 Works 판본 교차 검증 · 한국 사후 70년 보호기간 및 미국 pre-1931 기준 공개 도메인"
+  },
+  "difficulty": {
+    "level": 3,
+    "label": "중급–고급",
+    "cefr": "B2",
+    "study_minutes": 30
+  },
+  "summary": "웨슬리는 에베소서 2:8 “은혜로 말미암아 믿음을 통해 구원을 받았다”는 말씀으로 설교를 엽니다. 모든 복은 값없이 주시는 하나님의 은혜이며, 사람에게는 내세울 자격이 조금도 없습니다. 은혜는 구원의 원천이고, 믿음은 구원의 조건입니다. 웨슬리는 구원하는 믿음이 이교도의 믿음도, 악마의 머리속 동의도 아니라고 말합니다. 그것은 그리스도를 향한 전인격적 신뢰, 곧 그분의 피에 기대고 속죄물과 생명으로 붙드는 믿음입니다. 그리고 그 구원은 지금 이 땅에서 누리는 현재의 구원이며, 죄의 죄책에서, 두려움에서, 죄의 지배력에서 건지는 것입니다. 마지막으로 웨슬리는 구원이 죄를 조장한다는 반대 의견에 답하며, 이 교리가 죄에 눌린 사람에게 가장 큰 위로이며 약한 믿는 자가 강한 원수를 이기게 한다고 격려합니다.",
+  "verse": {
+    "reference": "Ephesians 2:8",
+    "reference_ko": "에베소서 2:8",
+    "translation": "WEB",
+    "english": "For by grace you have been saved through faith, and that not of yourselves; it is the gift of God,",
+    "korean": "은혜로 말미암아 믿음을 통해 여러분이 구원을 받았습니다. 이것은 여러분 자신에게서 난 것이 아니라 하나님의 선물입니다.",
+    "reflection": "오늘 하루, 내가 스스로 얻었다고 여기는 것 한 가지와 값없이 받은 은혜 한 가지를 나란히 적어 보세요."
+  },
+  "key_sentences": [
+    {
+      "id": 1,
+      "english": "For there is nothing we are, or have, or do, which can deserve the least thing at God's hand.",
+      "paraphrase": "For there is nothing about us—nothing we are, have, or do—that could earn even the smallest mercy from God.",
+      "pronunciation": "포어 데어 이즈 낫씽 위 아, 오어 해브, 오어 두, 위치 캔 디저브 더 리스트 씽 앳 갓즈 핸드. (강세: NOTHing · WE are · HAVE · DO · deSERVE · LEAST thing · GOD'S HAND)",
+      "korean": "우리가 무엇이든, 무엇을 가졌든, 무엇을 하든, 하나님께로부터 가장 작은 것 하나도 받아 마땅하지 않습니다.",
+      "structure": "For(접속사) / there is(동사) nothing(주어) (that) we are, or have, or do(관계절) / which can deserve the least thing(관계절 2) at God's hand(부사구)",
+      "grammar": "`there is nothing ...` 구문에서 `nothing`을 `we are, or have, or do`와 `which can deserve ...` 두 관계절이 이어서 꾸밉니다. `deserve`는 ‘받을 자격이 있다·~할 만하다’, `at God's hand`는 ‘하나님의 손에서·하나님께로부터’라는 뜻입니다. `the least thing`은 ‘가장 작은 것’으로 최소한도까지 낮춰 강조하는 표현입니다.",
+      "context": "설교 첫 문단에서 웨슬리는 모든 복이 하나님의 값없이 주시는 은혜라고 선언하고, 사람에게는 하나님 앞에 내세울 자격이 조금도 없다는 점을 강조합니다.",
+      "application_en": "Everything good I have is a gift I did not earn; gratitude starts here.",
+      "application_ko": "제게 있는 좋은 것은 하나도 제가 벌어서 얻은 것이 아닙니다. 감사는 이 사실에서 시작됩니다.",
+      "focus": "there is nothing + 관계절 / deserve / at God's hand / the least thing"
+    },
+    {
+      "id": 2,
+      "english": "Grace is the source, faith the condition, of salvation.",
+      "paraphrase": "Grace is where salvation comes from, and faith is the condition on which we receive it.",
+      "pronunciation": "그레이스 이즈 더 소어스, 페이쓰 더 컨디션, 오브 셀베이션. (강세: GRACE · SOURCE · FAITH · conDI·tion · salVAtion)",
+      "korean": "은혜는 구원의 원천이고, 믿음은 구원의 조건입니다.",
+      "structure": "Grace(주어 1) is(동사 1) the source(보어 1), faith(주어 2) (is) the condition(보어 2), of salvation(전치사구: 둘 다 꾸밈)",
+      "grammar": "두 번째 절에서 동사 `is`가 생략된 병렬 타원 구문입니다(`faith [is] the condition`). `the source of salvation`은 ‘구원의 원천’, `the condition of salvation`은 ‘구원의 조건’입니다. `source`와 `condition`을 쉼표로 대구시켜 균형을 만듭니다.",
+      "context": "웨슬리는 에베소서 2:8 ‘은혜로 말미암아 믿음을 통해’를 이 한 문장으로 요약합니다. 은혜가 근원이므로 자랑할 것이 없고, 믿음이 조건이므로 믿음으로 받는다는 것입니다. 설교 제1부 ‘어떤 믿음인가’, 제2부 ‘어떤 구원인가’로 이어지는 안내 역할을 합니다.",
+      "application_en": "My part is not to earn salvation but to trust the grace that is already its source.",
+      "application_ko": "제 몫은 구원을 벌어들이는 것이 아니라, 이미 그 원천인 은혜를 믿는 것입니다.",
+      "focus": "병렬 타원 구문 / the source of / the condition of"
+    },
+    {
+      "id": 3,
+      "english": "What faith is it then through which we are saved? It may be answered, first, in general, it is a faith in Christ: Christ, and God through Christ, are the proper objects of it.",
+      "paraphrase": "So what is the faith through which we are saved? Here is a first, general answer: it is faith in Christ; Christ himself, and God through Christ, are what this faith truly rests on.",
+      "pronunciation": "왓 페이쓰 이즈 잇 덴 쓰루 위치 위 아 세이브드? 잇 메이 비 앤서드, 퍼스트, 인 제너럴, 잇 이즈 어 페이쓰 인 크라이스트: 크라이스트, 앤드 갓 쓰루 크라이스트, 아 더 프라퍼 어브젝츠 오브 잇. (강세: FAITH · THROUGH which · SAVED · ANswered · FIRST · in GENeral · CHRIST · GOD through CHRIST · PROP·er OB·jects)",
+      "korean": "그렇다면 우리를 구원하는 그 믿음은 어떤 믿음입니까? 먼저 일반적으로 답하자면, 그것은 그리스도를 향한 믿음입니다. 그리스도, 그리고 그리스도를 통해 계시는 하나님이 그 믿음이 향하는 참된 대상입니다.",
+      "structure": "What faith(보어) is(동사) it(주어) through which we are saved(전치사+관계대명사절)? / It(주어) may be answered(수동태 동사), first, in general, / it is a faith in Christ(보어) : Christ, and God through Christ(병렬 주어), are(동사) the proper objects of it(보어)",
+      "grammar": "`through which we are saved`는 전치사 `through`가 관계대명사 `which` 앞에 나온 관계절입니다. `It may be answered`는 ‘이렇게 답할 수 있습니다’라는 수동 표현이고, `the proper objects of it`에서 `object`는 ‘목적어’가 아니라 ‘대상’입니다. `in general`은 ‘대체로·일반적으로’입니다.",
+      "context": "설교 제1부 ‘우리를 구원하는 믿음은 어떤 믿음인가’의 첫머리입니다. 웨슬리는 답을 세 단계로 좁혀 갑니다. 이교도의 믿음도, 악마의 믿음도, 그리스도가 땅에 계실 때 사도들의 믿음도 아니고, 바로 그리스도를 향한 살아 있는 믿음이라는 것입니다.",
+      "application_en": "Faith is not just a topic I agree with; it has a face—Christ himself.",
+      "application_ko": "믿음은 제가 머리로 동의하는 주제가 아니라, 그리스도라는 인격을 향하는 것입니다.",
+      "focus": "전치사+관계대명사 through which / it may be answered / object = 대상"
+    },
+    {
+      "id": 4,
+      "english": "And from the faith of a devil it is fully distinguished by this: it is not barely a speculative, rational thing, a cold, lifeless assent, a train of ideas in the head; but also a disposition of the heart.",
+      "paraphrase": "And this is what completely separates saving faith from the faith of a devil: it is not merely a speculative, rational thing—a cold, lifeless agreement or a string of ideas in the head—but also a disposition of the heart.",
+      "pronunciation": "앤드 프롬 더 페이쓰 오브 어 데빌 잇 이즈 풀리 디스팅귀시드 바이 디스: 잇 이즈 낫 베얼리 어 스페큘러티브, 래셔널 씽, 어 콜드, 라이플리스 어센트, 어 트레인 오브 아이디어즈 인 더 헤드; 벗 올소 어 디스포지션 오브 더 하트. (강세: DEVil · FULLy disTINguished · NOT BARELY · specuLA·tive · RA·tional · COLD · LIFEless asSENT · TRAIN of iDEas · HEAD · dispoSI·tion · HEART)",
+      "korean": "그리고 이 점에서 구원하는 믿음은 악마의 믿음과 완전히 갈립니다. 그것은 머리로 따져 보는 이성적 판단, 곧 머릿속의 차갑고 생기 없는 동의나 생각의 나열에 그치는 것이 아니라, 마음의 기울기이기도 합니다.",
+      "structure": "And from the faith of a devil(전치사구) it(주어) is fully distinguished(동사) by this(전치사구) : it is not barely(부정+부사) a speculative, rational thing, a cold, lifeless assent, a train of ideas in the head(보어 병렬) ; but also a disposition of the heart(보어).",
+      "grammar": "`not barely A, but also B`는 ‘단지 A가 아니라 B이기도 하다’입니다. `barely`는 ‘겨우·단지’, `a train of ideas`는 ‘생각의 나열·연속’, `assent`는 ‘동의·승낙’, `disposition`은 ‘기울어진 마음·성향’입니다. `be distinguished from A by B`는 ‘B 때문에 A와 구별되다’입니다.",
+      "context": "웨슬리는 악마도 하나님과 예수님이 누구신지 지식으로는 믿는다고 말합니다. 그러나 그 믿음은 머리속 동의에 그치며, 구원하는 믿음은 마음의 기울기까지 움직인다는 것이 차이입니다.",
+      "application_en": "Do I only agree with the gospel in my head, or has my heart actually leaned toward Christ?",
+      "application_ko": "저는 복음에 머리로만 동의하고 있나요, 아니면 마음이 실제로 그리스도 쪽으로 기울어 있나요?",
+      "focus": "not barely A but also B / a train of ideas / assent / disposition / distinguished from ... by"
+    },
+    {
+      "id": 5,
+      "english": "Christian faith is then, not only an assent to the whole gospel of Christ, but also a full reliance on the blood of Christ; a trust in the merits of his life, death, and resurrection; a recumbency upon him as our atonement and our life, as given for us, and living in us; and, in consequence hereof, a closing with him, and cleaving to him, as our “wisdom, righteousness, sanctification, and redemption,” or, in one word, our salvation.",
+      "paraphrase": "So Christian faith is not only agreeing with the whole gospel of Christ, but also fully relying on the blood of Christ; trusting in the merits of his life, death, and resurrection; leaning upon him as our atonement and our life—given for us and living in us; and, as a result, embracing him and holding fast to him as our “wisdom, righteousness, sanctification, and redemption,” or, in a word, our salvation.",
+      "pronunciation": "크리스천 페이쓰 이즈 덴, 낫 온리 언 어센트 투 더 홀 가스펄 오브 크라이스트, 벗 올소 어 풀 릴라이언스 온 더 블러드 오브 크라이스트; 어 트러스트 인 더 메리츠 오브 히즈 라이프, 데쓰, 앤드 레저렉션; 어 리컴펀시 어폰 힘 애즈 아워 어토먼트 앤드 아워 라이프, 애즈 기븐 포어 어스, 앤드 리빙 인 어스; 앤드, 인 컨시퀀스 히어오브, 어 클로징 위드 힘, 앤드 클리빙 투 힘, 애즈 아워 “위즈덤, 라이터스니스, 생티피케이션, 앤드 리뎀션,” 오어, 인 원 워드, 아워 셀베이션. (강세: not ONly · asSENT · WHOLE GOSpel · full reLIance · BLOOD of CHRIST · TRUST · MERits · life, DEATH, resurRECTION · reCUMbency · aTONEMENT · LIFE · GIVen for US · LIVing in US · conSEQuence · CLOSing · CLEAVing · WISdom · REDEMPtion · ONE WORD · salVAtion)",
+      "korean": "그러므로 그리스도인의 믿음은 그리스도의 온전한 복음에 동의하는 것만이 아니라, 그리스도의 피에 온전히 기대는 것입니다. 그분의 삶과 죽음과 부활의 공로를 신뢰하고, 우리를 위해 주어지시고 우리 안에 사시는 속죄물이요 우리의 생명이신 그분께 기대며, 그 결과 그분을 우리의 ‘지혜와 의로움과 거룩함과 구원’으로 받아들여 굳게 붙드는 것, 한마디로 우리의 구원인 것입니다.",
+      "structure": "Christian faith(주어) is(동사) then, not only an assent to the whole gospel of Christ(보어 1), but also a full reliance on the blood of Christ(보어 2); a trust in the merits of his life, death, and resurrection(보어 2 동격); a recumbency upon him as our atonement and our life, as given for us, and living in us(보어 3); and, in consequence hereof, a closing with him, and cleaving to him, as ...(보어 4) — or, in one word, our salvation(요약).",
+      "grammar": "`not only A, but also B` 대구가 세미콜론으로 이어지며 같은 보어(`a ...`)를 계속 나열합니다. `reliance on`(의지), `recumbency upon`(몸을 기댐), `closing with`(받아들여 하나 됨), `cleaving to`(굳게 붙음)는 모두 믿음을 ‘기댐·연합’으로 묘사하는 표현입니다. `in consequence hereof`는 ‘그 결과로’입니다.",
+      "context": "설교 제1부에서 웨슬리가 ‘구원하는 믿음’을 정의하는 핵심 문단입니다. 믿음을 머리속 동의(assent)로만 축소하지 않고, 그리스도를 전인격으로 신뢰하고 기대는 것(recumbency)으로 설명합니다. ‘지혜, 의로움, 거룩함, 구원’은 바울이 고린도전서 1:30에서 그리스도를 가리키는 표현입니다.",
+      "application_en": "Faith leans my whole weight on Christ, not just my opinions about him.",
+      "application_ko": "믿음은 그리스도에 대한 제 생각에만 머무는 것이 아니라, 그분께 제 온 무게를 기대는 일입니다.",
+      "focus": "not only A but also B / reliance on / recumbency upon / cleaving to / in consequence hereof"
+    },
+    {
+      "id": 6,
+      "english": "And, First, whatsoever else it imply, it is a present salvation. It is something attainable, yea, actually attained, on earth, by those who are partakers of this faith.",
+      "paraphrase": "And first, whatever else salvation may involve, it is a present salvation. It is something attainable—indeed, actually attained—on earth by those who share this faith.",
+      "pronunciation": "앤드, 퍼스트, 왓소에버 엘스 잇 임플라이, 잇 이즈 어 프레즌트 셀베이션. 잇 이즈 썸씽 어테이너블, 예, 액추얼리 어테인드, 온 어쓰, 바이 도즈 후 아 파테이커즈 오브 디스 페이쓰. (강세: FIRST · whatSOever · imPLY · PREsent salVAtion · atTAINable · YEA · ACtually atTAINED · EARTH · parTAKers · FAITH)",
+      "korean": "첫째, 구원이 그 밖에 무엇을 뜻하든, 그것은 지금 누리는 구원입니다. 이 믿음을 나누어 받은 사람들이 이 땅에서 이미 누릴 수 있고, 실제로 누리는 것입니다.",
+      "structure": "And, First(전환·순서) / whatsoever else it imply(양보 부사절), it(주어) is(동사) a present salvation(보어). / It(주어) is(동사) something attainable(보어), yea, actually attained(강조), on earth(부사구), by those who are partakers of this faith(행위자+관계절)",
+      "grammar": "`whatsoever else it imply`는 ‘그 밖에 무엇을 뜻하든’이라는 양보절로, 고어적 가정법 현재(`imply`=implies)가 쓰였습니다. `attainable`(얻을 수 있는)과 `actually attained`(실제로 이미 얻은)를 나란히 두어 ‘가능성’이 아니라 ‘현재의 실제’임을 강조합니다. `yea`는 고어적 ‘과연·참으로’, `partakers of`는 ‘~을 나누어 받은 자들’입니다.",
+      "context": "설교 제2부 ‘우리를 구원하는 그 구원은 어떤 구원인가’의 첫 번째 논점입니다. 웨슬리는 구원이 죽음 이후의 일만이 아니라, 지금 이 땅에서 시작되는 현재의 구원이라고 말합니다.",
+      "application_en": "Salvation is not only a future hope; it is meant to be real in my life today.",
+      "application_ko": "구원은 먼 미래의 소망만이 아니라, 오늘 제 삶에서 실제로 누리는 것이어야 합니다.",
+      "focus": "whatsoever else + 가정법 / attainable vs. attained / yea / partakers of"
+    },
+    {
+      "id": 7,
+      "english": "Ye are saved (to comprise all in one word) from sin. This is the salvation which is through faith.",
+      "paraphrase": "You are saved—to sum it all up in one word—from sin. This is the salvation that comes through faith.",
+      "pronunciation": "이 아 세이브드 (투 컴프라이즈 올 인 원 워드) 프롬 씬. 디스 이즈 더 셀베이션 위치 이즈 쓰루 페이쓰. (강세: SAVED · comPRISE all in ONE WORD · FROM SIN · THIS · salVAtion · THROUGH FAITH)",
+      "korean": "한마디로 요약하자면, 여러분은 죄에서 구원을 받았습니다. 이것이 믿음으로 얻는 구원입니다.",
+      "structure": "Ye(주어) are saved(수동태 동사) (to comprise all in one word)(삽입 부정사구) from sin(전치사구). / This(주어) is(동사) the salvation(보어) which is through faith(관계절).",
+      "grammar": "`Ye`는 `you`의 고어형 주격입니다. `to comprise all in one word`는 ‘한마디로 모두 담자면’이라는 삽입 표현으로, `comprise`는 ‘포함하다·요약하다’입니다. `be saved from sin`은 ‘죄에서 구원받다’이고, 관계절 `which is through faith`가 `the salvation`을 꾸밉니다.",
+      "context": "웨슬리는 ‘구원’을 한마디로 ‘죄에서 구원받음’이라고 정의합니다. 이어서 죄의 죄책(guilt)과 죄의 지배력(power) 모두에서 구원받는다는 두 갈래로 설명을 풀어 갑니다.",
+      "application_en": "When I say ‘salvation,’ do I mean being saved from my sin—not just from its penalty?",
+      "application_ko": "‘구원’이라고 말할 때 저는 죄의 형벌만이 아니라 죄 자체에서 건짐 받는 것을 뜻하고 있나요?",
+      "focus": "Ye = you / to comprise all in one word / be saved from / which is through faith"
+    },
+    {
+      "id": 8,
+      "english": "And being saved from guilt, they are saved from fear.",
+      "paraphrase": "And once they are saved from guilt, they are also saved from fear.",
+      "pronunciation": "앤드 비잉 세이브드 프롬 길트, 데이 아 세이브드 프롬 피어. (강세: BEING SAVED · GUILT · SAVED · FEAR)",
+      "korean": "그리고 죄책에서 구원받은 사람은 두려움에서도 구원받습니다.",
+      "structure": "And(접속사) being saved from guilt(분사구: 시간·이유), they(주어) are saved(수동태 동사) from fear(전치사구).",
+      "grammar": "`being saved`는 분사구문으로 ‘~에서 구원받고 나서·구원받았기 때문에’라는 뜻입니다. `guilt`는 ‘죄책(죄에 대한 책임과 형벌)’이고 `be saved from fear`는 ‘두려움에서 벗어나다’입니다. 같은 `are saved`를 반복해 앞뒤를 짝지어 줍니다.",
+      "context": "웨슬리는 죄책에서 구원받은 사람이 이제 형벌의 두려움, 곧 종의 두려움에서 벗어나 하나님을 엄한 주인이 아니라 자상한 아버지로 바라보게 된다고 말합니다. 이어서 사도 바울의 로마서 말씀(양자의 영, 아바 아버지)을 인용합니다.",
+      "application_en": "If God has truly forgiven me, what am I still afraid of?",
+      "application_ko": "하나님이 저를 진심으로 용서하셨다면, 저는 아직 무엇을 두려워하고 있을까요?",
+      "focus": "분사구문 being saved / guilt / be saved from fear"
+    },
+    {
+      "id": 9,
+      "english": "Again: through this faith they are saved from the power of sin, as well as from the guilt of it.",
+      "paraphrase": "Again: through this faith they are saved not only from the guilt of sin but also from its power.",
+      "pronunciation": "어게인: 쓰루 디스 페이쓰 데이 아 세이브드 프롬 더 파워 오브 씬, 애즈 웰 애즈 프롬 더 길트 오브 잇. (강세: aGAIN · THROUGH this FAITH · SAVED · POWER of SIN · as WELL as · GUILT)",
+      "korean": "다시 말하지만, 이 믿음을 통해 그들은 죄의 죄책에서만이 아니라 죄의 지배력에서도 구원을 받습니다.",
+      "structure": "Again(전환) / through this faith(부사구) they(주어) are saved(동사) from the power of sin(전치사구), as well as from the guilt of it(추가 전치사구).",
+      "grammar": "`as well as B`는 ‘B뿐만 아니라’로, 앞에 온 `from the power of sin`을 강조하며 `from the guilt of it`를 덧붙입니다. `the power of sin`은 ‘죄의 지배력·세력’, `the guilt of it`은 ‘죄의 죄책’입니다. `it`은 `sin`을 가리킵니다.",
+      "context": "설교 제2부에서 웨슬리는 구원이 죄책(guilt)뿐 아니라 죄의 지배력(power)에서도 건지는 일이라고 말합니다. 이어서 ‘하나님에게서 난 자는 죄를 짓지 않는다’는 요한일서 말씀을 풀어 습관적 죄, 고의적 죄, 죄의 욕망, 연약함으로 인한 실수를 구분합니다.",
+      "application_en": "Faith is meant to free me not only from yesterday's guilt but from sin's grip today.",
+      "application_ko": "믿음은 어제의 죄책만이 아니라 오늘 저를 붙잡고 있는 죄의 힘에서도 저를 자유롭게 합니다.",
+      "focus": "as well as / the power of sin vs. the guilt of sin / through this faith"
+    },
+    {
+      "id": 10,
+      "english": "Though thou art helpless and weak as an infant of days, the strong man shall not be able to stand before thee.",
+      "paraphrase": "Even though you are as helpless and weak as a newborn baby, the strong man will not be able to stand against you.",
+      "pronunciation": "도우 아트 헬프리스 앤드 윅 애즈 언 인펀트 오브 데이즈, 더 스트롱 맨 섈 낫 비 에이블 투 스탠드 비포어 디. (강세: THOU art · HELPless · WEAK · INfant of DAYS · STRONG man · NOT be ABLE · STAND beFORE thee)",
+      "korean": "그대가 갓난아기처럼 무력하고 약할지라도, 그 강한 자가 그대 앞에 서지 못할 것입니다.",
+      "structure": "Though thou art helpless and weak as an infant of days(양보 부사절), the strong man(주어) shall not be able to stand(동사) before thee(전치사구).",
+      "grammar": "`thou art`는 `you are`의 고어형이고, `thee`는 `you`의 목적격입니다. `as an infant of days`는 ‘갓난아기처럼’이라는 비유이고, `shall not be able to`는 ‘~할 수 없을 것이다’입니다. `the strong man`은 웨슬리가 ‘강한 자’로 부르는 원수를 가리키며, 어린아이 같은 믿는 자와 대조됩니다.",
+      "context": "설교의 마지막 권면입니다. 웨슬리는 루터가 ‘손에 갈대를 든 어린아이’에게 무장한 강한 자가 무너진 이야기를 소개하며, 믿는 자가 아무리 약해 보여도 하나님의 능력으로 승리할 것이라고 격려합니다. 곧 이어 ‘우리 주 예수 그리스도로 말미암아 우리에게 승리를 주시는 하나님께 감사하노니’라는 찬양(고린도전서 15:57)으로 설교를 맺습니다.",
+      "application_en": "My weakness is not a barrier to God's victory; it is where his strength is shown.",
+      "application_ko": "제 약함은 하나님의 승리를 막는 장애물이 아니라, 오히려 그분의 능력이 드러나는 자리입니다.",
+      "focus": "though + 고어 현재 / thou art · thee / be able to / stand before"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "grace",
+      "pos": "명사",
+      "pronunciation": "그레이스 (강세: 그레이스)",
+      "meaning": "은혜, 값없이 베푸시는 하나님의 호의",
+      "hint": "free, undeserved favor that God gives",
+      "example_en": "Grace is the source of salvation.",
+      "example_ko": "은혜는 구원의 원천입니다."
+    },
+    {
+      "word": "deserve",
+      "pos": "동사",
+      "pronunciation": "디저브 (강세: 저브)",
+      "meaning": "받을 자격이 있다, ~할 만하다",
+      "hint": "to be worthy of something because of what you are or do",
+      "example_en": "There is nothing we have which can deserve the least thing at God's hand.",
+      "example_ko": "우리가 가진 것 가운데 하나님께 가장 작은 것 하나라도 받아 마땅하게 하는 것은 없습니다."
+    },
+    {
+      "word": "source",
+      "pos": "명사",
+      "pronunciation": "소어스 (강세: 소어스)",
+      "meaning": "원천, 샘, 근원",
+      "hint": "the place or point from which something comes",
+      "example_en": "Grace is the source, faith the condition, of salvation.",
+      "example_ko": "은혜는 구원의 원천이고, 믿음은 구원의 조건입니다."
+    },
+    {
+      "word": "assent",
+      "pos": "명사",
+      "pronunciation": "어센트 (강세: 센트)",
+      "meaning": "동의, 찬동 (머리로 하는 승낙)",
+      "hint": "agreement with an idea or statement",
+      "example_en": "Faith is not a cold, lifeless assent of the head.",
+      "example_ko": "믿음은 머리로 하는 차갑고 생기 없는 동의가 아닙니다."
+    },
+    {
+      "word": "disposition",
+      "pos": "명사",
+      "pronunciation": "디스포지션 (강세: 지)",
+      "meaning": "마음의 기울기, 성향, 기질",
+      "hint": "a settled tendency or inclination of the heart",
+      "example_en": "Saving faith is also a disposition of the heart.",
+      "example_ko": "구원하는 믿음은 마음의 기울기이기도 합니다."
+    },
+    {
+      "word": "reliance",
+      "pos": "명사",
+      "pronunciation": "릴라이언스 (강세: 라이)",
+      "meaning": "의지, 신뢰, 기댐",
+      "hint": "the act of depending on someone or something",
+      "example_en": "Christian faith is a full reliance on the blood of Christ.",
+      "example_ko": "그리스도인의 믿음은 그리스도의 피에 온전히 기대는 것입니다."
+    },
+    {
+      "word": "recumbency",
+      "pos": "명사",
+      "pronunciation": "리컴펀시 (강세: 컴)",
+      "meaning": "(몸을) 기댐, 의뢰, 의지",
+      "hint": "leaning back and resting one's whole weight on something",
+      "example_en": "His faith is a recumbency upon Christ as his atonement and his life.",
+      "example_ko": "그의 믿음은 속죄물이요 생명이신 그리스도께 기대는 것입니다."
+    },
+    {
+      "word": "atonement",
+      "pos": "명사",
+      "pronunciation": "어토먼트 (강세: 토)",
+      "meaning": "속죄, 속죄물, 화해의 대가",
+      "hint": "what makes peace between God and sinful people",
+      "example_en": "Christ is our atonement and our life.",
+      "example_ko": "그리스도는 우리의 속죄물이요 우리의 생명입니다."
+    },
+    {
+      "word": "attainable",
+      "pos": "형용사",
+      "pronunciation": "어테이너블 (강세: 테이)",
+      "meaning": "얻을 수 있는, 이룰 수 있는",
+      "hint": "able to be reached or achieved",
+      "example_en": "Salvation is something attainable on earth.",
+      "example_ko": "구원은 이 땅에서 얻을 수 있는 것입니다."
+    },
+    {
+      "word": "guilt",
+      "pos": "명사",
+      "pronunciation": "길트 (강세: 길트)",
+      "meaning": "죄책, 죄에 대한 책임과 형벌",
+      "hint": "the state of having done wrong; liability for sin",
+      "example_en": "And being saved from guilt, they are saved from fear.",
+      "example_ko": "죄책에서 구원받은 사람은 두려움에서도 구원받습니다."
+    }
+  ],
+  "shadowing": {
+    "tip": "웨슬리의 문장에는 세미콜론(;)으로 이어지는 긴 나열과 함께 `ye`·`thou art`·`thee` 같은 고어형, `whatsoever else it imply` 같은 가정법이 남아 있습니다. `ye`는 `you`, `thou art`는 `you are`, `thee`는 `you`로 바꿔 읽고, 세미콜론과 콜론에서 호흡을 나누면 문장이 잘 풀립니다. `not only ... but also ...`, `source / condition`, `guilt / fear / power`처럼 짝을 이루는 말에 강세를 두어 읽어 보세요.",
+    "steps": [
+      "0.75x 속도로 원문을 들으며, `ye`·`thou art`·`thee`·`imply` 같은 고어 표현은 현대형(you / you are / you / implies)을 떠올리며 따라 읽습니다.",
+      "세미콜론(;)과 콜론(:)에서 호흡을 나누고, `not only ... but also ...` 짝을 찾아 표시합니다.",
+      "`Grace is the source, faith the condition, of salvation.`처럼 쉼표로 대구를 이루는 문장은 두 박자로 끊어 3회 반복합니다.",
+      "10문장을 모두 체크하면 오늘의 DAY가 완료로 기록됩니다."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "“Grace is the source, faith the condition, of salvation.”의 뜻으로 가장 적절한 것은?",
+      "options": [
+        "구원의 원천은 은혜이고, 믿음은 그 구원의 조건이다.",
+        "구원은 은혜와 믿음을 내가 쌓아 올린 공로의 대가이다.",
+        "은혜는 조건이고, 믿음은 원천이다.",
+        "믿음만 있으면 은혜는 필요 없다."
+      ],
+      "answer": 0,
+      "explanation": "`the source`(원천)가 은혜에게, `the condition`(조건)이 믿음에게 각각 짝지어지는 병렬 구문입니다. 구원은 은혜에서 나오고, 믿음으로 받는다는 뜻입니다."
+    },
+    {
+      "question": "“it is not barely a speculative, rational thing, a cold, lifeless assent, a train of ideas in the head; but also a disposition of the heart.”에서 웨슬리가 말하는 구원하는 믿음의 특징으로 가장 가까운 것은?",
+      "options": [
+        "머리로 동의하는 것에 그치지 않고 마음의 기울기까지 포함한다.",
+        "이성으로 따져 보는 판단이므로 감정은 배제해야 한다.",
+        "악마도 가지고 있는 믿음이므로 누구에게나 구원을 준다.",
+        "머릿속 생각의 나열을 정리하는 훈련이다."
+      ],
+      "answer": 0,
+      "explanation": "`not barely A, but also B`는 ‘단지 A가 아니라 B이기도 하다’입니다. 웨슬리는 믿음이 차갑고 생기 없는 동의(`assent`)에 머물지 않고 마음의 기울기(`disposition of the heart`)까지 움직이는 것이라고 말합니다."
+    },
+    {
+      "question": "“Again: through this faith they are saved from the power of sin, as well as from the guilt of it.”의 뜻으로 가장 적절한 것은?",
+      "options": [
+        "믿음을 통해 죄의 죄책뿐 아니라 죄의 지배력에서도 구원받는다.",
+        "죄의 지배력은 남아 있지만 죄책만 사라진다.",
+        "믿음이 있으면 죄의 죄책은 오히려 깊어진다.",
+        "죄책에서 벗어나는 일은 죽은 뒤에만 이루어진다."
+      ],
+      "answer": 0,
+      "explanation": "`as well as`는 ‘~뿐만 아니라’로, 앞의 `from the power of sin`(죄의 지배력에서)을 강조하며 뒤의 `from the guilt of it`(죄의 죄책에서)을 덧붙입니다. 구원은 죄책과 지배력 모두에서 건지는 일입니다."
+    }
+  ],
+  "closing": "오늘 하루, 제가 스스로 벌어서 얻었다고 여기는 것 한 가지와 값없이 받은 은혜 한 가지를 나란히 적어 보세요. 그리고 그 은혜에 믿음으로 기대어 보는 작은 기도 한 마디를 적어 봅니다."
+}
