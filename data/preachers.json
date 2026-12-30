@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "selection_note": "모든 인물은 사후 70년(한국 저작권 보호기간)이 지나 공개 도메인이 된 고전 설교자입니다. 아래 소개 문구는 이 사이트를 위해 새로 작성한 것이며, 원문 아카이브의 편집자 서문을 복사하지 않았습니다.",
   "preachers": [
     {
@@ -134,10 +134,10 @@
       "difficulty": 4,
       "difficulty_label": "고급",
       "study_note": "고대 설교의 영어 번역문이므로 문장이 길고 격식 있습니다. 오늘의 본문이 무엇인지 먼저 확인하세요.",
-      "pd_basis": "저자 사망 407년 · NPNF 제1집 제14권(1888년 간행) 공개 도메인 번역",
-      "source_url": "https://ccel.org/ccel/schaff/npnf114",
-      "source_label": "CCEL — NPNF1-14, Homilies on John and Hebrews",
-      "featured_days": []
+      "pd_basis": "저자 사망 407년 · NPNF 제1집 제10권(1888년 간행, George Prevost 역 · M. B. Riddle 개정) 공개 도메인 번역",
+      "source_url": "https://www.newadvent.org/fathers/200101.htm",
+      "source_label": "New Advent — NPNF1-10, Homilies on the Gospel of Matthew, Homily 1 (1888)",
+      "featured_days": [8]
     },
     {
       "id": "augustine",

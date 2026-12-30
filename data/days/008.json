@@ -1,0 +1,319 @@
+{
+  "day": 8,
+  "id": "008",
+  "title": "글로 남긴 복음, 네 사람의 한 목소리",
+  "subtitle": "Homily 1 on the Gospel of Matthew",
+  "preacher": {
+    "id": "chrysostom",
+    "name": "John Chrysostom",
+    "name_ko": "요한 크리소스토무스",
+    "dates": "c. 347–407",
+    "death_year": 407,
+    "tradition": "초대교회 교부 · 콘스탄티노폴리스 대주교",
+    "tradition_short": "초대교회 교부",
+    "era": "4–5세기 초대교회"
+  },
+  "sermon": {
+    "title": "Homily 1 on the Gospel of Matthew",
+    "title_ko": "마태복음 강해 제1강 (서문)",
+    "preached": "386–390",
+    "preached_label": "안디옥에서 설교 (4세기 말, 약 386–390년 무렵)",
+    "venue": "Homilies on the Gospel of Matthew, Homily 1 · 서문",
+    "published": "Nicene and Post-Nicene Fathers, Series I, Vol. 10 (Buffalo: Christian Literature Publishing Co., 1888 · Philip Schaff 편집 · George Prevost 역, M. B. Riddle 개정) · 교차 검증: Wikisource “NPNF I/X, Homily 1” 전사본",
+    "scripture": "Matthew 1:1",
+    "scripture_ko": "마태복음 1:1",
+    "scripture_translation": "WEB",
+    "source_url": "https://www.newadvent.org/fathers/200101.htm",
+    "source_label": "New Advent — NPNF1-10, Homilies on the Gospel of Matthew, Homily 1 (1888)",
+    "source_detail": "요한 크리소스토무스가 안디옥에서 마태복음을 차례로 강해하며 그 첫머리에 놓은 서문 설교입니다. 이 페이지의 원문은 New Advent가 NPNF 제1집 제10권(1888년, Philip Schaff 편집 · George Prevost 역 · M. B. Riddle 개정, 공개 도메인) 본문을 전사·편집한 것이며, 같은 NPNF 본문을 담은 Wikisource의 “Homily 1” 전사본과 기계 대조해 10/10 일치를 확인했습니다. CCEL의 XML/HTML 마크업과 현대 서문은 사용하지 않았고, 현대어 요약·한국어 번역·해설은 새로 작성했습니다."
+  },
+  "public_domain": {
+    "badge": "100% Public Domain",
+    "author_died": 407,
+    "basis": "저자 사망 407년 · 원 설교 4세기 말 · NPNF 제1집 제10권(1888년 간행) 공개 도메인 영역 · New Advent·Wikisource 교차 검증 · 한국 사후 70년 보호기간 및 미국 pre-1931 기준 공개 도메인"
+  },
+  "difficulty": {
+    "level": 4,
+    "label": "고급",
+    "cefr": "C1",
+    "study_minutes": 40
+  },
+  "summary": "크리소스토무스는 마태복음 강해의 문을 열며 놀라운 말로 시작합니다. 가장 복된 삶은 기록된 말씀이 아니라 성령께서 마음에 직접 써 주시는 삶이었는데, 우리가 그 은혜를 잃어버렸기에 하나님은 기록된 말씀이라는 ‘차선의 길’을 주셨다는 것입니다. 시내산에서 율법은 연기와 천둥 속에 주어졌지만, 새 언약은 집 안에서 조용히 주어졌습니다. 사도들에게도 처음에는 글이 아니라 성령의 은혜가 약속되었으나, 사람들이 가르침과 삶에서 난파하자 복음서가 기록되었습니다. 그런데 왜 네 사람일까요? 서로 다른 때와 장소에서 만난 적 없이 쓴 네 사람의 글이 한 입에서 나온 듯 일치하기 때문에, 그것이 바로 진리를 증명하는 큰 증거라고 그는 말합니다. 작은 대목에서 엇갈리는 듯 보이는 점조차 오히려 그들의 진실함을 드러냅니다. 복음이 ‘기쁜 소식’인 까닭은 그것이 말만이 아니라 실체이기 때문이며, 그것은 수고와 땀의 대가가 아니라 하나님의 사랑받는 자녀로서 받은 것입니다. 그리고 그는 청중을 금보다 귀한 도시로 초대하며, 소란 없이 경건한 침묵으로 그 도시에 들어서서 천사들의 주인이신 분의 편지를 듣자고 합니다.",
+  "verse": {
+    "reference": "Matthew 1:1",
+    "reference_ko": "마태복음 1:1",
+    "translation": "WEB",
+    "english": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.",
+    "korean": "예수 그리스도의 족보책입니다. 그분은 다윗의 자손이요 아브라함의 자손이십니다.",
+    "reflection": "오늘 성경을 펼치기 전에, 이 책이 내게 왜 남겨졌는지 한 문장으로 적어 보세요."
+  },
+  "key_sentences": [
+    {
+      "id": 1,
+      "english": "It were indeed meet for us not at all to require the aid of the written Word, but to exhibit a life so pure, that the grace of the Spirit should be instead of books to our souls, and that as these are inscribed with ink, even so should our hearts be with the Spirit.",
+      "paraphrase": "It would truly be fitting for us not to need the help of the written Word at all, but to show a life so pure that the grace of the Spirit would take the place of books for our souls—just as books are inscribed with ink, so our hearts would be inscribed by the Spirit.",
+      "pronunciation": "잇 워 어인디드 밋 포어 어스 낫 앳 올 투 리콰이어 더 에이드 오브 더 리튼 워드, 벗 투 이그지빗 어 라이프 소어 퓨어, 댓 더 그레이스 오브 더 스피릿 슈드 비 인스테드 오브 북스 투 아워 소울즈, 앤드 댓 애즈 디즈 아 인스크라이브드 위드 잉크, 이븐 소어 슈드 아워 하츠 비 위드 더 스피릿. (강세: inDEED · MEET · NOT at ALL · reQUIRE · written WORD · exHIBit · PURE · GRACE · INstead of BOOKS · SOULS · inSCRIBED with INK · HEARTS · SPIRIT)",
+      "korean": "참으로 우리는 기록된 말씀의 도움을 조금도 필요로 하지 않고, 성령의 은혜가 우리 영혼의 책이 되어 주실 만큼 순결한 삶을 보여 주는 것이 마땅했습니다. 책에 잉크로 글을 쓰듯, 우리 마음에도 성령께서 글을 써 주시는 삶 말입니다.",
+      "structure": "It(가주어) were(동사) meet(보어) for us(의미상 주어) not at all to require the aid of the written Word(진주어 1), but to exhibit a life so pure(진주어 2), that the grace of the Spirit should be instead of books to our souls(so ... that 결과절), and that as these are inscribed with ink, even so should our hearts be with the Spirit(병렬 결과절, even so 도치).",
+      "grammar": "`It is meet for A to do B`는 ‘A가 B하는 것이 마땅하다’라는 격식체 구문으로, 여기서는 가정법 `It were`가 쓰였습니다. `not at all`은 ‘조금도 ~않다’, `exhibit`은 ‘드러내 보이다’입니다. `so ... that ...`은 ‘너무 ~해서 …하다’의 결과 구문이고, `these`는 앞의 `books`를 받습니다. `even so should our hearts be ...`는 `even so`(바로 그렇게)가 문두에 와서 `should`가 주어 앞으로 나온 도치입니다.",
+      "context": "설교의 첫 문장입니다. 크리소스토무스는 ‘성경이 없어도 될 만큼 깨끗한 삶’이 본래 최선이었다고 말문을 엽니다. 이어서 그 은혜를 잃어버린 우리에게 하나님께서 기록된 말씀을 주셨다고 전개합니다.",
+      "application_en": "The best life is one where God's word is written on the heart, not just on paper I keep nearby.",
+      "application_ko": "가장 좋은 삶은 말씀이 종이에만이 아니라 제 마음에 새겨진 삶입니다.",
+      "focus": "It is meet for A to do / not at all / so ... that / even so should + 도치"
+    },
+    {
+      "id": 2,
+      "english": "But, since we have utterly put away from us this grace, come, let us at any rate embrace the second best course.",
+      "paraphrase": "But since we have completely cast this grace away from us, come—let us at least accept the second-best way.",
+      "pronunciation": "벗, 씬스 위 해브 어터리 풋 어웨이 프롬 어스 디스 그레이스, 컴, 렛 어스 앳 애니 레이트 임브레이스 더 세컨드 베스트 코어스. (강세: UTterly · PUT aWAY · GRACE · COME · AT any RATE · emBRACE · SECond BEST COURSE)",
+      "korean": "그러나 우리가 이 은혜를 완전히 내던져 버렸으니, 자, 적어도 그다음으로 좋은 길이라도 받아들입시다.",
+      "structure": "But(접속사) since we have utterly put away from us this grace(이유 부사절), come(명령형 감탄사), let us(청유문) at any rate(부사구) embrace(동사) the second best course(목적어).",
+      "grammar": "`since`는 ‘~이므로’의 이유 접속사입니다. `put away from us`는 ‘우리에게서 내던지다·멀리하다’, `at any rate`는 ‘어쨌든·적어도’, `embrace`는 ‘(길·생각을) 받아들이다’입니다. `course`는 경주로가 아니라 ‘길·방침’의 뜻이고, `second best`는 ‘차선의’입니다.",
+      "context": "최선이었던 ‘성령이 마음에 직접 써 주시는 삶’을 잃어버린 뒤, 하나님이 대안으로 주신 기록된 말씀을 붙잡자고 방향을 트는 문장입니다.",
+      "application_en": "When I cannot reach the best, I still accept the good path God has given instead of ignoring it.",
+      "application_ko": "최선에 이르지 못한 날에도, 하나님이 대신 주신 좋은 길을 가볍게 여기지 않겠습니다.",
+      "focus": "since 이유절 / put away from / at any rate / embrace / second best course"
+    },
+    {
+      "id": 3,
+      "english": "But since in process of time they made shipwreck, some with regard to doctrines, others as to life and manners, there was again need that they should be put in remembrance by the written word.",
+      "paraphrase": "But as time went on and people were shipwrecked—some in their beliefs, others in their conduct and way of life—there was again a need for them to be reminded by the written word.",
+      "pronunciation": "벗 씬스 인 프라세스 오브 타임 데이 메이드 쉽렉, 썸 위드 리가드 투 닥트린즈, 아더즈 애즈 투 라이프 앤드 매너즈, 데어 워즈 어게인 니드 댓 데이 슈드 비 풋 인 리멤브런스 바이 더 리튼 워드. (강세: PROcess of TIME · SHIPwreck · DOCtrines · LIFE and MANners · aGAIN · NEED · put in reMEMbrance · WRITten WORD)",
+      "korean": "그러나 시간이 흐르면서 사람들이 난파했으니, 어떤 이들은 가르침에서, 어떤 이들은 삶과 풍습에서 그렇게 되었습니다. 그래서 기록된 말씀으로 다시금 그들을 일깨워 줄 필요가 생겼습니다.",
+      "structure": "But(접속사) since in process of time they made shipwreck(시간 부사절), some with regard to doctrines, others as to life and manners(분배 구), there was(동사) again need(주어) that they should be put in remembrance by the written word(동격 명사절).",
+      "grammar": "`in process of time`은 ‘시간이 흐르면서’입니다. `make shipwreck`은 ‘난파하다’, 곧 ‘(신앙이) 파선하다’는 은유이고, `some ... others ...`는 ‘어떤 이들은 … 또 어떤 이들은 …’의 분배 구문입니다. `with regard to A`(A에 관하여)와 `as to A`(A에 관해서는)가 짝을 이루며, `be put in remembrance`는 ‘생각나게 되다·일깨워지다’의 수동태입니다.",
+      "context": "본래 사도들에게는 글이 아니라 성령의 은혜가 약속되었지만, 시간이 지나 사람들이 가르침과 삶에서 파선하자 기록된 말씀이 다시 필요해졌다고 설명하는 대목입니다.",
+      "application_en": "When my faith starts drifting, going back to the written word is not a step down but a lifeline.",
+      "application_ko": "믿음이 흔들릴 때 기록된 말씀으로 돌아가는 것은 뒤처지는 일이 아니라 생명줄을 잡는 일입니다.",
+      "focus": "in process of time / make shipwreck / some ... others ... / with regard to, as to / put in remembrance"
+    },
+    {
+      "id": 4,
+      "english": "One indeed was sufficient; but if there be four that write, not at the same times, nor in the same places, neither after having met together, and conversed one with another, and then they speak all things as it were out of one mouth, this becomes a very great demonstration of the truth.",
+      "paraphrase": "One writer would indeed have been enough. But if there are four who write—not at the same time or in the same place, nor after meeting and talking things over—and yet they all say everything as if from one mouth, this becomes a very strong proof of the truth.",
+      "pronunciation": "원 인디드 워즈 서피션트; 벗 이프 데어 비 포어 댓 라이트, 낫 앳 더 세임 타임즈, 노어 인 더 세임 플레이시즈, 니더 애프터 해빙 멧 투게더, 앤드 컨버스드 원 위드 어나더, 앤드 덴 데이 스픽 올 씽즈 애즈 잇 워 아웃 오브 원 마우쓰, 디스 비컴즈 어 베리 그레이트 데먼스트레이션 오브 더 트루쓰. (강세: ONE · sufFIcient · FOUR · SAME TIMES · SAME PLACES · CONversed one with aNOTHER · one MOUTH · DEMonSTRAtion · TRUTH)",
+      "korean": "한 사람만으로도 충분했습니다. 그러나 네 사람이 글을 쓰는데, 같은 때도 아니고 같은 곳도 아니며, 서로 만나 이야기를 나눈 뒤에 쓴 것도 아닌데도 마치 한 입에서 나오는 것처럼 모든 것을 말한다면, 이것은 진리에 대한 대단히 큰 증거가 됩니다.",
+      "structure": "One(주어) indeed was(동사) sufficient(보어); but if there be four that write(조건절), not at the same times, nor in the same places, neither after having met together, and conversed one with another(부정 병렬 부사구), and then they speak all things as it were out of one mouth(조건절의 병렬), this(주어) becomes(동사) a very great demonstration of the truth(보어).",
+      "grammar": "`if there be four`는 고어적 가정법 현재(`be`)로 ‘네 사람이 있다면’입니다. `neither`와 `nor`가 부정을 이어 주고, `after having met together`는 완료 분사구문 ‘만난 뒤에’입니다. `as it were`는 ‘마치 ~인 것처럼’의 관용구이며, `out of one mouth`는 ‘한 입에서’라는 표현입니다. `demonstration`은 ‘증명·증거’입니다.",
+      "context": "복음서가 왜 네 편인지 설명하는 대목입니다. 크리소스토무스는 네 복음서가 서로 다른 때와 장소에서 기록되었는데도 한목소리를 낸다는 점 자체가 진리임을 보여 주는 증거라고 말합니다.",
+      "application_en": "When several people with no chance to coordinate tell the same story, that agreement carries weight.",
+      "application_ko": "서로 짜고 치를 수 없는 사람들이 같은 이야기를 할 때, 그 일치는 무게를 가집니다.",
+      "focus": "if there be + 가정법 / neither ... nor ... / after having + pp / as it were / out of one mouth"
+    },
+    {
+      "id": 5,
+      "english": "But now even that discordance which seems to exist in little matters delivers them from all suspicion, and speaks clearly in behalf of the character of the writers.",
+      "paraphrase": "Yet even the apparent disagreement in small details clears them of every suspicion and speaks plainly in favor of the writers' honesty.",
+      "pronunciation": "벗 나우 이븐 댓 디스코던스 위치 심즈 투 이그지스트 인 리틀 매터즈 딜리버즈 뎀 프롬 올 서스피션, 앤드 스픽스 클리어리 인 비하프 오브 더 캐릭터 오브 더 라이터즈. (강세: EVen · disCORdance · SEEMS · LITtle MATters · deLIvers · ALL susPICion · SPEAKS CLEARly · in beHALF of · CHARacter · WRITERS)",
+      "korean": "그런데 오히려 작은 일에서 있는 듯 보이는 그 불일치가 그들을 모든 의심에서 건져 주고, 기록한 이들의 됨됨이를 분명히 변호해 줍니다.",
+      "structure": "But now(전환) even that discordance(주어) which seems to exist in little matters(관계절) delivers(동사) them(목적어) from all suspicion(부사구), and speaks(동사 2) clearly in behalf of the character of the writers(부사구).",
+      "grammar": "`even that discordance which seems to exist`에서 `that`은 ‘바로 그’라는 강조, `which`는 주격 관계대명사입니다. `deliver A from B`는 ‘A를 B에서 건져 내다’, `in behalf of`는 ‘~을 위하여·~의 편에 서서’, `character`는 ‘인격·됨됨이’입니다. `discordance`는 ‘불일치·엇갈림’입니다.",
+      "context": "복음서 사이의 사소한 차이를 두고 반대자들이 ‘서로 맞지 않는다’고 비난하던 문제를 다루는 대목입니다. 크리소스토무스는 오히려 그 차이가 짜고 쓴 것이 아님을 드러내는 증거라고 답합니다.",
+      "application_en": "Small differences in how people tell the same truth are not always a problem; they can show the account is genuine.",
+      "application_ko": "같은 진리를 전하는 방식의 작은 차이가 언제나 문제는 아닙니다. 때로는 그것이 진실함을 보여 줍니다.",
+      "focus": "even that + 관계절 / deliver A from B / in behalf of / character"
+    },
+    {
+      "id": 6,
+      "english": "For not by laboring and sweating, not by fatigue and suffering, but merely as being beloved of God, we received what we have received.",
+      "paraphrase": "We did not receive what we have by working and sweating, nor by weariness and suffering, but simply because we are loved by God.",
+      "pronunciation": "포어 낫 바이 레이버링 앤드 스웨팅, 낫 바이 퍼티그 앤드 서퍼링, 벗 미어리 애즈 비잉 비러브드 오브 갓, 위 리시브드 왓 위 해브 리시브드. (강세: NOT by LAbo·ring · SWEATing · NOT by faTIgue · SUFfering · MERELY · beLOVED of GOD · reCEIVED · what we HAVE reCEIVED)",
+      "korean": "우리가 받은 것을 받은 것은 일하고 땀 흘려서도, 지치고 고생해서도 아닙니다. 다만 하나님의 사랑을 받는 자로서 받은 것입니다.",
+      "structure": "For(접속사) not by laboring and sweating, not by fatigue and suffering, but merely as being beloved of God(부정·긍정 병렬 부사구), we(주어) received(동사) what we have received(목적어 절).",
+      "grammar": "`not by A, not by B, but ...` 구문으로, 세 번째 자리에는 `as being beloved of God`(하나님의 사랑을 받는 자로서)이 와 있습니다. `labor`는 ‘애써 일하다’, `fatigue`는 ‘피로·지침’, `merely`는 ‘다만·단지’입니다. `what we have received`는 ‘우리가 받은 것’을 뜻하는 관계대명사 what절이며, 같은 말을 되풀이해 어조를 힘주고 있습니다.",
+      "context": "복음을 ‘기쁜 소식’이라 부르는 까닭을 설명하며, 그 복이 인간의 노동이나 고행의 대가가 아니라 하나님의 사랑에서 온 선물이라고 말하는 대목입니다.",
+      "application_en": "What God gives me is not wages for my effort; it is the gift of being loved.",
+      "application_ko": "하나님이 주시는 것은 제 노력의 품삯이 아니라, 사랑받는 자녀로서 받는 선물입니다.",
+      "focus": "not by A, not by B, but ... / labor / fatigue / merely as being beloved of God / what we have received"
+    },
+    {
+      "id": 7,
+      "english": "For not by local space, but by moral disposition, are these distances defined.",
+      "paraphrase": "These distances are measured not by physical space but by the direction of the heart.",
+      "pronunciation": "포어 낫 바이 로컬 스페이스, 벗 바이 모럴 디스포지션, 아 디즈 디스턴시즈 디파인드. (강세: NOT by LOCal SPACE · MOral dispoSI·tion · THESE DISTances · deFINED)",
+      "korean": "이 거리는 공간의 멀고 가까움이 아니라 마음의 태도로 정해지기 때문입니다.",
+      "structure": "For(접속사) not by local space, but by moral disposition(대조 병렬 부사구), are(동사) these distances(주어) defined(수동태).",
+      "grammar": "부정어 `not`이 문두에 와서 `are these distances defined`처럼 수동태 동사가 주어 앞으로 나온 도치 구문입니다. `local space`는 ‘지역적 공간’, `moral disposition`은 ‘도덕적·마음의 기울기’입니다. `be defined by A`는 ‘A로 정의된다·A에 의해 정해진다’입니다.",
+      "context": "‘하늘 도시’가 우리에게서 얼마나 먼지는 지리적 거리가 아니라 우리의 마음 상태가 정한다는 말입니다. 온 힘을 다하면 한순간에도 그 성문에 이를 수 있다고 그는 덧붙입니다.",
+      "application_en": "How near God feels is decided less by my circumstances than by the direction of my heart.",
+      "application_ko": "하나님이 가깝게 느껴지는지는 상황보다 제 마음이 어디를 향하는지로 정해집니다.",
+      "focus": "not by A but by B / 부정어 문두 도치 / local space / moral disposition / be defined by"
+    },
+    {
+      "id": 8,
+      "english": "Yea, for we are on the point of entering into a city (if God permit) of gold, and more precious than any gold.",
+      "paraphrase": "Yes, for we are about to enter—if God allows—a city of gold, more precious than any gold.",
+      "pronunciation": "예, 포어 위 아 온 더 포인트 오브 엔터링 인투 어 시티 (이프 갓 퍼미트) 오브 골드, 앤드 모어 프레셔스 댄 애니 골드. (강세: YEA · ON the POINT of · ENtering · CITY · if GOD perMIT · GOLD · more PREcious · ANY GOLD)",
+      "korean": "참으로 우리는 이제 곧, 하나님이 허락하신다면, 금보다 더 귀한 금의 도시에 들어가려 하고 있습니다.",
+      "structure": "Yea(강조 접속사), for(접속사) we(주어) are(동사) on the point of entering into a city(보어) (if God permit)(조건의 삽입절) of gold, and more precious than any gold(도시를 뒤에서 꾸미는 수식).",
+      "grammar": "`Yea`는 ‘참으로·과연’의 고어적 강조어입니다. `be on the point of -ing`은 ‘막 ~하려 하다·~할 참이다’이고, `if God permit`은 ‘하나님이 허락하시면’이라는 가정법 삽입절입니다. `of gold, and more precious than any gold`가 `a city`를 뒤에서 꾸미며, `precious`는 ‘귀중한’입니다.",
+      "context": "설교 끝자락에서 청중을 마태복음이라는 ‘금의 도시’로 초대하는 대목입니다. 그는 마태가 훌륭한 안내자이며, 그 문을 통해 들어가려면 큰 주의가 필요하다고 말합니다.",
+      "application_en": "When I open the Bible, I am not just reading a text; I am stepping toward a city more precious than gold.",
+      "application_ko": "성경을 펼칠 때 저는 그저 글을 읽는 것이 아니라, 금보다 귀한 도시를 향해 발을 들이는 것입니다.",
+      "focus": "Yea / be on the point of -ing / if God permit (가정법 삽입) / of gold, and more precious than any gold"
+    },
+    {
+      "id": 9,
+      "english": "Let us not therefore with noise or tumult enter in, but with a mystical silence.",
+      "paraphrase": "So let us not go in with noise or uproar, but with a holy, mysterious silence.",
+      "pronunciation": "렛 어스 낫 데어포어 위드 노이즈 오어 튜멀트 엔터 인, 벗 위드 어 미스티컬 사일런스. (강세: NOT · THEREFORE · NOISE · TUmult · ENter IN · MYSti·cal SI·lence)",
+      "korean": "그러므로 우리는 소란과 떠들썩함으로 들어가지 말고, 경건한 침묵으로 들어갑시다.",
+      "structure": "Let us(청유문) not therefore(부사) enter in(동사구) with noise or tumult(부사구), but with a mystical silence(대조 부사구).",
+      "grammar": "`Let us not ... but ...`는 ‘…하지 말고 …합시다’의 청유 구문입니다. `therefore`는 ‘그러므로’, `tumult`은 ‘소란·아우성’, `enter in`은 ‘들어가다’입니다. `mystical silence`는 ‘(성스러운) 신비적 침묵’, 곧 거룩한 경외로 잠잠함을 뜻합니다.",
+      "context": "교회에서 왕의 편지가 낭독되기 전에 큰 정적이 흐르듯, 지금 천사들의 주인이신 분의 편지인 마태복음을 읽으려 하니 경건한 침묵으로 들어가자고 권하는 설교의 마지막 초대입니다.",
+      "application_en": "Before I read Scripture, a moment of quiet helps me hear it as a letter from the King.",
+      "application_ko": "성경을 읽기 전 잠깐의 고요함이 이 글을 왕의 편지로 듣게 해 줍니다.",
+      "focus": "Let us not ... but ... / therefore / tumult / enter in / mystical silence"
+    },
+    {
+      "id": 10,
+      "english": "For it is not the letters of any earthly master, but of the Lord of angels, which are on the point of being read.",
+      "paraphrase": "For the letter about to be read is not from any earthly master but from the Lord of the angels.",
+      "pronunciation": "포어 잇 이즈 낫 더 레터즈 오브 애니 어쓸리 마스터, 벗 오브 더 로드 오브 에인절즈, 위치 아 온 더 포인트 오브 비잉 레드. (강세: NOT · LETters · EARTHly MASter · LORD of ANGELS · ON the POINT of · BEing READ)",
+      "korean": "지금 읽으려는 것은 세상 어느 주인의 글이 아니라, 천사들의 주인이신 분의 글입니다.",
+      "structure": "For(접속사) it is not the letters of any earthly master(강조 구문의 초점), but of the Lord of angels(대조), which are on the point of being read(관계절).",
+      "grammar": "`It is not A but B` 강조 구문으로, `the letters of any earthly master`와 `of the Lord of angels`가 대조를 이룹니다. `which`는 `the letters`를 받는 주격 관계대명사이고, `be on the point of being read`는 ‘읽히기 직전에 있다’는 수동 표현입니다. `letters`는 ‘편지·서신’입니다.",
+      "context": "설교의 마지막 문장으로 가는 대목입니다. 그는 청중에게 마음의 문과 귀를 열고, 천사들의 주인이신 분의 편지가 읽히기 직전이라고 말하며 경외를 촉구합니다.",
+      "application_en": "What I hold in my hands is not just a book by a human author; it is a letter from the Lord of angels.",
+      "application_ko": "제 손에 들린 것은 사람이 쓴 책만이 아니라 천사들의 주인이신 분이 보내신 편지입니다.",
+      "focus": "It is not A but B / which 관계절 / on the point of being read / earthly master"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "require",
+      "pos": "동사",
+      "pronunciation": "리콰이어 (강세: 콰이)",
+      "meaning": "필요로 하다, 요구하다",
+      "hint": "to need something",
+      "example_en": "It were indeed meet for us not at all to require the aid of the written Word.",
+      "example_ko": "우리에게는 기록된 말씀의 도움이 조금도 필요하지 않은 것이 마땅했습니다."
+    },
+    {
+      "word": "utterly",
+      "pos": "부사",
+      "pronunciation": "어터리 (강세: 터)",
+      "meaning": "완전히, 철저히",
+      "hint": "completely, totally",
+      "example_en": "Since we have utterly put away from us this grace...",
+      "example_ko": "우리가 이 은혜를 완전히 내던져 버렸으니…"
+    },
+    {
+      "word": "embrace",
+      "pos": "동사",
+      "pronunciation": "임브레이스 (강세: 브레이스)",
+      "meaning": "(길·생각을) 받아들이다, 끌어안다",
+      "hint": "to accept or take up willingly",
+      "example_en": "Let us at any rate embrace the second best course.",
+      "example_ko": "적어도 그다음으로 좋은 길이라도 받아들입시다."
+    },
+    {
+      "word": "shipwreck",
+      "pos": "명사",
+      "pronunciation": "쉽렉 (강세: 쉽)",
+      "meaning": "난파, 파선; (신앙의) 파탄",
+      "hint": "the wreck of a ship; ruin",
+      "example_en": "They made shipwreck, some with regard to doctrines.",
+      "example_ko": "어떤 이들은 가르침에서 난파했습니다."
+    },
+    {
+      "word": "remembrance",
+      "pos": "명사",
+      "pronunciation": "리멤브런스 (강세: 멤)",
+      "meaning": "기억, 생각나게 함",
+      "hint": "the act of remembering; a reminder",
+      "example_en": "There was again need that they should be put in remembrance by the written word.",
+      "example_ko": "기록된 말씀으로 다시 일깨워 줄 필요가 생겼습니다."
+    },
+    {
+      "word": "demonstration",
+      "pos": "명사",
+      "pronunciation": "데먼스트레이션 (강세: 스트레이)",
+      "meaning": "증명, 확실한 증거",
+      "hint": "a clear proof",
+      "example_en": "This becomes a very great demonstration of the truth.",
+      "example_ko": "이것은 진리에 대한 대단히 큰 증거가 됩니다."
+    },
+    {
+      "word": "discordance",
+      "pos": "명사",
+      "pronunciation": "디스코던스 (강세: 코)",
+      "meaning": "불일치, 엇갈림",
+      "hint": "disagreement; lack of harmony",
+      "example_en": "Even that discordance which seems to exist in little matters delivers them from all suspicion.",
+      "example_ko": "작은 일에서 있는 듯 보이는 그 불일치가 오히려 그들을 모든 의심에서 건져 줍니다."
+    },
+    {
+      "word": "suspicion",
+      "pos": "명사",
+      "pronunciation": "서스피션 (강세: 피)",
+      "meaning": "의심, 혐의",
+      "hint": "a feeling that something is wrong or dishonest",
+      "example_en": "It delivers them from all suspicion.",
+      "example_ko": "그것이 그들을 모든 의심에서 건져 줍니다."
+    },
+    {
+      "word": "disposition",
+      "pos": "명사",
+      "pronunciation": "디스포지션 (강세: 지)",
+      "meaning": "성향, 마음의 기울기, 태도",
+      "hint": "a person's settled tendency or inclination of mind",
+      "example_en": "Not by local space, but by moral disposition, are these distances defined.",
+      "example_ko": "이 거리는 공간이 아니라 마음의 태도로 정해집니다."
+    },
+    {
+      "word": "tumult",
+      "pos": "명사",
+      "pronunciation": "튜멀트 (강세: 멀)",
+      "meaning": "소란, 아우성, 떠들썩함",
+      "hint": "a loud, confused noise; uproar",
+      "example_en": "Let us not therefore with noise or tumult enter in.",
+      "example_ko": "그러므로 우리는 소란과 떠들썩함으로 들어가지 맙시다."
+    }
+  ],
+  "shadowing": {
+    "tip": "크리소스토무스의 영어 번역문에는 `meet`(마땅한), `yea`(참으로), `wherefore`(그러므로), `if God permit` 같은 고어적 표현과, `It were indeed meet ...` · `even so should our hearts be ...` 같은 도치가 남아 있습니다. 쉼표·세미콜론·콜론에서 호흡을 끊고, `not ... but ...` 대조에 강세를 두어 읽어 보세요.",
+    "steps": [
+      "0.75x 속도로 원문을 들으며 `meet`(마땅한), `yea`(참으로), `wherefore`(그러므로) 같은 표현은 뜻을 떠올리며 따라 읽습니다.",
+      "세미콜론(;)과 콜론(:)에서 호흡을 나누고, `not ... but ...` 대조가 나오는 곳에 표시합니다.",
+      "`even so should our hearts be with the Spirit`처럼 동사가 주어 앞에 나온 도치는 `our hearts`에 힘을 주어 두 번 읽습니다.",
+      "10문장을 모두 체크하면 오늘의 DAY가 완료로 기록됩니다."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "크리소스토무스가 ‘차선의 길(second best course)’이라고 부른 것은?",
+      "options": [
+        "기록된 말씀, 곧 성경",
+        "성령의 은혜가 책을 대신해 마음에 직접 쓰는 삶",
+        "시내산에서 연기와 천둥 속에 주어진 율법",
+        "네 사람이 각기 다른 곳에서 쓴 네 복음서"
+      ],
+      "answer": 0,
+      "explanation": "그는 기록된 말씀 없이 성령만으로 사는 삶이 본래 최선이라 하고, 그 은혜를 잃어버린 우리가 붙들어야 할 ‘적어도 그다음으로 좋은 길’이 바로 기록된 말씀이라고 말합니다."
+    },
+    {
+      "question": "“One indeed was sufficient; but if there be four that write ... this becomes a very great demonstration of the truth.”에서 크리소스토무스가 네 복음서를 진리의 큰 증거로 여기는 까닭은?",
+      "options": [
+        "서로 다른 때와 장소에서 만난 적 없이 쓴 네 사람의 글이 한 입에서 나온 듯 일치하기 때문에",
+        "네 사람이 미리 만나 같은 내용을 정해 두고 썼기 때문에",
+        "네 복음서가 모든 세부 대목에서 한 글자도 다르지 않기 때문에",
+        "한 사람이 쓰면 충분하지만 네 사람이 쓴 쪽이 분량이 많기 때문에"
+      ],
+      "answer": 0,
+      "explanation": "`not at the same times, nor in the same places, neither after having met together` — 서로 짜고 치를 수 없는 조건에서도 `as it were out of one mouth`(마치 한 입에서처럼) 말한다는 점이 진리임을 보여 주는 증거라고 말합니다."
+    },
+    {
+      "question": "“For not by local space, but by moral disposition, are these distances defined.”의 뜻으로 가장 적절한 것은?",
+      "options": [
+        "하늘 도시와의 거리는 공간의 멀고 가까움이 아니라 마음의 태도로 정해진다.",
+        "하늘 도시는 지상에서 너무 멀어 걸어서는 갈 수 없다.",
+        "도시와 도시 사이의 거리는 지도로만 잴 수 있다.",
+        "마음이 좋지 않으면 공간적으로 더 멀어지게 된다."
+      ],
+      "answer": 0,
+      "explanation": "`not by A, but by B`는 ‘A가 아니라 B로’입니다. 그는 하늘 도시가 멀고 가까운 것은 물리적 거리가 아니라 `moral disposition`(마음의 태도)으로 정해진다고 말합니다."
+    }
+  ],
+  "closing": "오늘은 성경을 펼치기 전에 ‘이 글이 왜 내게 남겨졌는지’ 한 줄로 적어 보고, 읽은 뒤에는 그 옆에 ‘오늘 내가 지킬 한 가지’를 적어 보세요."
+}

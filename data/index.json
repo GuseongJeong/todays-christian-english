@@ -6,8 +6,8 @@
     "description": "매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널",
     "short_description": "공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브",
     "start_date": "2026-12-26",
-    "featured_day": 7,
-    "updated": "2026-12-30",
+    "featured_day": 8,
+    "updated": "2026-12-31",
     "language": "ko",
     "license_note": "설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다."
   },
@@ -67,6 +67,14 @@
       "dates": "1703–1791",
       "tradition": "영국 성공회 · 감리교 운동 창시",
       "days": [7]
+    },
+    {
+      "id": "chrysostom",
+      "name": "John Chrysostom",
+      "name_ko": "요한 크리소스토무스",
+      "dates": "c. 347–407",
+      "tradition": "초대교회 교부 · 콘스탄티노폴리스 대주교",
+      "days": [8]
     }
   ],
   "difficulties": [
@@ -235,6 +243,29 @@
       "excerpt": "Grace is the source, faith the condition, of salvation.",
       "excerpt_ko": "은혜는 구원의 원천이고, 믿음은 구원의 조건입니다.",
       "file": "data/days/007.json"
+    },
+    {
+      "day": 8,
+      "id": "008",
+      "title": "글로 남긴 복음, 네 사람의 한 목소리",
+      "subtitle": "Homily 1 on the Gospel of Matthew",
+      "preacher_id": "chrysostom",
+      "preacher": "John Chrysostom",
+      "preacher_ko": "요한 크리소스토무스",
+      "dates": "c. 347–407",
+      "tradition": "초대교회 교부 · 콘스탄티노폴리스 대주교",
+      "sermon_title": "Homily 1 on the Gospel of Matthew",
+      "scripture": "Matthew 1:1",
+      "scripture_ko": "마태복음 1:1",
+      "scripture_translation": "WEB",
+      "preached_label": "안디옥에서 설교 (4세기 말, 약 386–390년 무렵)",
+      "difficulty": 4,
+      "difficulty_label": "고급 · C1",
+      "study_minutes": 40,
+      "tags": ["성경", "복음서", "말씀"],
+      "excerpt": "For it is not the letters of any earthly master, but of the Lord of angels, which are on the point of being read.",
+      "excerpt_ko": "지금 읽으려는 것은 세상 어느 주인의 글이 아니라, 천사들의 주인이신 분의 글입니다.",
+      "file": "data/days/008.json"
     }
   ]
 }
