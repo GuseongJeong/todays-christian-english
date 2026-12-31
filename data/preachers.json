@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "selection_note": "모든 인물은 사후 70년(한국 저작권 보호기간)이 지나 공개 도메인이 된 고전 설교자입니다. 아래 소개 문구는 이 사이트를 위해 새로 작성한 것이며, 원문 아카이브의 편집자 서문을 복사하지 않았습니다.",
   "preachers": [
     {
@@ -151,10 +151,10 @@
       "difficulty": 4,
       "difficulty_label": "고급",
       "study_note": "번역문 특유의 긴 문장을 만나니, 한 절씩 끊어 읽고 핵심 명사와 동사를 표시해 보세요.",
-      "pd_basis": "저자 사망 430년 · NPNF 제1집 제6권(1888년 간행) 공개 도메인 번역",
-      "source_url": "https://thesermonarchive.org/collections/augustine-sermons-on-nt-lessons/",
-      "source_label": "The Sermon Archive — Augustine, Sermons on Selected Lessons of the New Testament (NPNF1-6)",
-      "featured_days": []
+      "pd_basis": "저자 사망 430년 · 5세기 초 설교 · NPNF 제1집 제6권(1888년 간행, R. G. MacMullen 역) 공개 도메인 번역",
+      "source_url": "https://thesermonarchive.org/sermons/augustine/on-the-words-of-the-gospel-matt-vi-19-lay-not-up-for-yourselves-treasures-upon-e/",
+      "source_label": "The Sermon Archive — Sermon 10, On the Words of the Gospel, Matt. vi. 19 (NPNF1-6, 1888)",
+      "featured_days": [9]
     }
   ]
 }

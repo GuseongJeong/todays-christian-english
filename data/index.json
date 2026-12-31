@@ -6,8 +6,8 @@
     "description": "매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널",
     "short_description": "공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브",
     "start_date": "2026-12-26",
-    "featured_day": 8,
-    "updated": "2026-12-31",
+    "featured_day": 9,
+    "updated": "2027-01-01",
     "language": "ko",
     "license_note": "설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다."
   },
@@ -75,6 +75,14 @@
       "dates": "c. 347–407",
       "tradition": "초대교회 교부 · 콘스탄티노폴리스 대주교",
       "days": [8]
+    },
+    {
+      "id": "augustine",
+      "name": "Augustine of Hippo",
+      "name_ko": "히포의 아우구스티누스",
+      "dates": "354–430",
+      "tradition": "초대교회 교부 · 히포 주교",
+      "days": [9]
     }
   ],
   "difficulties": [
@@ -266,6 +274,29 @@
       "excerpt": "For it is not the letters of any earthly master, but of the Lord of angels, which are on the point of being read.",
       "excerpt_ko": "지금 읽으려는 것은 세상 어느 주인의 글이 아니라, 천사들의 주인이신 분의 글입니다.",
       "file": "data/days/008.json"
+    },
+    {
+      "day": 9,
+      "id": "009",
+      "title": "보물이 있는 곳에 마음이 있다",
+      "subtitle": "On the Words of the Gospel, Matt. vi. 19: 'Lay Not Up for Yourselves Treasures Upon Earth'",
+      "preacher_id": "augustine",
+      "preacher": "Augustine of Hippo",
+      "preacher_ko": "히포의 아우구스티누스",
+      "dates": "354–430",
+      "tradition": "초대교회 교부 · 히포 주교",
+      "sermon_title": "On the Words of the Gospel, Matt. vi. 19: 'Lay Not Up for Yourselves Treasures Upon Earth'",
+      "scripture": "Matthew 6:19",
+      "scripture_ko": "마태복음 6:19",
+      "scripture_translation": "WEB",
+      "preached_label": "연대 미상 (히포 주교 시절인 4세기 말–5세기 초에 설교한 것으로 추정)",
+      "difficulty": 4,
+      "difficulty_label": "고급 · C1",
+      "study_minutes": 40,
+      "tags": ["보물", "마음", "구제"],
+      "excerpt": "But lay up for yourselves treasures in heaven, where no thief approacheth, nor moth corrupteth: For where your treasure is, there will your heart be also.",
+      "excerpt_ko": "그러지 말고 하늘에 보물을 쌓아 두십시오. 거기에는 도둑이 다가오지 못하고 좀도 먹지 못합니다. 그대의 보물이 있는 곳에 그대의 마음도 있을 것이기 때문입니다.",
+      "file": "data/days/009.json"
     }
   ]
 }

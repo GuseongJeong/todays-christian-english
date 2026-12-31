@@ -1,0 +1,319 @@
+{
+  "day": 9,
+  "id": "009",
+  "title": "보물이 있는 곳에 마음이 있다",
+  "subtitle": "On the Words of the Gospel, Matt. vi. 19: 'Lay Not Up for Yourselves Treasures Upon Earth'",
+  "preacher": {
+    "id": "augustine",
+    "name": "Augustine of Hippo",
+    "name_ko": "히포의 아우구스티누스",
+    "dates": "354–430",
+    "death_year": 430,
+    "tradition": "초대교회 교부 · 히포 주교",
+    "tradition_short": "초대교회 교부",
+    "era": "4–5세기 초대교회"
+  },
+  "sermon": {
+    "title": "On the Words of the Gospel, Matt. vi. 19: 'Lay Not Up for Yourselves Treasures Upon Earth'",
+    "title_ko": "복음의 말씀: 마태복음 6:19 — 땅에 보물을 쌓지 말라 (구제 권면)",
+    "preached": "date unknown",
+    "preached_label": "연대 미상 (히포 주교 시절인 4세기 말–5세기 초에 설교한 것으로 추정)",
+    "venue": "Sermon X [LX. Ben.] · An Exhortation to Alms-Deeds · Sermons on Selected Lessons of the New Testament",
+    "published": "Nicene and Post-Nicene Fathers, First Series, Vol. 6 (Buffalo: Christian Literature Publishing Co., 1888 · Philip Schaff 편집 · R. G. MacMullen 역) · 교차 검증: Wikisource “NPNF I/VI, Sermons/Sermon X” 전사본",
+    "scripture": "Matthew 6:19",
+    "scripture_ko": "마태복음 6:19",
+    "scripture_translation": "WEB",
+    "source_url": "https://thesermonarchive.org/sermons/augustine/on-the-words-of-the-gospel-matt-vi-19-lay-not-up-for-yourselves-treasures-upon-e/",
+    "source_label": "The Sermon Archive — Sermon 10, On the Words of the Gospel, Matt. vi. 19 (NPNF1-6, 1888)",
+    "source_detail": "아우구스티누스가 마태복음 6:19의 ‘땅에 보물을 쌓지 말라’는 말씀을 풀어 구제를 권면한 설교입니다. 이 페이지의 원문은 The Sermon Archive가 전사한 NPNF 제1집 제6권(1888년, Philip Schaff 편집 · R. G. MacMullen 역, 공개 도메인) 본문이며, 같은 NPNF 본문을 담은 Wikisource의 “Sermon X” 전사본과 기계 대조해 10/10 일치를 확인했습니다. CCEL의 XML/HTML 마크업과 현대 서문은 사용하지 않았고, 현대어 요약·한국어 번역·해설은 새로 작성했습니다."
+  },
+  "public_domain": {
+    "badge": "100% Public Domain",
+    "author_died": 430,
+    "basis": "저자 사망 430년 · 5세기 초 설교 · NPNF 제1집 제6권(1888년 간행) 공개 도메인 영역 · The Sermon Archive·Wikisource 교차 검증 · 한국 사후 70년 보호기간 및 미국 pre-1931 기준 공개 도메인"
+  },
+  "difficulty": {
+    "level": 4,
+    "label": "고급",
+    "cefr": "C1",
+    "study_minutes": 40
+  },
+  "summary": "아우구스티누스는 마태복음 6:19의 ‘땅에 보물을 쌓지 말라’는 말씀을 놓고, 사람들이 왜 헛되이 분주하며 사는지부터 짚습니다. 우리는 내일 걱정에 어제를 잊고, 태어남부터가 수고의 삶에 들어서는 일이며, 금고를 돈으로 채우려다 영혼은 걱정으로 앓습니다. 재물을 모으면서도 정작 누가 그 재물을 거둘지는 모릅니다. 그는 곡식을 낮은 땅에 두면 썩는 줄 알면서 마음은 땅에 묻어 둔 채 사는 모순을 지적하고, 예수님의 말씀인 ‘하늘에 보물을 쌓으라, 보물이 있는 곳에 마음도 있다’로 우리를 초대합니다. 내어 준 것은 잃는 것이 아니라 먼저 하늘로 보내 두는 일이며, 가난한 이는 우리의 재산을 하늘로 날라 주는 운반꾼입니다. 나아가 그는 심판 날의 기준으로 구제를 강조하며, 물이 불을 끄듯 구제가 죄를 끄고, 주린 이에게 해 준 것이 곧 그리스도께 해 준 것이라고 말합니다.",
+  "verse": {
+    "reference": "Matthew 6:19",
+    "reference_ko": "마태복음 6:19",
+    "translation": "WEB",
+    "english": "Don't lay up treasures for yourselves on the earth, where moth and rust consume, and where thieves break through and steal;",
+    "korean": "땅 위에 보물을 쌓아 두지 마십시오. 거기에는 좀과 녹이 먹어 버리고, 도둑이 뚫고 들어와 훔쳐 갑니다.",
+    "reflection": "오늘 하루 내가 가장 정성을 쏟아 모으는 ‘보물’이 무엇인지 적어 보고, 그 보물이 내 마음을 어디로 끌고 가는지 살펴보세요."
+  },
+  "key_sentences": [
+    {
+      "id": 1,
+      "english": "Whosoever thou art that art thinking of to-morrow, thou dost not recall the remembrance of yesterday.",
+      "paraphrase": "Whoever you are, as you worry about tomorrow, you do not even call yesterday to mind.",
+      "pronunciation": "후에버 에버 듀 아 트 댓 아트 띵킹 오브 투모로, 다우 더스트 낫 리콜 더 리멤브런스 오브 예스터데이. (강세: whoEVer · think·ing of toMORrow · NOT · reCALL · reMEMbrance of YESterday)",
+      "korean": "내일을 걱정하는 그대가 누구이든, 그대는 어제를 떠올리지도 않습니다.",
+      "structure": "Whosoever thou art that art thinking of to-morrow(양보 관계절), thou(주어) dost not recall(동사) the remembrance of yesterday(목적어).",
+      "grammar": "`Whosoever thou art`는 ‘그대가 누구이든’이라는 고어적 양보 표현으로, 현대어로는 `Whoever you are`입니다. `thou art`는 `you are`, `thou dost not`은 `you do not`에 해당합니다. `recall the remembrance of`는 ‘~의 기억을 떠올리다’로, 같은 뜻을 겹쳐 강조한 표현입니다. `to-morrow`는 지금의 `tomorrow`입니다.",
+      "context": "설교 첫머리에서 아우구스티누스는 사람들이 고난을 피하려고 노심초사하지만, 정작 내일만 걱정하느라 어제의 경험조차 돌아보지 않는다고 짚습니다. 곧이어 내일이 오면 그 내일도 결국 어제가 된다고 덧붙입니다.",
+      "application_en": "When I worry about tomorrow, I forget how yesterday's worries already passed.",
+      "application_ko": "내일 걱정에 매달릴 때, 어제의 걱정도 이미 지나갔음을 떠올려 보세요.",
+      "focus": "Whosoever thou art (양보) / dost not / recall the remembrance of"
+    },
+    {
+      "id": 2,
+      "english": "A hard condition is the life of man. What else is it to be born, but to enter on a life of toil?",
+      "paraphrase": "Human life is a hard lot. What is being born if not entering a life of hard labor?",
+      "pronunciation": "어 하드 컨디션 이즈 더 라이프 오브 맨. 왓 엘스 이즈 잇 투 비 본, 벗 투 엔터 온 어 라이프 오브 토일? (강세: HARD conDI·tion · LIFE of MAN · WHAT ELSE · BORN · ENter ON · LIFE of TOIL)",
+      "korean": "사람의 삶은 고된 처지입니다. 태어난다는 것은 곧 수고의 삶에 들어선다는 것 말고 또 무엇이겠습니까?",
+      "structure": "A hard condition(보어) is(동사) the life of man(주어, 보어 도치). What else(보어) is(동사) it(주어) to be born(진주어), but to enter on a life of toil(but 이하 대조)?",
+      "grammar": "`A hard condition is the life of man`은 보어가 앞에 나온 강조 도치로 ‘사람의 삶은 참으로 고된 처지다’라는 뜻입니다. `What else ... but ...?`는 ‘…말고 또 무엇이겠는가’라는 수사 의문문입니다. `enter on(upon) a life of toil`은 ‘수고의 삶에 들어서다’이고, `toil`은 ‘고된 노동·수고’입니다.",
+      "context": "시편 39편의 ‘사람이 헛되이 분주하다’는 말을 풀어 가며, 태어남 자체가 수고의 삶으로 들어가는 일임을 갓난아기의 울음이 증언한다고 말합니다. 그 수고의 잔은 아담이 마시기 시작했다고 합니다.",
+      "application_en": "Being born means entering a life of toil, so my labor is not a sign that something has gone wrong.",
+      "application_ko": "태어남이 곧 수고의 삶에 들어서는 일이라면, 오늘의 수고는 잘못된 일이 아닙니다.",
+      "focus": "A hard condition is ... (보어 도치) / What else ... but ...? / enter on / toil"
+    },
+    {
+      "id": 3,
+      "english": "That thy coffer may be filled with money, thy soul is in a fever of anxiety.",
+      "paraphrase": "So that your money box may be filled, your soul is burning with anxiety.",
+      "pronunciation": "댓 다이 코퍼 메이 비 필드 위드 머니, 다이 소울 이즈 인 어 피버 오브 앵자이어티. (강세: THAT · COFfer · FILLED with MONey · SOUL · FEver of anXIety)",
+      "korean": "그대의 금고를 돈으로 채우려고, 그대의 영혼은 걱정으로 열이 오릅니다.",
+      "structure": "That thy coffer may be filled with money(목적 부사절), thy soul(주어) is(동사) in a fever of anxiety(보어).",
+      "grammar": "`that ... may ...`는 ‘~하도록·~하기 위해’의 목적절로, 여기서는 ‘금고를 돈으로 채우려고’라는 뜻입니다. `thy`는 `your`, `coffer`는 ‘금고·궤’입니다. `be in a fever of anxiety`는 ‘걱정으로 열이 오르다·몹시 초조해하다’라는 비유 표현입니다.",
+      "context": "시편의 ‘헛되이 분주하다’는 말을 이어받아, 밤낮으로 돈을 모으느라 근심하는 사람의 모습을 그립니다. 금고는 채워지지만 영혼은 걱정으로 앓는다는 것입니다.",
+      "application_en": "When I chase money until it fills my account, my soul can be the one that suffers.",
+      "application_ko": "통장을 채우려다 영혼이 앓고 있다면, 잠시 멈춰 무엇을 위해 모으는지 물어보세요.",
+      "focus": "That ... may ... (목적절) / thy / coffer / be in a fever of anxiety"
+    },
+    {
+      "id": 4,
+      "english": "Thou art heaping up treasure, and dost not know for whom thou gatherest it.",
+      "paraphrase": "You are piling up treasure, and you do not know who will end up with it.",
+      "pronunciation": "다우 아트 히핑 업 트레저, 앤드 더스트 낫 노 후 옴 다우 개더스트 잇. (강세: HEAPing UP · TREASure · NOT KNOW · FOR WHOM · GATHerest IT)",
+      "korean": "그대는 보물을 쌓아 두면서, 그것을 누구를 위해 모으는지도 모릅니다.",
+      "structure": "Thou(주어) art heaping up(현재진행) treasure(목적어), and(등위접속사) dost not know(동사) for whom thou gatherest it(의문사절 목적어).",
+      "grammar": "`heap up`은 ‘쌓아 올리다·모으다’입니다. `for whom`은 ‘누구를 위하여’로, 전치사가 의문사 앞에 나온 격식체입니다. `gatherest`는 `gather`의 고어 2인칭 단수형으로 주어 `thou`와 호응합니다.",
+      "context": "이 설교의 중심 문장입니다. 아우구스티누스는 시편 39:6의 ‘그는 재물을 모으나 누가 거둘지 알지 못한다’는 말씀을 되풀이하며, 죽으면 재물은 남고 모은 사람은 먼저 떠난다고 말합니다.",
+      "application_en": "I may be saving for myself or my children, yet I cannot be sure who will finally have it.",
+      "application_ko": "내 아이를 위해 모은다고 해도, 그 재물이 마침내 누구에게 남을지 저는 알지 못합니다.",
+      "focus": "art heaping up (현재진행) / for whom / gatherest (고어 2인칭 단수)"
+    },
+    {
+      "id": 5,
+      "english": "Thou fearest to put thy corn in the low earth, and wilt thou lose thy heart in the earth?",
+      "paraphrase": "You are afraid to put your grain in the low ground, yet will you let your heart be lost in the earth?",
+      "pronunciation": "다우 피어어스트 투 풋 다이 코언 인 더 로우 어스, 앤드 윌트 다우 루즈 다이 하트 인 더 어스? (강세: FEARest · PUT thy CORN · LOW EARTH · WILT thou · LOSE thy HEART · EARTH)",
+      "korean": "그대는 곡식을 낮은 땅에 두기를 두려워하면서, 어찌 그대의 마음은 땅속에 잃어버리려 합니까?",
+      "structure": "Thou(주어) fearest(동사) to put thy corn in the low earth(목적어), and(접속사) wilt thou(고어 의문 도치) lose(동사) thy heart in the earth(목적어)?",
+      "grammar": "`fear to do`는 ‘~하기를 두려워하다’입니다. `wilt thou ...?`는 `will you ...?`의 고어 의문형으로, 앞 절과 대조를 이루려고 조동사가 주어 앞에 나왔습니다. 여기서는 ‘~해 버리겠는가’라는 책망의 어조입니다.",
+      "context": "곡식은 습한 낮은 땅에 두면 썩는다는 농사 상식을 비유로 듭니다. 친구가 조언해 주면 곡식은 옮기면서, 정작 마음의 보물은 땅에 두고 썩게 두느냐고 묻는 대목입니다.",
+      "application_en": "I am careful about where I store my grain, so I should be even more careful where I store my heart.",
+      "application_ko": "곡식은 자리가 상하면 옮기면서, 마음이 머무는 자리는 별일 아니게 여기지 말아야 합니다.",
+      "focus": "fear to do / wilt thou ...? (고어 의문 도치) / thy corn / lose thy heart"
+    },
+    {
+      "id": 6,
+      "english": "But lay up for yourselves treasures in heaven, where no thief approacheth, nor moth corrupteth: For where your treasure is, there will your heart be also.",
+      "paraphrase": "Instead, store up treasures for yourselves in heaven, where no thief comes near and no moth destroys; for your heart will be where your treasure is.",
+      "pronunciation": "벗 레이 업 포 유어셀브즈 트레저z 인 헤븐, 웨어 노 시프 어프로치스, 노어 모스 코럽티스: 포어 웨어 유어 트레저 이즈, 데어 윌 유어 하트 비 올소. (강세: LAY UP · TREASures in HEAven · NO THIEF · NOR MOTH · WHERE your TREASure IS · HEART · ALso)",
+      "korean": "그러지 말고 하늘에 보물을 쌓아 두십시오. 거기에는 도둑이 다가오지 못하고 좀도 먹지 못합니다. 그대의 보물이 있는 곳에 그대의 마음도 있을 것이기 때문입니다.",
+      "structure": "But(전환) lay up(명령문) for yourselves(수혜자) treasures in heaven(목적어), where no thief approacheth, nor moth corrupteth(관계부사절), For(이유 접속사) where your treasure is(장소절), there will your heart be also(도치 주절).",
+      "grammar": "`lay up`은 ‘쌓아 두다·저축하다’입니다. `where`는 선행사 `heaven`을 받는 관계부사이고, 뒤의 `where`는 ‘~한 곳에’를 뜻하는 접속부사입니다. `approacheth`, `corrupteth`는 고어 3인칭 단수형(-eth)으로 `approaches`, `corrupts`에 해당합니다. `there will your heart be also`는 `there`가 문두에 와서 `will`이 주어 앞으로 나온 도치입니다.",
+      "context": "드디어 예수님의 말씀을 직접 인용하는 대목입니다. 아우구스티누스는 이 말씀이야말로 ‘오른편의 길’이며, 탐욕도 숨길 수 없을 만큼 분명한 권고라고 말합니다.",
+      "application_en": "My heart tends to follow what I keep storing up, so I want to store up what lasts.",
+      "application_ko": "마음은 쌓아 둔 것을 따라가기 쉬우니, 오늘은 오래 남는 것에 마음을 두고 싶습니다.",
+      "focus": "lay up for yourselves / where 관계부사·접속부사 / approacheth·corrupteth (-eth 고어) / there will + 도치"
+    },
+    {
+      "id": 7,
+      "english": "Thou shalt not lose what thou hast given away, but shalt follow what thou hast only sent before thee.",
+      "paraphrase": "What you have given away you will not lose; you will follow what you have only sent on ahead of you.",
+      "pronunciation": "다우 샬트 낫 루즈 왓 다우 해스트 기븐 어웨이, 벗 샬트 팔로우 왓 다우 해스트 온리 센트 비포어 디. (강세: NOT LOSE · GIVen aWAY · FOLlow · ONly SENT · beFORE thee)",
+      "korean": "그대는 내어 준 것을 잃지 않을 것입니다. 오히려 먼저 보내 둔 것을 뒤따라가게 될 것입니다.",
+      "structure": "Thou(주어) shalt not lose(동사) what thou hast given away(명사절 목적어), but(대조 접속사) shalt follow(동사 2) what thou hast only sent before thee(명사절 목적어).",
+      "grammar": "`thou shalt (not)`은 고어의 `you will (not)`로, 여기서는 약속의 어조입니다. `what`은 ‘~한 것’을 뜻하는 관계대명사입니다. `hast given`, `hast sent`는 현재완료이고, `before thee`는 ‘그대보다 먼저·그대 앞에’입니다.",
+      "context": "‘가난한 이에게 주고 하늘에 보물을 쌓으라’는 권고에 이어, 구제는 잃는 일이 아니라 하늘로 안전하게 옮겨 두는 일이라고 설명하는 문장입니다.",
+      "application_en": "What I give away in mercy is not lost; it is already waiting ahead of me.",
+      "application_ko": "자비로 내어 준 것은 사라지지 않고, 저보다 먼저 가서 기다리고 있습니다.",
+      "focus": "thou shalt (not) / what 관계대명사 / hast given·hast sent / before thee"
+    },
+    {
+      "id": 8,
+      "english": "What are the poor to whom we give, but our carriers, by whom we convey our goods from earth to heaven?",
+      "paraphrase": "Who are the poor we give to but our carriers, who move our goods from earth to heaven?",
+      "pronunciation": "왓 아 더 포어 투 훔 위 기브, 벗 어워 케리어z, 바이 훔 위 컨베이 어워 구드z 프롬 어스 투 헤븐? (강세: WHAT are the POOR · WE GIVE · OUR CARriers · CONvey our GOODS · EARTH to HEAven)",
+      "korean": "우리가 베푸는 가난한 이들은 누구입니까? 우리의 재산을 땅에서 하늘로 실어 주는 운반꾼들입니다.",
+      "structure": "What(보어) are(동사) the poor(주어) to whom we give(관계절), but our carriers(대조 보어), by whom we convey our goods from earth to heaven(관계절)?",
+      "grammar": "`What are A but B?`는 ‘A는 B가 아니고 무엇이겠는가’라는 수사 의문문으로, ‘A야말로 B다’라는 뜻입니다. `to whom`, `by whom`은 전치사가 관계대명사 앞에 나온 격식체입니다. `convey`는 ‘(물건을) 나르다·운송하다’입니다.",
+      "context": "가난한 이에게 주는 구제가 왜 하늘에 보물을 쌓는 일인지 설명하는 비유입니다. 가난한 이가 우리가 준 것을 먹어 없애는 것처럼 보여도, 실은 그것을 하늘로 날라 주는 운반꾼이라는 것입니다.",
+      "application_en": "When I give to someone in need, I am not losing what I give—I am sending it on ahead.",
+      "application_ko": "어려운 이에게 무언가를 줄 때, 그것은 없어지는 것이 아니라 미리 보내 두는 것입니다.",
+      "focus": "What are A but B? / to whom·by whom (전치사 + 관계대명사) / convey"
+    },
+    {
+      "id": 9,
+      "english": "He hath received it, who gave thee wherewith to give. He hath received it, who in the end will give His Own Self to thee.",
+      "paraphrase": "The One who gave you the means to give has received it. The One who will finally give you Himself has received it.",
+      "pronunciation": "히 해스 리시브드 잇, 후 게이브 디 웨어위드 투 기브. 히 해스 리시브드 잇, 후 인 디 엔드 윌 기브 히즈 오운 셀프 투 디. (강세: HATH reCEIVED it · GAVE thee · whereWITH to GIVE · in the END · HIS OWN SELF · TO thee)",
+      "korean": "그대에게 줄 수 있는 것을 주신 분이 그것을 받으셨습니다. 마침내 그 몸을 친히 그대에게 주실 분이 그것을 받으셨습니다.",
+      "structure": "He(주어) hath received(동사) it(목적어), who gave thee wherewith to give(분리된 관계절). He(주어) hath received(동사) it(목적어), who in the end will give His Own Self to thee(분리된 관계절).",
+      "grammar": "`He ..., who ...`는 관계절이 주어 `He`와 떨어져 뒤에 온 강조적 어순입니다. `hath received`는 현재완료 `has received`입니다. `wherewith to give`는 ‘그것으로 줄 수 있는 것·줄 수단’을 뜻하며, `give His Own Self to thee`는 ‘그분 자신을 그대에게 주시다’입니다.",
+      "context": "‘내가 주렸는데 너희가 내게 먹을 것을 주었다’(마태복음 25:35)는 심판의 말씀을 풀어 가는 대목입니다. 가난한 이에게 준 것은 그리스도께서 받으셨고, 그리스도께서는 마침내 자신을 다 주실 분이라고 고백합니다.",
+      "application_en": "Any kindness done to someone in need reaches Christ Himself, who has already given me everything.",
+      "application_ko": "어려운 이에게 한 작은 친절은 그리스도께 닿고, 그분은 이미 저에게 자신을 주셨습니다.",
+      "focus": "He ..., who ... (분리된 관계절) / hath received / wherewith to give / His Own Self"
+    },
+    {
+      "id": 10,
+      "english": "As water quencheth fire, so alms quencheth sin.",
+      "paraphrase": "Just as water puts out fire, so giving to the poor puts out sin.",
+      "pronunciation": "애즈 워터 퀜치스 파이어, 소 암즈 퀜치스 신. (강세: AS WATER · QUENCHeth FIRE · SO ALMS · QUENCHeth SIN)",
+      "korean": "물이 불을 끄듯이, 구제가 죄를 끕니다.",
+      "structure": "As water(부사절 주어) quencheth(동사) fire(목적어), so alms(주절 주어) quencheth(동사) sin(목적어).",
+      "grammar": "`As A, so B`는 ‘A가 그렇듯이 B도 그렇다’는 비례 표현입니다. `quencheth`는 `quench`(불을 끄다·없애다)의 고어 3인칭 단수형입니다. `alms`는 단수·복수 형태가 같은 단어로 ‘구제·자선’을 뜻합니다.",
+      "context": "아우구스티누스는 집회서(3:30)의 말씀을 인용하며, 구제가 죄를 덮어 주는 일이라고 말합니다. 이어 ‘가난한 이의 마음에 구제를 집어넣어 두면 그것이 너를 위해 간구하리라’는 말씀도 덧붙입니다.",
+      "application_en": "A small act of mercy can put out a fire of sin that I could not quench on my own.",
+      "application_ko": "작은 자비의 행동이, 제 힘으로는 끌 수 없는 죄의 불을 끌 수 있습니다.",
+      "focus": "As A, so B / quench (quencheth) / alms (단수·복수 동형)"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "toil",
+      "pos": "명사",
+      "pronunciation": "토일 (강세: 토일)",
+      "meaning": "고된 노동, 수고",
+      "hint": "hard, tiring work",
+      "example_en": "What else is it to be born, but to enter on a life of toil?",
+      "example_ko": "태어난다는 것은 곧 수고의 삶에 들어선다는 것 말고 또 무엇이겠습니까?"
+    },
+    {
+      "word": "vanity",
+      "pos": "명사",
+      "pronunciation": "밴어티 (강세: 밴)",
+      "meaning": "헛됨, 허무",
+      "hint": "emptiness; something that has no lasting worth",
+      "example_en": "He walks in the image of truth, and will be disquieted in the counsel of vanity.",
+      "example_ko": "그는 진리의 형상 안을 걷지만, 허무한 꾀 속에서 분주합니다."
+    },
+    {
+      "word": "disquieted",
+      "pos": "형용사",
+      "pronunciation": "디스콰이어티드 (강세: 콰이)",
+      "meaning": "불안해하는, 마음이 소란한",
+      "hint": "anxious; restless and troubled in mind",
+      "example_en": "Thou art disquieted in vain.",
+      "example_ko": "그대는 헛되이 분주합니다."
+    },
+    {
+      "word": "coffer",
+      "pos": "명사",
+      "pronunciation": "코퍼 (강세: 코)",
+      "meaning": "금고, 돈궤",
+      "hint": "a strong box for keeping money or valuables",
+      "example_en": "That thy coffer may be filled with money, thy soul is in a fever of anxiety.",
+      "example_ko": "그대의 금고를 돈으로 채우려고, 그대의 영혼은 걱정으로 열이 오릅니다."
+    },
+    {
+      "word": "heap up",
+      "pos": "동사구",
+      "pronunciation": "힙 업 (강세: 힙)",
+      "meaning": "쌓아 올리다, 잔뜩 모으다",
+      "hint": "to pile something up in a large amount",
+      "example_en": "Thou art heaping up treasure, and dost not know for whom thou gatherest it.",
+      "example_ko": "그대는 보물을 쌓아 두면서, 그것을 누구를 위해 모으는지도 모릅니다."
+    },
+    {
+      "word": "corrupt",
+      "pos": "동사",
+      "pronunciation": "커럽트 (강세: 럽)",
+      "meaning": "부패시키다, 못 쓰게 하다",
+      "hint": "to decay or spoil something",
+      "example_en": "where no thief approacheth, nor moth corrupteth",
+      "example_ko": "도둑이 다가오지 못하고 좀도 먹지 못하는 곳"
+    },
+    {
+      "word": "approach",
+      "pos": "동사",
+      "pronunciation": "어프로치 (강세: 프로)",
+      "meaning": "다가오다, 접근하다",
+      "hint": "to come near to a place or person",
+      "example_en": "But lay up for yourselves treasures in heaven, where no thief approacheth, nor moth corrupteth",
+      "example_ko": "그러지 말고 하늘에 보물을 쌓아 두십시오. 거기에는 도둑이 다가오지 못하고 좀도 먹지 못합니다."
+    },
+    {
+      "word": "convey",
+      "pos": "동사",
+      "pronunciation": "컨베이 (강세: 베이)",
+      "meaning": "(물건을) 나르다, 옮기다",
+      "hint": "to carry or move something to another place",
+      "example_en": "What are the poor to whom we give, but our carriers, by whom we convey our goods from earth to heaven?",
+      "example_ko": "우리가 베푸는 가난한 이들은 누구입니까? 우리의 재산을 땅에서 하늘로 실어 주는 운반꾼들입니다."
+    },
+    {
+      "word": "alms",
+      "pos": "명사",
+      "pronunciation": "암즈 (l 묵음 · 강세: 암즈)",
+      "meaning": "구제, 자선(금품)",
+      "hint": "money or gifts given to people in need",
+      "example_en": "As water quencheth fire, so alms quencheth sin.",
+      "example_ko": "물이 불을 끄듯이, 구제가 죄를 끕니다."
+    },
+    {
+      "word": "quench",
+      "pos": "동사",
+      "pronunciation": "퀜치 (강세: 퀜치)",
+      "meaning": "끄다, 없애다",
+      "hint": "to put out a fire; to stop something burning",
+      "example_en": "As water quencheth fire, so alms quencheth sin.",
+      "example_ko": "물이 불을 끄듯이, 구제가 죄를 끕니다."
+    }
+  ],
+  "shadowing": {
+    "tip": "아우구스티누스의 19세기 영어 번역문에는 `thou art`, `dost not`, `hath`, `knoweth`, `gatherest`, `approacheth`, `quencheth` 같은 고어와 -eth 어미가 남아 있습니다. 현대어로 바꿔 생각하며 읽되, 소리 내어 읽을 때는 `Whosoever thou art` / `What else is it to be born` / `there will your heart be also`처럼 호흡이 끊기는 곳을 표시하고, `earth`와 `heart`의 모음 구분에 신경 써 보세요.",
+    "steps": [
+      "0.75x 속도로 원문을 들으며 `thou art`(you are), `dost`(do), `hath`(has) 같은 고어 표현은 현대어 뜻을 떠올리며 따라 읽습니다.",
+      "`Whosoever thou art that art thinking of to-morrow`처럼 긴 주어-관계절 부분은 `/` 지점에서 한 번 끊어 호흡합니다.",
+      "`there will your heart be also`처럼 도치된 부분은 `your heart`에 힘을 주어 두 번 읽고, `earth` /ɜːrθ/와 `heart` /hɑːrt/의 발음을 구분해 봅니다.",
+      "10문장을 모두 체크하면 오늘의 DAY가 완료로 기록됩니다."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "아우구스티누스가 ‘큰 헛됨’이라고 말한 것으로, 가장 적절한 것은?",
+      "options": [
+        "아버지가 자식을 위해 재물을 모으려는 자연스러운 마음",
+        "곧 죽을 사람이 또 곧 죽을 사람들을 위해 보물을 쌓아 두는 일",
+        "곡식을 습한 낮은 땅에 묻어서 썩게 하는 일",
+        "가난한 이에게 구제를 베풀어 하늘에 보물을 쌓는 일"
+      ],
+      "answer": 1,
+      "explanation": "아우구스티누스는 자식을 위해 모으는 것이 자연스러운 정이라고 인정하면서도, ‘곧 죽을 사람이 곧 죽을 사람들을 위해 쌓아 두는 일은 오히려 큰 헛됨’이라고 말합니다. `one who must soon die is laying up for those who must soon die also.`"
+    },
+    {
+      "question": "이 설교에서 아우구스티누스가 ‘우리가 구제하는 가난한 이들’이라고 부른 말은?",
+      "options": [
+        "하늘의 심판을 알려 주는 증인들",
+        "우리 대신 죄를 지고 가는 대리자들",
+        "우리의 재산을 땅에서 하늘로 실어 주는 운반꾼들",
+        "우리의 마음을 땅에 붙잡아 두는 사자들"
+      ],
+      "answer": 2,
+      "explanation": "그는 `our carriers, by whom we convey our goods from earth to heaven`이라고 말합니다. 가난한 이에게 준 것은 없어지는 것이 아니라, 그가 그것을 먹어 양식으로 삼음으로써 하늘로 날라 주는 것과 같습니다."
+    },
+    {
+      "question": "“For where your treasure is, there will your heart be also.”에 대한 이 설교의 설명으로 가장 적절한 것은?",
+      "options": [
+        "보물이 있는 곳에 마음도 따라가므로, 마음을 지키려면 보물을 하늘에 쌓아 두어야 한다.",
+        "보물이 많을수록 마음이 넓어지므로 재물을 부지런히 모아야 한다.",
+        "보물은 땅에 두는 것이 안전하므로 마음을 땅에 머물게 해야 한다.",
+        "마음이 하늘에 있으면 보물은 어디에 두든 상관없다."
+      ],
+      "answer": 0,
+      "explanation": "그는 곡식을 낮은 땅에 두면 썩는 줄 알면서 마음은 땅에 잃어버린 채 산다고 지적하며, 마음을 하늘로 들어 올려 썩지 않게 하라고 말합니다. `Where thy treasure is, there will thy heart be also.`"
+    }
+  ],
+  "closing": "오늘 하루, ‘내가 모으느라 마음이 빼앗기는 것’ 하나를 적어 보고, 그 반대 방향으로 누군가에게 작게 베풀 수 있는 일 한 가지를 정해 실천해 보세요."
+}
