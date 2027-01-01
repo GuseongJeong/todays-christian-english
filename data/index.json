@@ -6,8 +6,8 @@
     "description": "매일 영어 공부하고 싶은데 이왕이면 말씀으로 배우고 싶어서 만든 본격 크리스천 영어 채널",
     "short_description": "공개 도메인 고전 설교로 매일 10문장을 배우는 크리스천 영어 아카이브",
     "start_date": "2026-12-26",
-    "featured_day": 9,
-    "updated": "2027-01-01",
+    "featured_day": 10,
+    "updated": "2027-01-02",
     "language": "ko",
     "license_note": "설교 원문과 성경 번역은 공개 도메인이며, 한국어 번역·해설·학습 자료는 이 사이트의 새 저작물입니다."
   },
@@ -18,7 +18,7 @@
       "name_ko": "찰스 H. 스펄전",
       "dates": "1834–1892",
       "tradition": "영국 침례교",
-      "days": [1]
+      "days": [1, 10]
     },
     {
       "id": "moody",
@@ -297,6 +297,29 @@
       "excerpt": "But lay up for yourselves treasures in heaven, where no thief approacheth, nor moth corrupteth: For where your treasure is, there will your heart be also.",
       "excerpt_ko": "그러지 말고 하늘에 보물을 쌓아 두십시오. 거기에는 도둑이 다가오지 못하고 좀도 먹지 못합니다. 그대의 보물이 있는 곳에 그대의 마음도 있을 것이기 때문입니다.",
       "file": "data/days/009.json"
+    },
+    {
+      "day": 10,
+      "id": "010",
+      "title": "걷게 하는 것은 눈이 아니라 믿음이다",
+      "subtitle": "Faith Versus Sight",
+      "preacher_id": "spurgeon",
+      "preacher": "Charles H. Spurgeon",
+      "preacher_ko": "찰스 H. 스펄전",
+      "dates": "1834–1892",
+      "tradition": "영국 침례교",
+      "sermon_title": "Faith Versus Sight",
+      "scripture": "2 Corinthians 5:7",
+      "scripture_ko": "고린도후서 5:7",
+      "scripture_translation": "WEB",
+      "preached_label": "1866년 12월 31일 저녁 (한 해의 마지막 날)",
+      "difficulty": 3,
+      "difficulty_label": "중급–고급 · B2",
+      "study_minutes": 30,
+      "tags": ["믿음", "보이는 것", "인내"],
+      "excerpt": "But it is a very manly thing to believe something which you cannot see.",
+      "excerpt_ko": "하지만 보이지 않는 것을 믿는 일은 참으로 어른다운 일입니다.",
+      "file": "data/days/010.json"
     }
   ]
 }

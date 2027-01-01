@@ -1,0 +1,319 @@
+{
+  "day": 10,
+  "id": "010",
+  "title": "걷게 하는 것은 눈이 아니라 믿음이다",
+  "subtitle": "Faith Versus Sight",
+  "preacher": {
+    "id": "spurgeon",
+    "name": "Charles H. Spurgeon",
+    "name_ko": "찰스 H. 스펄전",
+    "dates": "1834–1892",
+    "death_year": 1892,
+    "tradition": "영국 침례교 · Metropolitan Tabernacle",
+    "tradition_short": "영국 침례교",
+    "era": "빅토리아 시대"
+  },
+  "sermon": {
+    "title": "Faith Versus Sight",
+    "title_ko": "믿음 대(對) 보는 것 — 보이는 대로가 아니라 믿음으로 걷기",
+    "preached": "1866-12-31",
+    "preached_label": "1866년 12월 31일 저녁 (한 해의 마지막 날)",
+    "venue": "Metropolitan Tabernacle, Newington, London",
+    "published": "The Metropolitan Tabernacle Pulpit, Vol. 12, No. 677 (1866년 설교 · 1867년 간행, Passmore & Alabaster, London) · 교차 검증: The Sermon Archive “Faith Versus Sight” 전사본",
+    "scripture": "2 Corinthians 5:7",
+    "scripture_ko": "고린도후서 5:7",
+    "scripture_translation": "WEB",
+    "source_url": "https://www.spurgeon.org/sermons/faith-versus-sight/",
+    "source_label": "The Spurgeon Library — Faith Versus Sight (No. 677, The Metropolitan Tabernacle Pulpit, Vol. 12)",
+    "source_detail": "스펄전이 고린도후서 5:7의 “우리는 믿음으로 걷고 보는 것으로 걷지 않는다”는 말씀으로 1866년 마지막 날 저녁 메트로폴리탄 타버너클에서 전한 설교입니다. 이 페이지의 원문은 The Spurgeon Library(spurgeon.org)가 공개한 The Metropolitan Tabernacle Pulpit 제12권 No. 677(1866년 설교, 1867년 간행, 공개 도메인) 본문이며, 같은 설교를 담은 The Sermon Archive 전사본과 단어 단위로 교차 대조했습니다. CCEL의 XML/HTML 마크업과 현대 서문은 사용하지 않았고, 현대어 요약·한국어 번역·해설은 새로 작성했습니다."
+  },
+  "public_domain": {
+    "badge": "100% Public Domain",
+    "author_died": 1892,
+    "basis": "저자 사망 1892년 · 1866년 설교 · The Metropolitan Tabernacle Pulpit 제12권(1867년 간행) 공개 도메인 · The Spurgeon Library(spurgeon.org)·The Sermon Archive 교차 대조 · 한국 사후 70년 보호기간 및 미국 pre-1931 기준 공개 도메인"
+  },
+  "difficulty": {
+    "level": 3,
+    "label": "중급–고급",
+    "cefr": "B2",
+    "study_minutes": 30
+  },
+  "summary": "스펄전은 고린도후서 5:7의 “우리는 믿음으로 걷고 보는 것으로 걷지 않는다”는 말씀에서 ‘걷기’의 의미를 풀어냅니다. 걷기는 생명이 있음을 보여 주는 자세이며, 멈추지 않고 나아가는 활동이자 인내이고, 일상의 평범한 행동 하나하나를 믿음으로 해 나가는 일입니다. 이어 그는 보는 대로 걷는 원리와 믿음으로 걷는 원리를 대조합니다. 눈에 보이는 대로 사는 것은 아이 같은 태도이고, 눈은 얼마든지 잘못 보며, 어두워지면 무너지지만, 보이지 않는 것을 믿는 일은 성숙한 사람의 몫이고 어둠 속에서 가장 빛납니다. 마지막으로 그는 두 원리를 절대 섞지 말라고 경고하고, 바른 믿음을 가르쳐 달라는 기도로 설교를 맺습니다.",
+  "verse": {
+    "reference": "2 Corinthians 5:7",
+    "reference_ko": "고린도후서 5:7",
+    "translation": "WEB",
+    "english": "For we walk by faith, not by sight.",
+    "korean": "우리는 보는 것으로 걷지 않고, 믿음으로 걷습니다.",
+    "reflection": "오늘 ‘보이는 것’만으로 판단하고 싶어지는 순간을 하나 떠올려 보고, 그 자리에서 믿음으로 한 걸음 내디뎌 보세요."
+  },
+  "key_sentences": [
+    {
+      "id": 1,
+      "english": "Walking is, of course, a posture which implies the possession of life.",
+      "paraphrase": "Walking, of course, is a posture that shows a person possesses life.",
+      "pronunciation": "워킹 이즈, 오브 코스, 어 포스처 위치 임플라이즈 더 퍼제션 오브 라이프. (강세: WALKing · of COURSE · POS·ture · imPLIES · posSESsion · LIFE)",
+      "korean": "걷는다는 것은 당연히 생명을 가졌음을 함축하는 자세입니다.",
+      "structure": "Walking(동명사 주어) is(동사) of course(삽입 부사구) a posture(보어) which implies the possession of life(관계절, a posture 수식).",
+      "grammar": "`Walking`은 문장의 주어로 쓰인 동명사입니다. `of course`는 ‘당연히’라는 뜻으로 문장 중간에 들어간 삽입구입니다. `which implies ...`는 `a posture`를 꾸미는 주격 관계절이고, `imply`는 ‘~을 함축하다, 은근히 뜻하다’입니다. `the possession of life`는 ‘생명의 소유’, 곧 ‘생명을 가지고 있음’을 뜻합니다.",
+      "context": "설교의 첫 대지 ‘걷는다는 자세’의 첫 문장입니다. 스펄전은 사도 바울의 ‘우리는 믿음으로 걷는다’는 말에서 먼저 ‘걷기’에 주목합니다. 죽은 사람은 앉히거나 세워 둘 수는 있어도 걸을 수는 없듯, 걷는 자리에는 먼저 생명이 있어야 한다고 말하며, ‘우리 안에 하나님의 생명이 있는가’를 첫 질문으로 던집니다.",
+      "application_en": "Walking with God is not just a pose; it shows that His life is at work in me.",
+      "application_ko": "하나님과 함께 걷는 것은 겉모습이 아니라, 그분의 생명이 내 안에서 살아 움직이고 있다는 증거입니다.",
+      "focus": "of course / which implies / the possession of life"
+    },
+    {
+      "id": 2,
+      "english": "I think, however, that by the term “walk” the apostle meant to signify, that, in the ordinary and customary actions of life, we are actuated by faith.",
+      "paraphrase": "But I think that when the apostle said “walk,” he meant that faith moves us in our everyday, ordinary actions.",
+      "pronunciation": "아이 씽크, 하우에버, 댓 바이 더 텀 “워크” 디 어파슬 멘트 투 시그니파이, 댓, 인 디 오더너리 앤 커스터머리 애크션즈 오브 라이프, 위 아 애츄에이티드 바이 페이스. (강세: THINK · howEVer · TERM · aPOS·tle · meant · SIG·nify · OR·di·na·ry · CUS·to·ma·ry · AC·tions · AC·tu·a·ted · FAITH)",
+      "korean": "그러나 제 생각에는, 사도가 ‘걷다’라는 말로 뜻한 것은, 우리가 보통이고 일상적인 삶의 행동 속에서 믿음에 의해 움직인다는 것입니다.",
+      "structure": "I think(주절) / however(삽입 부사) / that ... the apostle meant to signify(목적어절) / that ... we are actuated by faith(목적어절, signify의 내용).",
+      "grammar": "`by the term “walk”`는 ‘walk라는 말로(라는 표현을 통해)’라는 뜻입니다. `mean to signify`는 ‘~을 뜻하다, 가리키다’이고, 그 내용은 뒤의 `that`절이 받습니다. `be actuated by`는 ‘~에 의해 움직이다, 추동되다’라는 수동태 표현으로, 여기서는 믿음이 우리를 움직여 행하게 한다는 뜻입니다. `ordinary and customary`는 뜻이 가까운 두 형용사를 겹쳐 ‘보통이고 일상적인’을 강조합니다.",
+      "context": "스펄전은 ‘걷는다’를 아이들의 뛰어놀기나 영웅적인 비약이 아니라 ‘평소의 걷기’로 설명합니다. 옷을 짓든 밥을 짓든, 삶의 보통 행동 하나하나 속에서 믿음이 사람을 움직인다는 것이 이 대지의 핵심입니다.",
+      "application_en": "Faith is not only for big decisions; it is meant to move me in my ordinary daily actions.",
+      "application_ko": "믿음은 큰 결정을 내릴 때만 쓰는 것이 아닙니다. 오늘의 평범한 일상 속에서 나를 움직이는 원리여야 합니다.",
+      "focus": "by the term “walk” / meant to signify / are actuated by faith"
+    },
+    {
+      "id": 3,
+      "english": "When a man goes along a step or two and then stops, or returns, we do not call that walking.",
+      "paraphrase": "If someone takes a step or two and then stops or turns back, we do not call that walking.",
+      "pronunciation": "웬 어 맨 고즈 얼롱 어 스텝 오어 투 앤 뎬 스탑스, 오어 리턴즈, 위 두 낫 콜 댓 워킹. (강세: GOES · STEP · TWO · STOPS · reTURNS · NOT · CALL · WALKing)",
+      "korean": "한 사람이 한두 걸음 나아가다 멈추거나 되돌아오면, 우리는 그것을 걷는다고 하지 않습니다.",
+      "structure": "When a man goes along a step or two and then stops, or returns(시간 부사절) / we(주어) do not call(동사) that(목적어) walking(목적격보어).",
+      "grammar": "`go along`은 ‘앞으로 나아가다, 계속 걷다’입니다. `a step or two`는 ‘한두 걸음’이라는 관용적 표현입니다. `call A B`는 ‘A를 B라고 부르다’라는 5형식 구조로, 여기서는 `that`(그것)을 `walking`이라고 부르지 않는다는 뜻입니다.",
+      "context": "스펄전은 걷기를 ‘활동’에 이어 ‘나아감(진보)’과 ‘인내’로 설명합니다. 몇 걸음 걷다 멈추거나 돌아서는 것은 걷기라 불릴 수 없으며, 신자는 끝까지 계속 나아가야 한다고 말합니다.",
+      "application_en": "Real walking with God means getting up again and again, not stopping after a step or two.",
+      "application_ko": "진짜 걷는 삶은 한두 걸음 가다 멈추는 것이 아니라, 넘어져도 다시 일어나 계속 걷는 것입니다.",
+      "focus": "goes along / a step or two / call that walking (5형식)"
+    },
+    {
+      "id": 4,
+      "english": "The most of men, all men, indeed, naturally walk by sight.",
+      "paraphrase": "Most people—in fact, all people—naturally walk by sight.",
+      "pronunciation": "더 모스트 오브 멘, 올 멘, 인디드, 내추럴리 웍 바이 사이트. (강세: MOST · ALL · inDEED · NAT·u·ral·ly · WALK · SIGHT)",
+      "korean": "사람들은 대부분, 아니 실상 모든 사람이 본래 보이는 대로 걷습니다.",
+      "structure": "The most of men(주어) / all men, indeed(동격·강조 삽입구) / naturally(부사) walk(동사) by sight(방법 부사구).",
+      "grammar": "`the most of men`은 ‘사람들 대부분’이라는 뜻입니다(현대 영어에서는 보통 `most people`). `all men, indeed`는 앞말을 바꿔 말하며 강조하는 동격 삽입구입니다. `naturally`는 ‘본래, 천성적으로’, `walk by sight`는 ‘보는 것에 의지해 걷다’입니다. 뒤에 나오는 `walk by faith`(믿음으로 걷다)와 짝을 이룹니다.",
+      "context": "둘째 대지 ‘두 원리의 대조’가 시작되는 문장입니다. 스펄전은 먼저 모든 사람이 천성적으로 ‘보는 대로’ 걷는다고 인정합니다. 세상은 그것을 현명함으로 여기지만, 그리스도인은 그 정반대에 서 있다고 말합니다.",
+      "application_en": "By default I trust only what I can see; I need to notice when I am doing that.",
+      "application_ko": "나는 아무 생각 없이 보이는 것만 믿게 됩니다. 내가 정말 ‘보이는 대로’ 걷고 있지 않은지 돌아보세요.",
+      "focus": "the most of men / all men, indeed / naturally"
+    },
+    {
+      "id": 5,
+      "english": "He has learned a great many things in this world, and he has discovered that his eyes may be very greatly mistaken at times.",
+      "paraphrase": "Growing up, he has learned many things and found that his eyes can be badly wrong sometimes.",
+      "pronunciation": "히 해즈 런드 어 그레이트 매니 씽즈 인 디스 월드, 앤 히 해즈 디스커버드 댓 히즈 아이즈 메이 비 베리 그레이트리 미스테이큰 앳 타임즈. (강세: LEARNED · GREAT · MAN·y · disCOV·ered · EYES · great·ly · misTAKen · TIMES)",
+      "korean": "그는 이 세상에서 많은 것을 배우며, 자기 눈이 때로는 크게 잘못 볼 수 있다는 것을 깨달았습니다.",
+      "structure": "He(주어) has learned(동사 1) a great many things(목적어) in this world(부사구), and(등위) he(주어) has discovered(동사 2) that his eyes may be very greatly mistaken at times(목적어절).",
+      "grammar": "`has learned`와 `has discovered`는 현재완료로, 어른이 될 때까지 쌓아 온 배움과 깨달음을 나타냅니다. `a great many things`는 ‘아주 많은 것들’입니다. `may be ... mistaken`은 ‘~일 수 있다’는 가능성과 ‘잘못 판단하다’는 뜻을 더한 표현이고, `at times`는 ‘때때로’입니다.",
+      "context": "스펄전은 아이는 보이는 대로 판단하지만, 어른은 눈이 얼마든지 속일 수 있음을 배우게 된다고 말합니다. 별이 빠르게 움직이는 것처럼 보이는 것은 구름 때문이고, 해가 뜨고 지는 것처럼 보이는 것은 땅이 도는 것이라는 예를 듭니다.",
+      "application_en": "My eyes can be sincerely wrong, so I should check my first impressions against what is true.",
+      "application_ko": "내 눈은 성실하게 틀릴 수 있습니다. 첫인상과 첫 판단을 진리 앞에서 한 번 더 점검해 보세요.",
+      "focus": "has learned / a great many / may be ... mistaken at times"
+    },
+    {
+      "id": 6,
+      "english": "But it is a very manly thing to believe something which you cannot see.",
+      "paraphrase": "Yet it is a truly grown-up thing to believe in something you cannot see.",
+      "pronunciation": "벗 잇 이즈 어 베리 맨리 씽 투 빌리브 썸씽 위치 유 캐낫 시. (강세: MAN·ly · beLIEVE · CAN·not · SEE)",
+      "korean": "하지만 보이지 않는 것을 믿는 일은 참으로 어른다운 일입니다.",
+      "structure": "But(전환) / it(가주어) is a very manly thing(보어) / to believe something which you cannot see(진주어, which절은 something 수식).",
+      "grammar": "`It is + 명사 + to부정사`의 가주어·진주어 구문입니다. `manly`는 ‘남자다운, 성숙한 어른다운’이라는 뜻으로, 앞에 나온 `childish`(아이 같은)와 짝을 이룹니다. `something which you cannot see`는 ‘보이지 않는 무언가’이고, 목적격 관계대명사 `which`는 생략할 수도 있습니다.",
+      "context": "아이 같은 원리인 ‘보는 대로 판단하기’와 달리, 보이지 않는 땅이 있다고 믿고 배를 띄운 콜럼버스처럼, 보이지 않는 것을 믿는 일은 참으로 성숙한 사람의 몫이라고 스펄전은 말합니다.",
+      "application_en": "It is not childish to trust what I cannot yet see; it is a sign of growing up in Christ.",
+      "application_ko": "아직 보이지 않는 것을 신뢰하는 것은 어리석은 일이 아니라, 그리스도 안에서 자라 가는 성숙의 표지입니다.",
+      "focus": "It is ... thing to believe / which you cannot see"
+    },
+    {
+      "id": 7,
+      "english": "Let me say, again, that walking by sight is such a very deceptive way of walking.",
+      "paraphrase": "Let me repeat: walking by sight is a terribly misleading way to walk.",
+      "pronunciation": "렛 미 세이, 어겐, 댓 워킹 바이 사이트 이즈 서치 어 베리 디셉티브 웨이 오브 워킹. (강세: SAY · aGAIN · SIGHT · SUCH · deCEP·tive · WAY · WALKing)",
+      "korean": "다시 말하지만, 보는 대로 걷는 것은 참으로 몹시 속기 쉬운 걷기 방식입니다.",
+      "structure": "Let me say, again(명령형 삽입구) / that walking by sight is such a very deceptive way of walking(목적어절, such ... way 강조).",
+      "grammar": "`Let me say, again`은 ‘다시 말씀드리자면’이라는 문장 삽입 표현입니다. `such a + 형용사 + 명사`는 ‘참으로 ~한 …’이라는 강조 구문입니다. `a way of walking`은 ‘걷는 방식’이고, 앞의 `walking by sight`는 ‘보는 대로 걷는 일’을 가리킵니다.",
+      "context": "스펄전은 눈으로만 판단하는 삶이 얼마나 속기 쉬운지 설명합니다. 눈이 스스로 보는 것이 아니라 마음이 눈을 통해 본다는 것이며, 미끼를 삼킨 물고기처럼 보이는 대로 살면 보이지 않는 위험에 빠진다고 경고합니다.",
+      "application_en": "A path that looks safe right now can still deceive me; I need more than my eyes to choose it.",
+      "application_ko": "지금 안전해 보이는 길도 나를 속일 수 있습니다. 길을 고를 때 눈만으로 판단하지 마세요.",
+      "focus": "such a very deceptive way of walking / let me say, again"
+    },
+    {
+      "id": 8,
+      "english": "It is a strange principle to die with, but, let me say, on the other hand, that the principle of faith does best in the dark.",
+      "paraphrase": "That is a strange rule to hold on to when you die; yet, on the other hand, faith works best in the dark.",
+      "pronunciation": "잇 이즈 어 스트레인지 프린서플 투 다이 위드, 벗, 렛 미 세이, 온 더 아더 핸드, 댓 더 프린서플 오브 페이스 더즈 베스트 인 더 다크. (강세: STRANGE · DIE · OTHER · FAITH · BEST · DARK)",
+      "korean": "그 원리를 안고 죽기에는 참으로 이상하지만, 반대로 말하자면, 믿음의 원리는 어둠 속에서 가장 잘 작동합니다.",
+      "structure": "It(가주어) is a strange principle to die with(진주어), but(전환) ... let me say ... that the principle of faith(주어) does best(동사) in the dark(부사구).",
+      "grammar": "`It is a strange principle to die with`는 ‘죽을 때까지 지니고 가기에는 이상한 원리’라는 뜻으로, `to die with`가 `principle`을 뒤에서 꾸밉니다. `on the other hand`는 ‘다른 한편으로는, 반대로’입니다. `do best in the dark`는 직역하면 ‘어둠 속에서 가장 잘하다’로, ‘어두울 때 가장 제 몫을 한다’는 뜻입니다.",
+      "context": "보는 대로 걷는 원리는 낮에는 그럴듯하지만 죽음의 자리에서는 무너집니다. 반면 믿음은 어둠 속에서 가장 빛납니다. 스펄전은 환한 날보다 앞이 보이지 않을 때 믿음의 원리가 참으로 힘을 낸다고 고백합니다.",
+      "application_en": "Faith shows its true strength not on bright days but when I cannot see the way.",
+      "application_ko": "믿음의 진짜 힘은 환한 날이 아니라 앞이 보이지 않는 날에 드러납니다.",
+      "focus": "on the other hand / does best in the dark / to die with"
+    },
+    {
+      "id": 9,
+      "english": "The principles themselves are antagonistic to one another, and yet there are some Christians who attempt it.",
+      "paraphrase": "The two principles themselves are opposed to each other, yet some Christians still try to mix them.",
+      "pronunciation": "더 프린서플즈 뎀셀브즈 아 앤태거니스틱 투 원 어나더, 앤 옛 데어 아 썸 크리스천즈 후 어템프트 잇. (강세: PRIN·ciples · themSELVES · an·ta·goNIS·tic · an·OTHER · YET · CHRIS·tians · atTEMPT)",
+      "korean": "그 두 원리는 서로 적대적이지만, 그런데도 그것을 시도하는 그리스도인들이 있습니다.",
+      "structure": "The principles themselves(주어, 재귀대명사 강조) are(동사) antagonistic to one another(보어), and yet(전환) there are some Christians(유도 구문) who attempt it(관계절).",
+      "grammar": "`themselves`는 주어를 강조하는 재귀대명사로 ‘그 원리들 자체가’입니다. `be antagonistic to`는 ‘~에 적대적이다, 서로 맞서다’라는 뜻이고, `one another`는 ‘서로’입니다. `there are ... who ...`는 ‘~하는 사람들이 있다’라는 구문이며, `it`은 앞의 ‘두 원리를 섞는 일’을 가리킵니다.",
+      "context": "셋째 대지 ‘경고’에서 스펄전은 두 원리를 절대 섞지 말라고 말합니다. 예를 들어 ‘사업이 잘되니 하나님이 나를 사랑하신다’는 말은 앞은 믿음이지만 뒤는 형편을 보는 것인데, 그는 이렇게 두 원리를 섞는 것을 동쪽과 서쪽을 동시에 가려는 것과 같다고 비판합니다.",
+      "application_en": "I can say I trust God while still measuring His love by my circumstances; I must not mix the two.",
+      "application_ko": "입으로는 하나님을 믿는다면서 형편으로 사랑을 재는 일은 두 원리를 섞는 것입니다. 그 혼합을 경계하세요.",
+      "focus": "themselves / antagonistic to / one another / attempt it"
+    },
+    {
+      "id": 10,
+      "english": "May God teach us faith on the right principle, and may we walk by it, and not by sight, and then the Lord shall give us that reward which is given to those who walk by faith in the living God.",
+      "paraphrase": "May God teach us faith built on the right foundation, and may we walk by it rather than by sight; then the Lord will give us the reward given to those who walk by faith in the living God.",
+      "pronunciation": "메이 갓 티치 어스 페이스 온 더 라이트 프린서플, 앤 메이 위 웍 바이 잇, 앤 낫 바이 사이트, 앤 뎬 더 로드 셸 기브 어스 댓 리워드 위치 이즈 기븐 투 도즈 후 웍 바이 페이스 인 더 리빙 갓. (강세: TEACH · FAITH · RIGHT · WALK · NOT · SIGHT · LORD · GIVE · reWARD · GIV·en · LIV·ing · GOD)",
+      "korean": "하나님께서 우리에게 바른 원리에 선 믿음을 가르쳐 주시고, 우리가 눈이 아니라 그 믿음으로 걷게 하시면, 주님께서는 살아 계신 하나님을 믿어 걷는 이들에게 주어지는 그 상을 우리에게 주실 것입니다.",
+      "structure": "May God teach us faith(기원문 1) / and may we walk by it, and not by sight(기원문 2) / and then the Lord shall give us that reward(결과) / which is given to those who walk by faith in the living God(관계절).",
+      "grammar": "`May + 주어 + 동사원형`은 ‘~하기를 빕니다’라는 기원·축복의 문장입니다. `shall`은 여기서 ‘~하실 것입니다’라는 확고한 약속을 나타냅니다. `which is given to those who ...`는 ‘~하는 이들에게 주어지는’이라는 수동태 관계절이고, `those who`는 ‘~하는 사람들’입니다.",
+      "context": "설교의 마지막 기도입니다. 스펄전은 ‘바른 원리에 선 믿음’을 가르쳐 달라고 기도한 뒤, 독자들도 눈이 아니라 그 믿음으로 걷게 되기를 빕니다. 바로 앞에서 그는 에디스톤 암초에 등대를 세웠지만 잘못된 터 위에 지어 폭풍에 무너진 건축가의 이야기를 들려줍니다.",
+      "application_en": "Lord, teach me the right kind of faith, and let me walk by it today, not by what I see.",
+      "application_ko": "주님, 바른 믿음을 가르쳐 주시고, 오늘 눈에 보이는 것이 아니라 그 믿음으로 걷게 해 주세요.",
+      "focus": "May + 주어 + 동사원형 / shall / those who"
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "posture",
+      "pos": "명사",
+      "pronunciation": "포스처 (강세: 포스)",
+      "meaning": "자세, 몸가짐",
+      "hint": "the way you hold your body",
+      "example_en": "She sat in a relaxed posture by the window.",
+      "example_ko": "그녀는 창가에 편안한 자세로 앉아 있었습니다."
+    },
+    {
+      "word": "imply",
+      "pos": "동사",
+      "pronunciation": "임플라이 (강세: 플라이)",
+      "meaning": "함축하다, 은근히 뜻하다",
+      "hint": "suggest without saying directly",
+      "example_en": "A long silence can imply more than words.",
+      "example_ko": "긴 침묵은 말보다 더 많은 것을 암시할 때가 있습니다."
+    },
+    {
+      "word": "signify",
+      "pos": "동사",
+      "pronunciation": "시그니파이 (강세: 파이)",
+      "meaning": "의미하다, 나타내다",
+      "hint": "to mean or stand for something",
+      "example_en": "In this story, light signifies hope.",
+      "example_ko": "이 이야기에서 빛은 소망을 뜻합니다."
+    },
+    {
+      "word": "customary",
+      "pos": "형용사",
+      "pronunciation": "커스터머리 (강세: 커스)",
+      "meaning": "관습적인, 평소의",
+      "hint": "usual; according to habit",
+      "example_en": "It is customary to bring a small gift when you visit someone.",
+      "example_ko": "누군가를 방문할 때 작은 선물을 들고 가는 것은 흔한 관습입니다."
+    },
+    {
+      "word": "actuate",
+      "pos": "동사",
+      "pronunciation": "애츄에이트 (강세: 애)",
+      "meaning": "움직이다, 추동하다",
+      "hint": "to make someone act; to drive",
+      "example_en": "His choices are actuated by love for his family.",
+      "example_ko": "그의 선택은 가족을 향한 사랑에 의해 움직입니다."
+    },
+    {
+      "word": "perseverance",
+      "pos": "명사",
+      "pronunciation": "퍼시비어런스 (강세: 비어)",
+      "meaning": "인내, 끈기",
+      "hint": "continuing to try despite difficulty",
+      "example_en": "Learning a language takes patience and perseverance.",
+      "example_ko": "언어를 배우는 데는 인내와 끈기가 필요합니다."
+    },
+    {
+      "word": "deceptive",
+      "pos": "형용사",
+      "pronunciation": "디셉티브 (강세: 셉)",
+      "meaning": "속이기 쉬운, 기만적인",
+      "hint": "misleading; making you believe something false",
+      "example_en": "The lake looked calm, but its surface can be deceptive.",
+      "example_ko": "호수는 고요해 보였지만, 그 수면은 속이기 쉬울 수 있습니다."
+    },
+    {
+      "word": "antagonistic",
+      "pos": "형용사",
+      "pronunciation": "앤태거니스틱 (강세: 니스)",
+      "meaning": "적대적인, 서로 맞서는",
+      "hint": "opposed; hostile to each other",
+      "example_en": "The two goals are antagonistic to each other.",
+      "example_ko": "그 두 목표는 서로 상충합니다."
+    },
+    {
+      "word": "principle",
+      "pos": "명사",
+      "pronunciation": "프린서플 (강세: 프린)",
+      "meaning": "원리, 원칙",
+      "hint": "a basic rule or truth that guides something",
+      "example_en": "Honesty is the principle behind all his choices.",
+      "example_ko": "정직은 그가 내리는 모든 선택의 바탕이 되는 원칙입니다."
+    },
+    {
+      "word": "reward",
+      "pos": "명사",
+      "pronunciation": "리워드 (강세: 워드)",
+      "meaning": "상, 보상",
+      "hint": "something good given in return for faithfulness or effort",
+      "example_en": "The reward for years of practice was a confident performance.",
+      "example_ko": "수년간의 연습에 대한 보상은 자신감 있는 연주였습니다."
+    }
+  ],
+  "shadowing": {
+    "tip": "스펄전은 오늘 본문에서 `walk`(걷다)라는 낱말을 되풀이하며 문장을 이어 갑니다. 긴 문장은 `that`이나 쉼표 뒤에서 호흡을 끊고, `walk by sight`와 `walk by faith`처럼 짝을 이루는 구절은 나란히 붙여 소리 내어 보세요. `actuated`, `antagonistic`, `customary`처럼 강세가 뒤에 오는 단어는 강세 위치를 미리 확인해 두면 좋습니다.",
+    "steps": [
+      "0.75x 속도로 원문을 들으며, `of course`, `however`, `on the other hand` 같은 삽입어 뒤에서 잠깐 호흡을 끊어 따라 읽습니다.",
+      "`walk by sight`(보는 대로 걷다)와 `walk by faith`(믿음으로 걷다)를 한 쌍으로 묶어 리듬을 살려 읽어 봅니다.",
+      "`actuated`, `antagonistic`, `perseverance`처럼 강세가 뒤에 오는 단어는 손뼉을 치듯 강세 음절에 힘을 주어 세 번씩 소리 냅니다.",
+      "10문장을 모두 체크하면 오늘의 DAY가 완료로 기록되고 연속 학습일이 올라갑니다."
+    ]
+  },
+  "quiz": [
+    {
+      "question": "스펄전이 “Walking is, of course, a posture which implies the possession of life.”라고 말한 이유로 가장 적절한 것은?",
+      "options": [
+        "걷는 자리에는 먼저 하나님의 생명이 있어야 하기 때문이다.",
+        "걷기는 누구나 어렸을 때부터 배우는 동작이기 때문이다.",
+        "걷는 속도가 빠를수록 영적인 사람이기 때문이다.",
+        "걷기는 다른 사람에게 보여 주려고 하는 행동이기 때문이다."
+      ],
+      "answer": 0,
+      "explanation": "걷기가 ‘생명을 가졌음을 함축하는 자세’라면, 죽은 사람을 앉히거나 세워 둘 수는 있어도 걸을 수는 없듯 그리스도인 역시 먼저 하나님의 생명을 받아야 참된 ‘걷기’를 시작할 수 있다고 스펄전은 설명합니다."
+    },
+    {
+      "question": "스펄전이 ‘보는 대로 걷기(walking by sight)’에 대해 말한 것으로 가장 적절한 것은?",
+      "options": [
+        "아이보다 어른이 더 많이 따르는, 성숙한 사람의 원리이다.",
+        "눈이 얼마든지 잘못 볼 수 있어서 속기 쉽고, 어둠이 오면 힘을 잃는 원리이다.",
+        "어두울수록 더욱 제 힘을 내는, 변하지 않는 원리이다.",
+        "평범한 일상의 행동과는 상관없이 큰 결정에만 쓰이는 원리이다."
+      ],
+      "answer": 1,
+      "explanation": "스펄전은 보는 대로 걷는 것을 ‘아이 같은(childish)’ 원리라 하고, 눈이 때로 크게 잘못 볼 수 있으며(very greatly mistaken), ‘몹시 속기 쉬운(deceptive)’ 길이고, 어둠이 오면 무너지는 ‘변하기 쉬운 원리’라고 말합니다. 반면 믿음의 원리는 어둠 속에서 가장 잘 작동한다고 합니다."
+    },
+    {
+      "question": "스펄전이 두 원리를 절대 섞지 말라고 경고하면서 든 예로 알맞은 것은?",
+      "options": [
+        "사업이 잘되니 하나님이 나를 사랑하신다고 확신하는 것",
+        "눈이 아니라 믿음으로 걷기로 결심하는 것",
+        "바른 원리에 선 믿음을 달라고 기도하는 것",
+        "평범한 일상의 일도 믿음으로 해 나가는 것"
+      ],
+      "answer": 0,
+      "explanation": "스펄전은 ‘사업이 잘되니 하나님이 나를 사랑하신다’는 말에서 앞부분은 믿음이지만, 형편을 근거로 삼는 뒷부분은 보는 것이라고 지적합니다. 기분이 좋으니 구원을 확신하고 기분이 우울하니 의심하는 것도 두 원리를 섞는 것이라고 경고합니다."
+    }
+  ],
+  "closing": "오늘 하루, 눈에 보이는 것만으로 판단하고 싶어지는 순간이 오면 그 자리에서 한 번 멈추고, ‘이 일을 믿음으로 걷는다면 어떻게 행동할까?’ 하고 스스로에게 물어보세요."
+}
